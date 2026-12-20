@@ -1,0 +1,75 @@
+name: Update
+on:
+  schedule:
+    - cron: "17 5 * * *"   # daily; DAT-o-MATIC builds its daily pack overnight
+  workflow_dispatch:
+    inputs:
+      wikidata:
+        description: "Refresh Wikidata too"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GAMEATLAS_CACHE: ${{ github.workspace }}/../cache
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python3 -m unittest discover -s tests
+      - name: Restore the Wikidata cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ env.GAMEATLAS_CACHE }}/wikidata
+          key: wikidata-${{ github.run_id }}
+          restore-keys: wikidata-
+      - name: Fetch No-Intro, Redump and the Retool data
+        run: python3 -m atlas fetch nointro redump retool
+      - name: Fetch Wikidata (Sundays, on request, or with no cache)
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%u)" = 7 ] || [ "${{ inputs.wikidata }}" = true ] || [ ! -f "$GAMEATLAS_CACHE/wikidata/labels.json" ]; then
+            python3 -m atlas fetch wikidata
+          else
+            echo "Not Sunday: keeping the cached Wikidata"
+          fi
+      - name: Save the Wikidata cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ env.GAMEATLAS_CACHE }}/wikidata
+          key: wikidata-${{ github.run_id }}
+      - name: Build
+        run: python3 -m atlas build
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes"
+          else
+            git commit -q -m "Data: $(date -u +%Y-%m-%d)" -m "$(python3 -c 'import json;print(json.dumps(json.load(open("data/summary.json")),indent=1))')"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish the SQLite file
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m atlas sqlite gameatlas.sqlite
+          gzip -9 -k gameatlas.sqlite
+          gh release view latest >/dev/null 2>&1 || gh release create latest --title "Latest data" --notes "Rebuilt daily from data/."
+          gh release upload latest gameatlas.sqlite.gz --clobber
