@@ -1,0 +1,231 @@
+# id	kind	name	maker	wikidata (space-separated; first = the platform itself)	source names after set prefix and trailing qualifiers are removed (|-separated)
+3do	console	3DO Interactive Multiplayer	Panasonic	Q229429	3DO Interactive Multiplayer|Panasonic - 3DO Interactive Multiplayer
+acorn-archimedes	computer	Acorn Archimedes	Acorn	Q41357	Acorn - Archimedes|Acorn - Archimedes & Risc PC|Acorn - Risc PC|Acorn RISC OS - Flash Media
+acorn-atom	computer	Acorn Atom	Acorn		Acorn - Atom
+apricot-pc-xi	computer	Apricot PC Xi	ACT		ACT - Apricot PC Xi
+amstrad-cpc	computer	Amstrad CPC	Amstrad	Q478829	Amstrad - CPC
+apf-imagination-machine	computer	APF Imagination Machine	APF		APF - Imagination Machine
+apf-mp1000	console	APF MP-1000	APF		APF - MP-1000
+apple-1	computer	Apple I	Apple		Apple - I
+apple-2	computer	Apple II	Apple	Q3017175 Q201652 Q1761667	Apple - II|Apple - II Plus|Apple - IIe
+apple-2gs	computer	Apple IIGS	Apple	Q1282269	Apple - IIGS
+macintosh	computer	Apple Macintosh	Apple	Q75687 Q13522376	Apple - Macintosh
+pippin	console	Apple Pippin	Apple / Bandai	Q15015195	Apple - Pippin|Apple-Bandai - Pippin
+arcade-sourcecode	arcade	Arcade (various)			Arcade
+arcade-3do	arcade	American Laser Games 3DO-based Arcade	American Laser Games		American Laser Games - 3DO-based Arcade|Arcade - American Laser Games - 3DO-based Arcade
+arcade-cps3	arcade	Capcom CP System III	Capcom	Q2634041	Arcade - Capcom - Play System III|Capcom - Play System III
+arcade-photo-play	arcade	Funworld Photo Play	Funworld		Arcade - Funworld - Photo Play
+arcade-it-eagle	arcade	Incredible Technologies Eagle	Incredible Technologies		Arcade - Incredible Technologies - Eagle
+arcade-e-amusement	arcade	Konami e-Amusement	Konami		Arcade - Konami - e-Amusement
+arcade-firebeat	arcade	Konami FireBeat	Konami		Arcade - Konami - FireBeat
+arcade-konami-m2	arcade	Konami M2	Konami		Arcade - Konami - M2|Konami - M2
+arcade-python2	arcade	Konami Python 2	Konami		Arcade - Konami - Python 2|Konami - Python 2
+arcade-system573	arcade	Konami System 573	Konami		Arcade - Konami - System 573
+arcade-system-gv	arcade	Konami System GV	Konami		Arcade - Konami - System GV
+arcade-megatouch-ion	arcade	Merit Megatouch ION	Merit Industries		Arcade - Merit Industries - Megatouch ION|Merit Industries - Megatouch ION
+arcade-triforce	arcade	Triforce	Namco / Sega / Nintendo		Arcade - Namco - Sega - Nintendo - Triforce
+arcade-namco-s12	arcade	Namco System 12	Namco		Arcade - Namco - System 12
+arcade-namco-s22	arcade	Namco System 22	Namco		Arcade - Namco - System 22
+arcade-namco-s246	arcade	Namco System 246	Namco	Q3509087	Arcade - Namco - System 246
+arcade-namco-s256	arcade	Namco System 256	Namco		Arcade - Namco - System 256
+arcade-new-jatre	arcade	New Jatre CD-i based Arcade	New Jatre		Arcade - New Jatre - CD-i based Arcade
+arcade-pc	arcade	PC-based Arcade			Arcade - PC-based|Arcade - PC-based Arcade
+arcade-purikura	arcade	Purikura			Arcade - Purikura|FuRyu & Omron - Purikura|Namco - Purikura
+arcade-sega-alls	arcade	Sega ALLS	Sega		Arcade - Sega - ALLS|Sega - ALLS
+arcade-chihiro	arcade	Sega Chihiro	Sega		Arcade - Sega - Chihiro|Arcade - Sega - Chihiro Satellite Terminal PC
+arcade-lindbergh	arcade	Sega Lindbergh	Sega		Arcade - Sega - Lindbergh|Arcade - Sega - Lindbergh Satellite Terminal PC
+arcade-naomi	arcade	Sega NAOMI	Sega	Q1369174	Arcade - Sega - Naomi|Arcade - Sega - Naomi Satellite Terminal PC|Sega - Naomi Satellite Terminal PC
+arcade-naomi2	arcade	Sega NAOMI 2	Sega	Q843916	Arcade - Sega - Naomi 2
+arcade-sega-nu	arcade	Sega Nu	Sega		Arcade - Sega - Nu|Arcade - Sega - Nu 1.1|Arcade - Sega - Nu 2|Arcade - Sega - Nu SX|Sega - Nu|Sega - Nu 1.1|Sega - Nu 2|Sega - Nu SX
+arcade-ringedge	arcade	Sega RingEdge	Sega		Arcade - Sega - RingEdge|Arcade - Sega - RingEdge 2
+arcade-ringwide	arcade	Sega RingWide	Sega		Arcade - Sega - RingWide
+arcade-cats	arcade	Seibu CATS E-Touch	Seibu		Arcade - Seibu - CATS E-Touch
+arcade-quizard	arcade	TAB-Austria Quizard	TAB-Austria		Arcade - TAB-Austria - Quizard
+arduboy	handheld	Arduboy	Arduboy Inc		Arduboy Inc - Arduboy
+atari-8bit	computer	Atari 8-bit family	Atari	Q249075	Atari - 8-bit Family
+atari-2600	console	Atari 2600	Atari	Q206261	Atari - Atari 2600
+atari-5200	console	Atari 5200	Atari	Q743222	Atari - Atari 5200
+atari-7800	console	Atari 7800	Atari	Q753600	Atari - Atari 7800
+atari-jaguar	console	Atari Jaguar	Atari	Q650601	Atari - Atari Jaguar
+atari-jaguar-cd	console	Atari Jaguar CD	Atari	Q2739670	Atari - Jaguar CD Interactive Multimedia System
+atari-lynx	handheld	Atari Lynx	Atari	Q753657	Atari - Atari Lynx
+atari-st	computer	Atari ST	Atari	Q627302	Atari - Atari ST|Atari - ST series
+audio-cd	media	Audio CD			Audio CD
+bally-astrocade	console	Bally Astrocade	Bally		Bally - Astrocade
+bandai-design-master	handheld	Bandai Design Master Denshi Mangajuku	Bandai		Bandai - Design Master Denshi Mangajuku
+bandai-rx78	computer	Bandai Gundam RX-78	Bandai		Bandai - Gundam RX-78
+playdia	console	Bandai Playdia	Bandai		Bandai - Playdia Quick Interactive System
+wonderswan	handheld	WonderSwan	Bandai	Q1065792	Bandai - WonderSwan
+wonderswan-color	handheld	WonderSwan Color	Bandai	Q1048035	Bandai - WonderSwan Color
+little-jammer	other	Bandai Little Jammer	Bandai		Bandai Little Jammer|Bandai Little Jammer Pro
+bd-video	media	BD-Video			BD-Video
+pocket-challenge-v2	handheld	Pocket Challenge V2	Benesse		Benesse - Pocket Challenge V2
+pocket-challenge-w	handheld	Pocket Challenge W	Benesse		Benesse - Pocket Challenge W
+gamate	handheld	Gamate	Bit Corporation		Bit Corporation - Gamate
+evercade	console	Evercade	Blaze Entertainment		Blaze Entertainment - Evercade
+casio-loopy	console	Casio Loopy	Casio		Casio - Loopy
+casio-pv1000	console	Casio PV-1000	Casio	Q60407	Casio - PV-1000
+cd-rom	media	CD-ROM (non-game)			CD-ROM
+colecovision	console	ColecoVision	Coleco	Q1046862	Coleco - ColecoVision
+amiga	computer	Commodore Amiga	Commodore	Q100047	Commodore - Amiga
+amiga-cd	computer	Commodore Amiga CD	Commodore		Commodore - Amiga CD
+amiga-cd32	console	Amiga CD32	Commodore	Q695161	Commodore - Amiga CD32
+amiga-cdtv	console	Commodore CDTV	Commodore	Q955368	Commodore - Amiga CDTV
+c64	computer	Commodore 64	Commodore	Q99775	Commodore - Commodore 64
+c-plus4	computer	Commodore Plus/4	Commodore	Q868568 Q76135548	Commodore - Plus-4
+vic20	computer	Commodore VIC-20	Commodore	Q918232	Commodore - VIC-20
+psx-cheat-updates	other	Datel PlayStation Cheat Device Updates	Datel		Datel - PlayStation Cheat Device Updates
+firecore	other	Digital Media Cartridge (Firecore)	Firecore		Digital Media Cartridge - Firecore
+dvd-rom	media	DVD-ROM (non-game)			DVD-ROM
+dvd-video	media	DVD-Video			DVD-Video
+arcadia-2001	console	Emerson Arcadia 2001	Emerson	Q1196518	Emerson - Arcadia 2001
+enhanced-cd	media	Enhanced CD			Enhanced CD
+adventure-vision	console	Entex Adventure Vision	Entex		Entex - Adventure Vision
+game-pocket-computer	handheld	Epoch Game Pocket Computer	Epoch		Epoch - Game Pocket Computer
+super-cassette-vision	console	Epoch Super Cassette Vision	Epoch	Q8018077	Epoch - Super Cassette Vision
+channel-f	console	Fairchild Channel F	Fairchild	Q1053294	Fairchild - Channel F
+fm-towns	computer	FM Towns	Fujitsu	Q531896	Fujitsu - FM Towns|Fujitsu - FM Towns series
+fm-7	computer	Fujitsu FM-7	Fujitsu	Q2379925	Fujitsu - FM-7
+fmr50	computer	Fujitsu FMR-50	Fujitsu		Fujitsu - FMR50
+studybox	other	Fukutake StudyBox	Fukutake Publishing		Fukutake Publishing - StudyBox
+super-acan	console	Funtech Super A'Can	Funtech		Funtech - Super Acan
+gp2x	handheld	GP2X	GamePark	Q907531	GamePark - GP2X
+gp32	handheld	GP32	GamePark		GamePark - GP32
+vectrex	console	Vectrex	GCE	Q767631	GCE - Vectrex
+newton	mobile	Apple Newton	Apple		Handheld - Apple - Newton
+cybiko	handheld	Cybiko	Cybiko		Handheld - Cybiko
+fisher-price-ixl	handheld	Fisher-Price iXL	Mattel		Handheld - Mattel - Fisher-Price iXL
+pocket-pc	mobile	Pocket PC	Microsoft	Q29758	Handheld - Microsoft - Pocket PC|Microsoft - Pocket PC|Mobile - Pocket PC
+palm-os	mobile	Palm OS	Palm	Q274582	Handheld - Palm OS|Mobile - Palm OS
+psion	mobile	Psion	Psion		Handheld - Psion|Psion
+zaurus	mobile	Sharp Zaurus	Sharp		Handheld - Sharp - Zaurus|Sharp - Zaurus
+symbian	mobile	Symbian	Nokia	Q483318	Handheld - Symbian|Mobile - Symbian
+ti-calculators	handheld	Texas Instruments calculators	Texas Instruments		Handheld - Texas Instruments - TI series
+game-master	handheld	Hartung Game Master	Hartung		Hartung - Game Master
+ion	console	Hasbro iON	Hasbro		Hasbro - iON Educational Gaming System
+videonow	media	Hasbro VideoNow	Hasbro		Hasbro - VideoNow|Hasbro - VideoNow Color|Hasbro - VideoNow Jr.|Hasbro - VideoNow XP
+hd-dvd-video	media	HD DVD-Video			HD DVD-Video
+hitachi-s1	computer	Hitachi S1	Hitachi		Hitachi - S1
+pc	computer	IBM PC compatible	IBM	Q751046 Q170434 Q47604 Q737508 Q495432 Q609733 Q202712 Q1419081	IBM - PC and Compatibles|IBM - PC Compatible|IBM - PC compatible
+vc4000	console	Interton VC 4000	Interton		Interton - VC 4000
+ique	console	iQue Player	iQue	Q285025	iQue - iQue
+konami-picno	other	Konami Picno	Konami		Konami - Picno
+leapfrog-explorer	handheld	LeapFrog Explorer	LeapFrog		LeapFrog - Explorer
+leappad	other	LeapFrog LeapPad	LeapFrog		LeapFrog - LeapPad|LeapFrog - My First LeapPad
+leapster	handheld	LeapFrog Leapster	LeapFrog		LeapFrog - Leapster
+abc-800	computer	Luxor ABC 800	Luxor		Luxor - ABC 800
+odyssey2	console	Magnavox Odyssey 2	Magnavox	Q576932	Magnavox - Odyssey 2
+videopac-plus	console	Philips Videopac+	Philips		Philips - Videopac+
+hyperscan	console	Mattel HyperScan	Mattel		Mattel - HyperScan
+intellivision	console	Intellivision	Mattel	Q1061441	Mattel - Intellivision
+vis	console	Memorex VIS	Memorex		Memorex - Visual Information System
+msx	computer	MSX	Microsoft	Q853547	Microsoft - MSX
+msx2	computer	MSX2	Microsoft	Q11232203	Microsoft - MSX2
+xbox	console	Xbox	Microsoft	Q132020	Microsoft - Xbox
+xbox-360	console	Xbox 360	Microsoft	Q48263	Microsoft - Xbox 360
+xbox-one	console	Xbox One	Microsoft	Q13361286	Microsoft - Xbox One
+xbox-series	console	Xbox Series X|S	Microsoft	Q98973368	Microsoft - Xbox Series X
+omni	other	Milton Bradley Omni	Milton Bradley		Milton-Bradley - Omni
+j2me	mobile	Java ME	Sun	Q193828	Mobile - J2ME
+mp3-disc	media	MP3 disc			MP3 Audio Disc|MP3 CD
+naviken	other	Navisoft Naviken	Navisoft		Navisoft - Naviken
+pc-engine	console	PC Engine / TurboGrafx-16	NEC	Q1057377	NEC - PC Engine - TurboGrafx-16
+pc-engine-cd	console	PC Engine CD / TurboGrafx-CD	NEC	Q10854461	NEC - PC Engine CD & TurboGrafx CD|NEC - PC Engine CD + TurboGrafx CD
+supergrafx	console	PC Engine SuperGrafx	NEC	Q202375	NEC - PC Engine SuperGrafx
+pc-88	computer	NEC PC-8800 series	NEC	Q1338888	NEC - PC-88|NEC - PC-88 series
+pc-98	computer	NEC PC-9800 series	NEC	Q183505 Q109359720	NEC - PC-98|NEC - PC-98 series
+pc-fx	console	PC-FX	NEC	Q1136902	NEC - PC-FX & PC-FXGA
+my-vision	console	Nichibutsu My Vision	Nichibutsu		Nichibutsu - My Vision
+amiibo	other	amiibo	Nintendo		Nintendo - amiibo
+family-basic	computer	Family BASIC	Nintendo		Nintendo - Family BASIC
+fds	console	Family Computer Disk System	Nintendo	Q135321	Nintendo - Family Computer Disk System
+famicom-network	console	Family Computer Network System	Nintendo		Nintendo - Family Computer Network System
+game-and-watch	handheld	Game & Watch	Nintendo	Q215034	Nintendo - Game & Watch
+gb	handheld	Game Boy	Nintendo	Q186437	Nintendo - Game Boy
+gba	handheld	Game Boy Advance	Nintendo	Q188642	Nintendo - Game Boy Advance
+gbc	handheld	Game Boy Color	Nintendo	Q203992	Nintendo - Game Boy Color
+gamecube	console	Nintendo GameCube	Nintendo	Q182172	Nintendo - GameCube|Nintendo - Nintendo GameCube
+nintendo-kiosk	other	Nintendo Kiosk Video	Nintendo		Nintendo - Kiosk Video Compact Flash
+nintendo-misc	other	Nintendo (miscellaneous)	Nintendo		Nintendo - Misc|Nintendo - Wallpapers
+new-3ds	handheld	New Nintendo 3DS	Nintendo	Q17679679	Nintendo - New Nintendo 3DS
+3ds	handheld	Nintendo 3DS	Nintendo	Q203597	Nintendo - Nintendo 3DS
+n64	console	Nintendo 64	Nintendo	Q184839	Nintendo - Nintendo 64
+64dd	console	Nintendo 64DD	Nintendo	Q253044	Nintendo - Nintendo 64DD
+nds	handheld	Nintendo DS	Nintendo	Q170323	Nintendo - Nintendo DS
+dsi	handheld	Nintendo DSi	Nintendo	Q637178 Q970428	Nintendo - Nintendo DSi
+nes	console	Nintendo Entertainment System	Nintendo	Q172742 Q491640	Nintendo - Nintendo Entertainment System
+pokemon-mini	handheld	Pokémon Mini	Nintendo	Q1759168	Nintendo - Pokemon Mini
+satellaview	console	Satellaview	Nintendo	Q1193565	Nintendo - Satellaview
+sufami-turbo	console	Sufami Turbo	Bandai		Nintendo - Sufami Turbo
+snes	console	Super Nintendo Entertainment System	Nintendo	Q183259	Nintendo - Super Nintendo Entertainment System
+virtual-boy	console	Virtual Boy	Nintendo	Q164651	Nintendo - Virtual Boy
+wii	console	Wii	Nintendo	Q8079 Q2014637	Nintendo - Wii
+wii-u	console	Wii U	Nintendo	Q56942	Nintendo - Wii U
+n-gage	mobile	N-Gage	Nokia	Q336434 Q2447314	Nokia - N-Gage
+obscure-gamers	other	Obscure Gamers (unofficial collection)			Obscure Gamers
+ouya	console	Ouya	Ouya	Q1391641	Ouya - Ouya
+panasonic-m2	console	Panasonic M2	Panasonic		Panasonic - M2
+cd-i	console	Philips CD-i	Philips	Q1023103	Philips - CD-i
+photo-cd	media	Photo CD	Kodak		Photo CD
+polymega	console	Polymega	Playmaji		Playmaji - Polymega
+project-egg	other	Project EGG	D4 Enterprise		Project EGG
+studio-2	console	RCA Studio II	RCA		RCA - Studio II
+mbc-550	computer	Sanyo MBC-550	Sanyo		Sanyo - MBC-550
+32x	console	Sega 32X	Sega	Q1063978	Sega - 32X
+beena	console	Sega Beena	Sega		Sega - Beena
+dreamcast	console	Dreamcast	Sega	Q184198	Sega - Dreamcast|Sega - DreamCast
+game-gear	handheld	Game Gear	Sega	Q751719	Sega - Game Gear
+master-system	console	Master System / Mark III	Sega	Q209868	Sega - Master System - Mark III
+mega-cd	console	Mega CD / Sega CD	Sega	Q1047516	Sega - Mega CD & Sega CD|Sega - Sega Mega CD + Sega CD
+mega-drive	console	Mega Drive / Genesis	Sega	Q10676	Sega - Mega Drive - Genesis
+pico	console	Sega Pico	Sega	Q1374482	Sega - PICO
+prologue-21	other	Sega Prologue 21	Sega		Sega - Prologue 21 Multimedia Karaoke System
+saturn	console	Sega Saturn	Sega	Q200912	Sega - Saturn|Sega - Sega Saturn
+sg-1000	console	SG-1000 / SC-3000	Sega	Q1136956 Q1322287	Sega - SG-1000 - SC-3000
+aleck64	arcade	Seta Aleck64	Seta		Seta - Aleck64
+sgi-indigo	computer	SGI Indigo	SGI		SGI - Indigo series
+mz-2200	computer	Sharp MZ-2200	Sharp		Sharp - MZ-2200
+mz-700	computer	Sharp MZ-700	Sharp	Q2285259	Sharp - MZ-700
+x1	computer	Sharp X1	Sharp	Q2710884	Sharp - X1
+x68000	computer	Sharp X68000	Sharp	Q1758277	Sharp - X68000
+zx-spectrum	computer	ZX Spectrum	Sinclair	Q23882	Sinclair - ZX Spectrum +3
+neo-geo-cd	console	Neo Geo CD	SNK	Q2703883	SNK - Neo Geo CD
+ngp	handheld	Neo Geo Pocket	SNK	Q939881	SNK - NeoGeo Pocket
+ngpc	handheld	Neo Geo Pocket Color	SNK	Q1977455	SNK - NeoGeo Pocket Color
+sony-ebook	other	Sony Electronic Book	Sony		Sony - Electronic Book|Sony Electronic Book
+ps1	console	PlayStation	Sony	Q10677	Sony - PlayStation
+ps2	console	PlayStation 2	Sony	Q10680	Sony - PlayStation 2
+ps3	console	PlayStation 3	Sony	Q10683	Sony - PlayStation 3
+ps4	console	PlayStation 4	Sony	Q5014725	Sony - PlayStation 4
+ps5	console	PlayStation 5	Sony	Q63184502	Sony - PlayStation 5
+ps-mobile	mobile	PlayStation Mobile	Sony		Sony - PlayStation Mobile
+psp	handheld	PlayStation Portable	Sony	Q170325	Sony - PlayStation Portable
+ps-vita	handheld	PlayStation Vita	Sony	Q188808	Sony - PlayStation Vita
+sun-ultra	computer	Sun Ultra	Sun Microsystems		Sun Microsystems - Ultra
+super-mario-maker	other	Super Mario Maker courses (unofficial collection)	Nintendo		Super Mario Maker Courses
+compis	computer	TeleNova Compis	TeleNova		TeleNova - Compis
+ti-99-4a	computer	TI-99/4A	Texas Instruments	Q454390	Texas Instruments - TI-99-4A
+game-com	handheld	Tiger Game.com	Tiger		Tiger - Game.com
+gizmondo	handheld	Gizmondo	Tiger Telematics	Q909005	Tiger - Gizmondo
+gameking	handheld	Timetop GameKing	Timetop		Timetop - Gameking|Timetop - Gameking 3
+kiss-site	other	Tomy Kiss-Site	Tomy		Tomy - Kiss-Site
+pasopia	computer	Toshiba Pasopia	Toshiba		Toshiba - Pasopia
+visicom	console	Toshiba Visicom	Toshiba		Toshiba - Visicom
+sourcecode-various	other	Source code (various)			Various
+video-cd	media	Video CD			Video CD
+vg-documents	collection	Video game documents			Video Game Documents
+vg-magazines	collection	Video game magazine scans			Video Game Magazine Scans
+vg-manuals	collection	Video game manual scans			Video Game Manual Scans
+vg-osts	collection	Video game soundtracks			Video Game OSTs
+vg-scans	collection	Video game scans			Video Game Scans
+nuon	console	NUON	VM Labs	Q3111078	VM Labs - NUON|VM Labs - Nuon
+creativision	console	VTech CreatiVision	VTech		VTech - CreatiVision
+vtech-laptop	computer	VTech Learning Laptop	VTech		VTech - Learning Laptop
+mobigo	handheld	VTech MobiGo	VTech		VTech - Mobigo
+v-flash	console	VTech V.Flash / V.Smile Pro	VTech		VTech - V.Flash & V.Smile Pro
+v-smile	console	VTech V.Smile	VTech		VTech - V.Smile
+supervision	handheld	Watara Supervision	Watara		Watara - Supervision
+mega-duck	handheld	Mega Duck	Welback		Welback - Mega Duck
+copera	other	Yamaha Copera	Yamaha		Yamaha - Copera
+game-wave	console	Game Wave Family Entertainment System	ZAPiT Games		ZAPiT Games - Game Wave Family Entertainment System
+zeebo	console	Zeebo	Zeebo	Q184372	Zeebo - Zeebo
