@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameAtlas</title>
+<meta name="description" content="A catalog of every known game release, built daily from No-Intro, Redump, Retool data, Wikidata and IGDB.">
+<style>
+:root {
+  --bg: #fbfbf9; --panel: #ffffff; --ink: #1d1f21; --muted: #62676d; --line: #e3e3de;
+  --accent: #2f6fb3; --good: #2e7d4f; --warn: #a3620a; --bad: #b3372f; --chip: #f0f0ec;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141517; --panel: #1b1d20; --ink: #e6e6e3; --muted: #9a9fa5; --line: #2c2f33;
+    --accent: #79a9e0; --good: #6cc08f; --warn: #e0a84f; --bad: #ec7b72; --chip: #24272b;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141517; --panel: #1b1d20; --ink: #e6e6e3; --muted: #9a9fa5; --line: #2c2f33;
+  --accent: #79a9e0; --good: #6cc08f; --warn: #e0a84f; --bad: #ec7b72; --chip: #24272b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+header h1 { margin: 0; font-size: 26px; letter-spacing: -0.01em; }
+header p { margin: 4px 0 0; color: var(--muted); }
+a { color: var(--accent); }
+h2 { font-size: 17px; margin: 36px 0 10px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 20px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.tile b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--muted); font-size: 13px; }
+.delta { font-size: 12px; margin-left: 6px; font-weight: 500; }
+.up { color: var(--good); } .down { color: var(--bad); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em;
+  cursor: pointer; user-select: none; white-space: nowrap; position: sticky; top: 0; background: var(--panel); }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: 0; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+input, select { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 9px; min-width: 0; }
+input { flex: 1 1 220px; }
+.chip { display: inline-block; background: var(--chip); border-radius: 4px; padding: 0 6px; font-size: 12px; color: var(--muted); }
+.kind-open { color: var(--warn); font-weight: 600; }
+.muted { color: var(--muted); }
+.more { padding: 8px 10px; color: var(--muted); font-size: 13px; }
+.empty { padding: 18px; color: var(--muted); }
+code { font-size: 12px; word-break: break-all; }
+.limit { max-height: 560px; overflow: auto; }
+footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>GameAtlas</h1>
+  <p>Every known game release, grouped into games and works, rebuilt daily from No-Intro, Redump, Retool data and Wikidata. Where sources disagree, the disagreement is checked and the decision is recorded with its evidence.</p>
+</header>
+
+<div class="tiles" id="tiles"></div>
+<p class="muted" id="stamp"></p>
+
+<h2>Changes by run</h2>
+<div class="panel scroll limit"><table id="history"></table></div>
+
+<h2>Platforms</h2>
+<div class="tools"><input id="pf" placeholder="Filter platforms" aria-label="Filter platforms">
+  <select id="pk" aria-label="Kind"><option value="">All kinds</option></select></div>
+<div class="panel scroll limit"><table id="platforms"></table></div>
+
+<h2>Open conflicts</h2>
+<div class="tools"><input id="cf" placeholder="Filter by name or id" aria-label="Filter conflicts">
+  <select id="ck" aria-label="Kind"><option value="">All kinds</option></select>
+  <select id="cp" aria-label="Platform"><option value="">All platforms</option></select></div>
+<div class="panel scroll limit"><table id="conflicts"></table></div>
+
+<h2>Decisions</h2>
+<div class="tools"><input id="df" placeholder="Filter decisions" aria-label="Filter decisions"></div>
+<div class="panel scroll limit"><table id="decisions"></table></div>
+
+<footer id="foot"></footer>
+</main>
+<script type="application/json" id="data">@DATA@</script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num = n => n == null ? "–" : Number(n).toLocaleString("en-US");
+const LIMIT = 500;
+
+try { render(JSON.parse(document.getElementById("data").textContent)); }
+catch (e) { $("stamp").textContent = "Could not read the data: " + e; }
+
+function render(S) {
+  const repo = "https://github.com/" + S.repo;
+  const sum = S.summary;
+  const prev = S.history[1] ? S.history[1].summary : null;
+  const openCount = S.open.length;
+  const tiles = sum ? [
+    ["Releases", sum.releases, "releases"], ["Games", sum.games, "games"], ["Works", sum.works, "works"],
+    ["Linked to Wikidata", sum.works_linked, "works_linked"], ["Platforms", S.platforms.length],
+    ["Open conflicts", openCount], ["Decisions", S.decisions.length]
+  ] : [["Platforms", S.platforms.length], ["Decisions", S.decisions.length]];
+  $("tiles").innerHTML = tiles.map(([label, v, key]) => {
+    let d = "";
+    if (key && prev && prev[key] != null && v != null && v !== prev[key]) {
+      const x = v - prev[key];
+      d = `<span class="delta ${x > 0 ? "up" : "down"}">${x > 0 ? "+" : ""}${num(x)}</span>`;
+    }
+    return `<div class="tile"><b>${num(v)}${d}</b><span>${label}</span></div>`;
+  }).join("");
+  $("stamp").textContent = sum ? `Page built ${S.generated}.` :
+    `Page built ${S.generated}. The first data build hasn't been committed yet, so only platforms and decisions are shown.`;
+  $("foot").innerHTML = `Data and code: <a href="${repo}">${esc(S.repo)}</a> · SQLite download: <a href="${repo}/releases/tag/latest">latest release</a> · <a href="site.json">site.json</a>`;
+
+  // History
+  const H = S.history;
+  if (!H.length) $("history").innerHTML = `<tr><td class="empty">No data runs yet.</td></tr>`;
+  else {
+    const keys = ["releases", "games", "works", "works_linked"];
+    const openOf = s => Object.entries(s.conflicts || {}).filter(([k]) => k.endsWith("/open")).reduce((a, [, v]) => a + v, 0);
+    $("history").innerHTML = `<tr><th>Day</th><th>Commit</th>${keys.map(k => `<th class="n">${k.replace("_", " ")}</th>`).join("")}<th class="n">open conflicts</th></tr>` +
+      H.map((h, i) => {
+        const p = H[i + 1] && H[i + 1].summary;
+        const cell = (v, pv) => {
+          const d = p != null && pv != null && v !== pv ? ` <span class="delta ${v > pv ? "up" : "down"}">${v > pv ? "+" : ""}${num(v - pv)}</span>` : "";
+          return `<td class="n">${num(v)}${d}</td>`;
+        };
+        return `<tr><td>${esc(h.day)}</td><td><a href="${repo}/commit/${h.commit}"><code>${h.commit}</code></a></td>` +
+          keys.map(k => cell(h.summary[k], p && p[k])).join("") + cell(openOf(h.summary), p && openOf(p)) + "</tr>";
+      }).join("");
+  }
+
+  // Platforms
+  const kinds = [...new Set(S.platforms.map(p => p.kind))].sort();
+  $("pk").innerHTML += kinds.map(k => `<option>${esc(k)}</option>`).join("");
+  let psort = ["releases", -1];
+  const pcols = [["name", "Platform"], ["kind", "Kind"], ["maker", "Maker"], ["releases", "Releases", 1], ["games", "Games", 1], ["conflicts_open", "Open", 1]];
+  function drawPlatforms() {
+    const f = $("pf").value.toLowerCase(), k = $("pk").value;
+    const rows = S.platforms.filter(p => (!k || p.kind === k) && (!f || [p.id, p.name, p.maker].join(" ").toLowerCase().includes(f)))
+      .sort((a, b) => { const [c, d] = psort; const x = a[c] ?? "", y = b[c] ?? ""; return (x > y ? 1 : x < y ? -1 : 0) * d; });
+    $("platforms").innerHTML = `<tr>${pcols.map(([c, l, n]) => `<th data-c="${c}" class="${n ? "n" : ""}">${l}${psort[0] === c ? (psort[1] > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr>` +
+      (rows.length ? rows.map(p => `<tr><td>${esc(p.name)} <span class="chip">${esc(p.id)}</span></td><td>${esc(p.kind)}</td><td>${esc(p.maker)}</td>` +
+        `<td class="n">${num(p.releases)}</td><td class="n">${num(p.games)}</td><td class="n ${p.conflicts_open ? "kind-open" : ""}">${num(p.conflicts_open)}</td></tr>`).join("")
+        : `<tr><td class="empty" colspan="6">No platforms match.</td></tr>`);
+    $("platforms").querySelectorAll("th").forEach(th => th.onclick = () => {
+      const c = th.dataset.c; psort = [c, psort[0] === c ? -psort[1] : (["name", "kind", "maker"].includes(c) ? 1 : -1)]; drawPlatforms();
+    });
+  }
+  $("pf").oninput = $("pk").onchange = drawPlatforms; drawPlatforms();
+
+  // Conflicts
+  const pname = Object.fromEntries(S.platforms.map(p => [p.id, p.name]));
+  $("ck").innerHTML += [...new Set(S.open.map(c => c.kind))].sort().map(k => `<option>${esc(k)}</option>`).join("");
+  $("cp").innerHTML += [...new Set(S.open.map(c => c.platform))].sort().map(p => `<option value="${esc(p)}">${esc(pname[p] || p)}</option>`).join("");
+  function drawConflicts() {
+    const f = $("cf").value.toLowerCase(), k = $("ck").value, p = $("cp").value;
+    const rows = S.open.filter(c => (!k || c.kind === k) && (!p || c.platform === p) && (!f || (c.summary + " " + c.id).toLowerCase().includes(f)));
+    $("conflicts").innerHTML = `<tr><th>Kind</th><th>Platform</th><th>Conflict</th></tr>` +
+      (rows.length ? rows.slice(0, LIMIT).map(c => `<tr><td><span class="chip">${esc(c.kind)}</span></td><td>${esc(pname[c.platform] || c.platform)}</td>` +
+        `<td>${esc(c.summary)}<br><a href="${repo}/blob/main/data/conflicts/${encodeURIComponent(c.platform)}.jsonl"><code>${esc(c.id)}</code></a></td></tr>`).join("") +
+        (rows.length > LIMIT ? `<tr><td colspan="3" class="more">Showing ${LIMIT} of ${num(rows.length)}. Narrow the filter to see more.</td></tr>` : "")
+        : `<tr><td class="empty" colspan="3">${S.open.length ? "No conflicts match." : "No open conflicts."}</td></tr>`);
+  }
+  $("cf").oninput = $("ck").onchange = $("cp").onchange = drawConflicts; drawConflicts();
+
+  // Decisions
+  function drawDecisions() {
+    const f = $("df").value.toLowerCase();
+    const rows = S.decisions.filter(d => !f || JSON.stringify(d).toLowerCase().includes(f))
+      .sort((a, b) => (b.checked || "").localeCompare(a.checked || ""));
+    $("decisions").innerHTML = `<tr><th>Conflict</th><th>Value</th><th>Evidence</th><th>Checked</th></tr>` +
+      (rows.length ? rows.slice(0, LIMIT).map(d => `<tr><td><code>${esc(d.conflict)}</code></td><td><code>${esc(JSON.stringify(d.value))}</code></td>` +
+        `<td>${esc(d.evidence)}${d.confidence ? ` <span class="chip">${esc(d.confidence)}</span>` : ""}</td><td>${esc(d.checked)}<br><span class="muted">${esc(d.by)}</span></td></tr>`).join("")
+        : `<tr><td class="empty" colspan="4">No decisions match.</td></tr>`);
+  }
+  $("df").oninput = drawDecisions; drawDecisions();
+}
+</script>
+</body>
+</html>
