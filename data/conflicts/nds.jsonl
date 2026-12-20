@@ -1,0 +1,3 @@
+{"id":"link:nds:final-fantasy-iv","kind":"link","platform":"nds","subject":"nds:final-fantasy-iv","summary":"Final Fantasy IV: sources point at different Wikidata items","claims":[{"from":"title-match","value":["Q3283705","Q911226"]}],"status":"open"}
+{"id":"link:nds:gauntlet","kind":"link","platform":"nds","subject":"nds:gauntlet","summary":"Gauntlet: sources point at different Wikidata items","claims":[{"from":"title-match","value":["Q5527716","Q734758"]}],"status":"open"}
+{"id":"link:nds:rayman-raving-rabbids","kind":"link","platform":"nds","subject":"nds:rayman-raving-rabbids","summary":"Rayman Raving Rabbids: sources point at different Wikidata items","claims":[{"from":"title-match","value":["Q1982922","Q7298499"]}],"status":"open"}

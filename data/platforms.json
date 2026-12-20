@@ -1,0 +1,3504 @@
+[
+  {
+    "id": "32x",
+    "kind": "console",
+    "name": "Sega 32X",
+    "maker": "Sega",
+    "wikidata": [
+      "Q1063978"
+    ],
+    "source_names": [
+      "Sega - 32X"
+    ],
+    "releases": 228,
+    "games": 62,
+    "conflicts_open": 11,
+    "games_undumped": 0
+  },
+  {
+    "id": "3do",
+    "kind": "console",
+    "name": "3DO Interactive Multiplayer",
+    "maker": "Panasonic",
+    "wikidata": [
+      "Q229429"
+    ],
+    "source_names": [
+      "3DO Interactive Multiplayer",
+      "Panasonic - 3DO Interactive Multiplayer"
+    ],
+    "releases": 690,
+    "games": 424,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "3ds",
+    "kind": "handheld",
+    "name": "Nintendo 3DS",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q203597"
+    ],
+    "source_names": [
+      "Nintendo - Nintendo 3DS"
+    ],
+    "releases": 5994,
+    "games": 4421,
+    "conflicts_open": 74,
+    "games_undumped": 0
+  },
+  {
+    "id": "64dd",
+    "kind": "console",
+    "name": "Nintendo 64DD",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q253044"
+    ],
+    "source_names": [
+      "Nintendo - Nintendo 64DD"
+    ],
+    "releases": 35,
+    "games": 14,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "abc-800",
+    "kind": "computer",
+    "name": "Luxor ABC 800",
+    "maker": "Luxor",
+    "wikidata": [],
+    "source_names": [
+      "Luxor - ABC 800"
+    ],
+    "releases": 2,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "acorn-archimedes",
+    "kind": "computer",
+    "name": "Acorn Archimedes",
+    "maker": "Acorn",
+    "wikidata": [
+      "Q41357"
+    ],
+    "source_names": [
+      "Acorn - Archimedes",
+      "Acorn - Archimedes & Risc PC",
+      "Acorn - Risc PC",
+      "Acorn RISC OS - Flash Media"
+    ],
+    "releases": 387,
+    "games": 343,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "acorn-atom",
+    "kind": "computer",
+    "name": "Acorn Atom",
+    "maker": "Acorn",
+    "wikidata": [],
+    "source_names": [
+      "Acorn - Atom"
+    ],
+    "releases": 24,
+    "games": 24,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "adventure-vision",
+    "kind": "console",
+    "name": "Entex Adventure Vision",
+    "maker": "Entex",
+    "wikidata": [],
+    "source_names": [
+      "Entex - Adventure Vision"
+    ],
+    "releases": 5,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "aleck64",
+    "kind": "arcade",
+    "name": "Seta Aleck64",
+    "maker": "Seta",
+    "wikidata": [],
+    "source_names": [
+      "Seta - Aleck64"
+    ],
+    "releases": 14,
+    "games": 13,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "amiga",
+    "kind": "computer",
+    "name": "Commodore Amiga",
+    "maker": "Commodore",
+    "wikidata": [
+      "Q100047"
+    ],
+    "source_names": [
+      "Commodore - Amiga"
+    ],
+    "releases": 3229,
+    "games": 3229,
+    "conflicts_open": 32,
+    "games_undumped": 0
+  },
+  {
+    "id": "amiga-cd",
+    "kind": "computer",
+    "name": "Commodore Amiga CD",
+    "maker": "Commodore",
+    "wikidata": [],
+    "source_names": [
+      "Commodore - Amiga CD"
+    ],
+    "releases": 612,
+    "games": 559,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "amiga-cd32",
+    "kind": "console",
+    "name": "Amiga CD32",
+    "maker": "Commodore",
+    "wikidata": [
+      "Q695161"
+    ],
+    "source_names": [
+      "Commodore - Amiga CD32"
+    ],
+    "releases": 215,
+    "games": 191,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "amiga-cdtv",
+    "kind": "console",
+    "name": "Commodore CDTV",
+    "maker": "Commodore",
+    "wikidata": [
+      "Q955368"
+    ],
+    "source_names": [
+      "Commodore - Amiga CDTV"
+    ],
+    "releases": 66,
+    "games": 59,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "amiibo",
+    "kind": "other",
+    "name": "amiibo",
+    "maker": "Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Nintendo - amiibo"
+    ],
+    "releases": 947,
+    "games": 947,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "amstrad-cpc",
+    "kind": "computer",
+    "name": "Amstrad CPC",
+    "maker": "Amstrad",
+    "wikidata": [
+      "Q478829"
+    ],
+    "source_names": [
+      "Amstrad - CPC"
+    ],
+    "releases": 11,
+    "games": 11,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "apf-imagination-machine",
+    "kind": "computer",
+    "name": "APF Imagination Machine",
+    "maker": "APF",
+    "wikidata": [],
+    "source_names": [
+      "APF - Imagination Machine"
+    ],
+    "releases": 103,
+    "games": 103,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "apf-mp1000",
+    "kind": "console",
+    "name": "APF MP-1000",
+    "maker": "APF",
+    "wikidata": [],
+    "source_names": [
+      "APF - MP-1000"
+    ],
+    "releases": 16,
+    "games": 16,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "apple-1",
+    "kind": "computer",
+    "name": "Apple I",
+    "maker": "Apple",
+    "wikidata": [],
+    "source_names": [
+      "Apple - I"
+    ],
+    "releases": 44,
+    "games": 44,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "apple-2",
+    "kind": "computer",
+    "name": "Apple II",
+    "maker": "Apple",
+    "wikidata": [
+      "Q3017175",
+      "Q201652",
+      "Q1761667"
+    ],
+    "source_names": [
+      "Apple - II",
+      "Apple - II Plus",
+      "Apple - IIe"
+    ],
+    "releases": 477,
+    "games": 477,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "apple-2gs",
+    "kind": "computer",
+    "name": "Apple IIGS",
+    "maker": "Apple",
+    "wikidata": [
+      "Q1282269"
+    ],
+    "source_names": [
+      "Apple - IIGS"
+    ],
+    "releases": 249,
+    "games": 249,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "apricot-pc-xi",
+    "kind": "computer",
+    "name": "Apricot PC Xi",
+    "maker": "ACT",
+    "wikidata": [],
+    "source_names": [
+      "ACT - Apricot PC Xi"
+    ],
+    "releases": 11,
+    "games": 11,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-3do",
+    "kind": "arcade",
+    "name": "American Laser Games 3DO-based Arcade",
+    "maker": "American Laser Games",
+    "wikidata": [],
+    "source_names": [
+      "American Laser Games - 3DO-based Arcade",
+      "Arcade - American Laser Games - 3DO-based Arcade"
+    ],
+    "releases": 5,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-cats",
+    "kind": "arcade",
+    "name": "Seibu CATS E-Touch",
+    "maker": "Seibu",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Seibu - CATS E-Touch"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-chihiro",
+    "kind": "arcade",
+    "name": "Sega Chihiro",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Sega - Chihiro",
+      "Arcade - Sega - Chihiro Satellite Terminal PC"
+    ],
+    "releases": 20,
+    "games": 14,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-cps3",
+    "kind": "arcade",
+    "name": "Capcom CP System III",
+    "maker": "Capcom",
+    "wikidata": [
+      "Q2634041"
+    ],
+    "source_names": [
+      "Arcade - Capcom - Play System III",
+      "Capcom - Play System III"
+    ],
+    "releases": 6,
+    "games": 6,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-e-amusement",
+    "kind": "arcade",
+    "name": "Konami e-Amusement",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Konami - e-Amusement"
+    ],
+    "releases": 49,
+    "games": 20,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-firebeat",
+    "kind": "arcade",
+    "name": "Konami FireBeat",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Konami - FireBeat"
+    ],
+    "releases": 10,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-it-eagle",
+    "kind": "arcade",
+    "name": "Incredible Technologies Eagle",
+    "maker": "Incredible Technologies",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Incredible Technologies - Eagle"
+    ],
+    "releases": 7,
+    "games": 6,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-konami-m2",
+    "kind": "arcade",
+    "name": "Konami M2",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Konami - M2",
+      "Konami - M2"
+    ],
+    "releases": 16,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-lindbergh",
+    "kind": "arcade",
+    "name": "Sega Lindbergh",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Sega - Lindbergh",
+      "Arcade - Sega - Lindbergh Satellite Terminal PC"
+    ],
+    "releases": 76,
+    "games": 42,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-megatouch-ion",
+    "kind": "arcade",
+    "name": "Merit Megatouch ION",
+    "maker": "Merit Industries",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Merit Industries - Megatouch ION",
+      "Merit Industries - Megatouch ION"
+    ],
+    "releases": 4,
+    "games": 3,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-namco-s12",
+    "kind": "arcade",
+    "name": "Namco System 12",
+    "maker": "Namco",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Namco - System 12"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-namco-s22",
+    "kind": "arcade",
+    "name": "Namco System 22",
+    "maker": "Namco",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Namco - System 22"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-namco-s246",
+    "kind": "arcade",
+    "name": "Namco System 246",
+    "maker": "Namco",
+    "wikidata": [
+      "Q3509087"
+    ],
+    "source_names": [
+      "Arcade - Namco - System 246"
+    ],
+    "releases": 11,
+    "games": 10,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-namco-s256",
+    "kind": "arcade",
+    "name": "Namco System 256",
+    "maker": "Namco",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Namco - System 256"
+    ],
+    "releases": 5,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-naomi",
+    "kind": "arcade",
+    "name": "Sega NAOMI",
+    "maker": "Sega",
+    "wikidata": [
+      "Q1369174"
+    ],
+    "source_names": [
+      "Arcade - Sega - Naomi",
+      "Arcade - Sega - Naomi Satellite Terminal PC",
+      "Sega - Naomi Satellite Terminal PC"
+    ],
+    "releases": 75,
+    "games": 63,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-naomi2",
+    "kind": "arcade",
+    "name": "Sega NAOMI 2",
+    "maker": "Sega",
+    "wikidata": [
+      "Q843916"
+    ],
+    "source_names": [
+      "Arcade - Sega - Naomi 2"
+    ],
+    "releases": 14,
+    "games": 8,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-new-jatre",
+    "kind": "arcade",
+    "name": "New Jatre CD-i based Arcade",
+    "maker": "New Jatre",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - New Jatre - CD-i based Arcade"
+    ],
+    "releases": 5,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-pc",
+    "kind": "arcade",
+    "name": "PC-based Arcade",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - PC-based",
+      "Arcade - PC-based Arcade"
+    ],
+    "releases": 23,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-photo-play",
+    "kind": "arcade",
+    "name": "Funworld Photo Play",
+    "maker": "Funworld",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Funworld - Photo Play"
+    ],
+    "releases": 17,
+    "games": 8,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-purikura",
+    "kind": "arcade",
+    "name": "Purikura",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Purikura",
+      "FuRyu & Omron - Purikura",
+      "Namco - Purikura"
+    ],
+    "releases": 37,
+    "games": 30,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-python2",
+    "kind": "arcade",
+    "name": "Konami Python 2",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Konami - Python 2",
+      "Konami - Python 2"
+    ],
+    "releases": 8,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-quizard",
+    "kind": "arcade",
+    "name": "TAB-Austria Quizard",
+    "maker": "TAB-Austria",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - TAB-Austria - Quizard"
+    ],
+    "releases": 10,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-ringedge",
+    "kind": "arcade",
+    "name": "Sega RingEdge",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Sega - RingEdge",
+      "Arcade - Sega - RingEdge 2"
+    ],
+    "releases": 100,
+    "games": 52,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-ringwide",
+    "kind": "arcade",
+    "name": "Sega RingWide",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Sega - RingWide"
+    ],
+    "releases": 9,
+    "games": 8,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-sega-alls",
+    "kind": "arcade",
+    "name": "Sega ALLS",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Sega - ALLS",
+      "Sega - ALLS"
+    ],
+    "releases": 56,
+    "games": 33,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-sega-nu",
+    "kind": "arcade",
+    "name": "Sega Nu",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Sega - Nu",
+      "Arcade - Sega - Nu 1.1",
+      "Arcade - Sega - Nu 2",
+      "Arcade - Sega - Nu SX",
+      "Sega - Nu",
+      "Sega - Nu 1.1",
+      "Sega - Nu 2",
+      "Sega - Nu SX"
+    ],
+    "releases": 131,
+    "games": 65,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-sourcecode",
+    "kind": "arcade",
+    "name": "Arcade (various)",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Arcade"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-system-gv",
+    "kind": "arcade",
+    "name": "Konami System GV",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Konami - System GV"
+    ],
+    "releases": 3,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-system573",
+    "kind": "arcade",
+    "name": "Konami System 573",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Konami - System 573"
+    ],
+    "releases": 44,
+    "games": 34,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcade-triforce",
+    "kind": "arcade",
+    "name": "Triforce",
+    "maker": "Namco / Sega / Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Arcade - Namco - Sega - Nintendo - Triforce"
+    ],
+    "releases": 22,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arcadia-2001",
+    "kind": "console",
+    "name": "Emerson Arcadia 2001",
+    "maker": "Emerson",
+    "wikidata": [
+      "Q1196518"
+    ],
+    "source_names": [
+      "Emerson - Arcadia 2001"
+    ],
+    "releases": 48,
+    "games": 48,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "arduboy",
+    "kind": "handheld",
+    "name": "Arduboy",
+    "maker": "Arduboy Inc",
+    "wikidata": [],
+    "source_names": [
+      "Arduboy Inc - Arduboy"
+    ],
+    "releases": 532,
+    "games": 531,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-2600",
+    "kind": "console",
+    "name": "Atari 2600",
+    "maker": "Atari",
+    "wikidata": [
+      "Q206261"
+    ],
+    "source_names": [
+      "Atari - Atari 2600"
+    ],
+    "releases": 926,
+    "games": 731,
+    "conflicts_open": 63,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-5200",
+    "kind": "console",
+    "name": "Atari 5200",
+    "maker": "Atari",
+    "wikidata": [
+      "Q743222"
+    ],
+    "source_names": [
+      "Atari - Atari 5200"
+    ],
+    "releases": 215,
+    "games": 119,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-7800",
+    "kind": "console",
+    "name": "Atari 7800",
+    "maker": "Atari",
+    "wikidata": [
+      "Q753600"
+    ],
+    "source_names": [
+      "Atari - Atari 7800"
+    ],
+    "releases": 252,
+    "games": 152,
+    "conflicts_open": 2,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-8bit",
+    "kind": "computer",
+    "name": "Atari 8-bit family",
+    "maker": "Atari",
+    "wikidata": [
+      "Q249075"
+    ],
+    "source_names": [
+      "Atari - 8-bit Family"
+    ],
+    "releases": 46,
+    "games": 46,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-jaguar",
+    "kind": "console",
+    "name": "Atari Jaguar",
+    "maker": "Atari",
+    "wikidata": [
+      "Q650601"
+    ],
+    "source_names": [
+      "Atari - Atari Jaguar"
+    ],
+    "releases": 286,
+    "games": 220,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-jaguar-cd",
+    "kind": "console",
+    "name": "Atari Jaguar CD",
+    "maker": "Atari",
+    "wikidata": [
+      "Q2739670"
+    ],
+    "source_names": [
+      "Atari - Jaguar CD Interactive Multimedia System"
+    ],
+    "releases": 59,
+    "games": 48,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-lynx",
+    "kind": "handheld",
+    "name": "Atari Lynx",
+    "maker": "Atari",
+    "wikidata": [
+      "Q753657"
+    ],
+    "source_names": [
+      "Atari - Atari Lynx"
+    ],
+    "releases": 438,
+    "games": 307,
+    "conflicts_open": 23,
+    "games_undumped": 0
+  },
+  {
+    "id": "atari-st",
+    "kind": "computer",
+    "name": "Atari ST",
+    "maker": "Atari",
+    "wikidata": [
+      "Q627302"
+    ],
+    "source_names": [
+      "Atari - Atari ST",
+      "Atari - ST series"
+    ],
+    "releases": 412,
+    "games": 412,
+    "conflicts_open": 3,
+    "games_undumped": 0
+  },
+  {
+    "id": "audio-cd",
+    "kind": "media",
+    "name": "Audio CD",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Audio CD"
+    ],
+    "releases": 7841,
+    "games": 5682,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "bally-astrocade",
+    "kind": "console",
+    "name": "Bally Astrocade",
+    "maker": "Bally",
+    "wikidata": [],
+    "source_names": [
+      "Bally - Astrocade"
+    ],
+    "releases": 79,
+    "games": 79,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "bandai-design-master",
+    "kind": "handheld",
+    "name": "Bandai Design Master Denshi Mangajuku",
+    "maker": "Bandai",
+    "wikidata": [],
+    "source_names": [
+      "Bandai - Design Master Denshi Mangajuku"
+    ],
+    "releases": 9,
+    "games": 9,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "bandai-rx78",
+    "kind": "computer",
+    "name": "Bandai Gundam RX-78",
+    "maker": "Bandai",
+    "wikidata": [],
+    "source_names": [
+      "Bandai - Gundam RX-78"
+    ],
+    "releases": 11,
+    "games": 11,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "bd-video",
+    "kind": "media",
+    "name": "BD-Video",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "BD-Video"
+    ],
+    "releases": 276,
+    "games": 219,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "beena",
+    "kind": "console",
+    "name": "Sega Beena",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Sega - Beena"
+    ],
+    "releases": 58,
+    "games": 57,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "c-plus4",
+    "kind": "computer",
+    "name": "Commodore Plus/4",
+    "maker": "Commodore",
+    "wikidata": [
+      "Q868568",
+      "Q76135548"
+    ],
+    "source_names": [
+      "Commodore - Plus-4"
+    ],
+    "releases": 18,
+    "games": 18,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "c64",
+    "kind": "computer",
+    "name": "Commodore 64",
+    "maker": "Commodore",
+    "wikidata": [
+      "Q99775"
+    ],
+    "source_names": [
+      "Commodore - Commodore 64"
+    ],
+    "releases": 3702,
+    "games": 3691,
+    "conflicts_open": 56,
+    "games_undumped": 0
+  },
+  {
+    "id": "casio-loopy",
+    "kind": "console",
+    "name": "Casio Loopy",
+    "maker": "Casio",
+    "wikidata": [],
+    "source_names": [
+      "Casio - Loopy"
+    ],
+    "releases": 12,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "casio-pv1000",
+    "kind": "console",
+    "name": "Casio PV-1000",
+    "maker": "Casio",
+    "wikidata": [
+      "Q60407"
+    ],
+    "source_names": [
+      "Casio - PV-1000"
+    ],
+    "releases": 13,
+    "games": 13,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "cd-i",
+    "kind": "console",
+    "name": "Philips CD-i",
+    "maker": "Philips",
+    "wikidata": [
+      "Q1023103"
+    ],
+    "source_names": [
+      "Philips - CD-i"
+    ],
+    "releases": 2683,
+    "games": 1903,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "cd-rom",
+    "kind": "media",
+    "name": "CD-ROM (non-game)",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "CD-ROM"
+    ],
+    "releases": 613,
+    "games": 612,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "channel-f",
+    "kind": "console",
+    "name": "Fairchild Channel F",
+    "maker": "Fairchild",
+    "wikidata": [
+      "Q1053294"
+    ],
+    "source_names": [
+      "Fairchild - Channel F"
+    ],
+    "releases": 37,
+    "games": 30,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "colecovision",
+    "kind": "console",
+    "name": "ColecoVision",
+    "maker": "Coleco",
+    "wikidata": [
+      "Q1046862"
+    ],
+    "source_names": [
+      "Coleco - ColecoVision"
+    ],
+    "releases": 201,
+    "games": 172,
+    "conflicts_open": 7,
+    "games_undumped": 0
+  },
+  {
+    "id": "compis",
+    "kind": "computer",
+    "name": "TeleNova Compis",
+    "maker": "TeleNova",
+    "wikidata": [],
+    "source_names": [
+      "TeleNova - Compis"
+    ],
+    "releases": 4,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "copera",
+    "kind": "other",
+    "name": "Yamaha Copera",
+    "maker": "Yamaha",
+    "wikidata": [],
+    "source_names": [
+      "Yamaha - Copera"
+    ],
+    "releases": 9,
+    "games": 9,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "creativision",
+    "kind": "console",
+    "name": "VTech CreatiVision",
+    "maker": "VTech",
+    "wikidata": [],
+    "source_names": [
+      "VTech - CreatiVision"
+    ],
+    "releases": 39,
+    "games": 23,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "cybiko",
+    "kind": "handheld",
+    "name": "Cybiko",
+    "maker": "Cybiko",
+    "wikidata": [],
+    "source_names": [
+      "Handheld - Cybiko"
+    ],
+    "releases": 2,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "dreamcast",
+    "kind": "console",
+    "name": "Dreamcast",
+    "maker": "Sega",
+    "wikidata": [
+      "Q184198"
+    ],
+    "source_names": [
+      "Sega - Dreamcast",
+      "Sega - DreamCast"
+    ],
+    "releases": 1647,
+    "games": 979,
+    "conflicts_open": 4,
+    "games_undumped": 0
+  },
+  {
+    "id": "dsi",
+    "kind": "handheld",
+    "name": "Nintendo DSi",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q637178",
+      "Q970428"
+    ],
+    "source_names": [
+      "Nintendo - Nintendo DSi"
+    ],
+    "releases": 2864,
+    "games": 1607,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "dvd-rom",
+    "kind": "media",
+    "name": "DVD-ROM (non-game)",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "DVD-ROM"
+    ],
+    "releases": 76,
+    "games": 75,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "dvd-video",
+    "kind": "media",
+    "name": "DVD-Video",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "DVD-Video"
+    ],
+    "releases": 3787,
+    "games": 3289,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "enhanced-cd",
+    "kind": "media",
+    "name": "Enhanced CD",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Enhanced CD"
+    ],
+    "releases": 266,
+    "games": 237,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "evercade",
+    "kind": "console",
+    "name": "Evercade",
+    "maker": "Blaze Entertainment",
+    "wikidata": [],
+    "source_names": [
+      "Blaze Entertainment - Evercade"
+    ],
+    "releases": 110,
+    "games": 110,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "famicom-network",
+    "kind": "console",
+    "name": "Family Computer Network System",
+    "maker": "Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Nintendo - Family Computer Network System"
+    ],
+    "releases": 29,
+    "games": 18,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "family-basic",
+    "kind": "computer",
+    "name": "Family BASIC",
+    "maker": "Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Nintendo - Family BASIC"
+    ],
+    "releases": 15,
+    "games": 15,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "fds",
+    "kind": "console",
+    "name": "Family Computer Disk System",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q135321"
+    ],
+    "source_names": [
+      "Nintendo - Family Computer Disk System"
+    ],
+    "releases": 408,
+    "games": 307,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "firecore",
+    "kind": "other",
+    "name": "Digital Media Cartridge (Firecore)",
+    "maker": "Firecore",
+    "wikidata": [],
+    "source_names": [
+      "Digital Media Cartridge - Firecore"
+    ],
+    "releases": 2,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "fisher-price-ixl",
+    "kind": "handheld",
+    "name": "Fisher-Price iXL",
+    "maker": "Mattel",
+    "wikidata": [],
+    "source_names": [
+      "Handheld - Mattel - Fisher-Price iXL"
+    ],
+    "releases": 26,
+    "games": 16,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "fm-7",
+    "kind": "computer",
+    "name": "Fujitsu FM-7",
+    "maker": "Fujitsu",
+    "wikidata": [
+      "Q2379925"
+    ],
+    "source_names": [
+      "Fujitsu - FM-7"
+    ],
+    "releases": 335,
+    "games": 335,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "fm-towns",
+    "kind": "computer",
+    "name": "FM Towns",
+    "maker": "Fujitsu",
+    "wikidata": [
+      "Q531896"
+    ],
+    "source_names": [
+      "Fujitsu - FM Towns",
+      "Fujitsu - FM Towns series"
+    ],
+    "releases": 1188,
+    "games": 1077,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "fmr50",
+    "kind": "computer",
+    "name": "Fujitsu FMR-50",
+    "maker": "Fujitsu",
+    "wikidata": [],
+    "source_names": [
+      "Fujitsu - FMR50"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "gamate",
+    "kind": "handheld",
+    "name": "Gamate",
+    "maker": "Bit Corporation",
+    "wikidata": [],
+    "source_names": [
+      "Bit Corporation - Gamate"
+    ],
+    "releases": 64,
+    "games": 62,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "game-and-watch",
+    "kind": "handheld",
+    "name": "Game & Watch",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q215034"
+    ],
+    "source_names": [
+      "Nintendo - Game & Watch"
+    ],
+    "releases": 53,
+    "games": 51,
+    "conflicts_open": 4,
+    "games_undumped": 0
+  },
+  {
+    "id": "game-com",
+    "kind": "handheld",
+    "name": "Tiger Game.com",
+    "maker": "Tiger",
+    "wikidata": [],
+    "source_names": [
+      "Tiger - Game.com"
+    ],
+    "releases": 25,
+    "games": 25,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "game-gear",
+    "kind": "handheld",
+    "name": "Game Gear",
+    "maker": "Sega",
+    "wikidata": [
+      "Q751719"
+    ],
+    "source_names": [
+      "Sega - Game Gear"
+    ],
+    "releases": 928,
+    "games": 474,
+    "conflicts_open": 63,
+    "games_undumped": 0
+  },
+  {
+    "id": "game-master",
+    "kind": "handheld",
+    "name": "Hartung Game Master",
+    "maker": "Hartung",
+    "wikidata": [],
+    "source_names": [
+      "Hartung - Game Master"
+    ],
+    "releases": 19,
+    "games": 19,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "game-pocket-computer",
+    "kind": "handheld",
+    "name": "Epoch Game Pocket Computer",
+    "maker": "Epoch",
+    "wikidata": [],
+    "source_names": [
+      "Epoch - Game Pocket Computer"
+    ],
+    "releases": 5,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "game-wave",
+    "kind": "console",
+    "name": "Game Wave Family Entertainment System",
+    "maker": "ZAPiT Games",
+    "wikidata": [],
+    "source_names": [
+      "ZAPiT Games - Game Wave Family Entertainment System"
+    ],
+    "releases": 20,
+    "games": 17,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "gamecube",
+    "kind": "console",
+    "name": "Nintendo GameCube",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q182172"
+    ],
+    "source_names": [
+      "Nintendo - GameCube",
+      "Nintendo - Nintendo GameCube"
+    ],
+    "releases": 2167,
+    "games": 964,
+    "conflicts_open": 5,
+    "games_undumped": 0
+  },
+  {
+    "id": "gameking",
+    "kind": "handheld",
+    "name": "Timetop GameKing",
+    "maker": "Timetop",
+    "wikidata": [],
+    "source_names": [
+      "Timetop - Gameking",
+      "Timetop - Gameking 3"
+    ],
+    "releases": 41,
+    "games": 40,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "gb",
+    "kind": "handheld",
+    "name": "Game Boy",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q186437"
+    ],
+    "source_names": [
+      "Nintendo - Game Boy"
+    ],
+    "releases": 2371,
+    "games": 1482,
+    "conflicts_open": 35,
+    "games_undumped": 0
+  },
+  {
+    "id": "gba",
+    "kind": "handheld",
+    "name": "Game Boy Advance",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q188642"
+    ],
+    "source_names": [
+      "Nintendo - Game Boy Advance"
+    ],
+    "releases": 7331,
+    "games": 5417,
+    "conflicts_open": 37,
+    "games_undumped": 0
+  },
+  {
+    "id": "gbc",
+    "kind": "handheld",
+    "name": "Game Boy Color",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q203992"
+    ],
+    "source_names": [
+      "Nintendo - Game Boy Color"
+    ],
+    "releases": 2707,
+    "games": 1651,
+    "conflicts_open": 24,
+    "games_undumped": 0
+  },
+  {
+    "id": "gizmondo",
+    "kind": "handheld",
+    "name": "Gizmondo",
+    "maker": "Tiger Telematics",
+    "wikidata": [
+      "Q909005"
+    ],
+    "source_names": [
+      "Tiger - Gizmondo"
+    ],
+    "releases": 27,
+    "games": 27,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "gp2x",
+    "kind": "handheld",
+    "name": "GP2X",
+    "maker": "GamePark",
+    "wikidata": [
+      "Q907531"
+    ],
+    "source_names": [
+      "GamePark - GP2X"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "gp32",
+    "kind": "handheld",
+    "name": "GP32",
+    "maker": "GamePark",
+    "wikidata": [],
+    "source_names": [
+      "GamePark - GP32"
+    ],
+    "releases": 35,
+    "games": 22,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "hd-dvd-video",
+    "kind": "media",
+    "name": "HD DVD-Video",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "HD DVD-Video"
+    ],
+    "releases": 7,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "hitachi-s1",
+    "kind": "computer",
+    "name": "Hitachi S1",
+    "maker": "Hitachi",
+    "wikidata": [],
+    "source_names": [
+      "Hitachi - S1"
+    ],
+    "releases": 6,
+    "games": 6,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "hyperscan",
+    "kind": "console",
+    "name": "Mattel HyperScan",
+    "maker": "Mattel",
+    "wikidata": [],
+    "source_names": [
+      "Mattel - HyperScan"
+    ],
+    "releases": 8,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "intellivision",
+    "kind": "console",
+    "name": "Intellivision",
+    "maker": "Mattel",
+    "wikidata": [
+      "Q1061441"
+    ],
+    "source_names": [
+      "Mattel - Intellivision"
+    ],
+    "releases": 265,
+    "games": 222,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "ion",
+    "kind": "console",
+    "name": "Hasbro iON",
+    "maker": "Hasbro",
+    "wikidata": [],
+    "source_names": [
+      "Hasbro - iON Educational Gaming System"
+    ],
+    "releases": 9,
+    "games": 9,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ique",
+    "kind": "console",
+    "name": "iQue Player",
+    "maker": "iQue",
+    "wikidata": [
+      "Q285025"
+    ],
+    "source_names": [
+      "iQue - iQue"
+    ],
+    "releases": 80,
+    "games": 80,
+    "conflicts_open": 36,
+    "games_undumped": 0
+  },
+  {
+    "id": "j2me",
+    "kind": "mobile",
+    "name": "Java ME",
+    "maker": "Sun",
+    "wikidata": [
+      "Q193828"
+    ],
+    "source_names": [
+      "Mobile - J2ME"
+    ],
+    "releases": 309,
+    "games": 254,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "kiss-site",
+    "kind": "other",
+    "name": "Tomy Kiss-Site",
+    "maker": "Tomy",
+    "wikidata": [],
+    "source_names": [
+      "Tomy - Kiss-Site"
+    ],
+    "releases": 30,
+    "games": 30,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "konami-picno",
+    "kind": "other",
+    "name": "Konami Picno",
+    "maker": "Konami",
+    "wikidata": [],
+    "source_names": [
+      "Konami - Picno"
+    ],
+    "releases": 20,
+    "games": 20,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "leapfrog-explorer",
+    "kind": "handheld",
+    "name": "LeapFrog Explorer",
+    "maker": "LeapFrog",
+    "wikidata": [],
+    "source_names": [
+      "LeapFrog - Explorer"
+    ],
+    "releases": 88,
+    "games": 77,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "leappad",
+    "kind": "other",
+    "name": "LeapFrog LeapPad",
+    "maker": "LeapFrog",
+    "wikidata": [],
+    "source_names": [
+      "LeapFrog - LeapPad",
+      "LeapFrog - My First LeapPad"
+    ],
+    "releases": 14,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "leapster",
+    "kind": "handheld",
+    "name": "LeapFrog Leapster",
+    "maker": "LeapFrog",
+    "wikidata": [],
+    "source_names": [
+      "LeapFrog - Leapster"
+    ],
+    "releases": 169,
+    "games": 87,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "little-jammer",
+    "kind": "other",
+    "name": "Bandai Little Jammer",
+    "maker": "Bandai",
+    "wikidata": [],
+    "source_names": [
+      "Bandai Little Jammer",
+      "Bandai Little Jammer Pro"
+    ],
+    "releases": 65,
+    "games": 65,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "macintosh",
+    "kind": "computer",
+    "name": "Apple Macintosh",
+    "maker": "Apple",
+    "wikidata": [
+      "Q75687",
+      "Q13522376"
+    ],
+    "source_names": [
+      "Apple - Macintosh"
+    ],
+    "releases": 2459,
+    "games": 2010,
+    "conflicts_open": 6,
+    "games_undumped": 0
+  },
+  {
+    "id": "master-system",
+    "kind": "console",
+    "name": "Master System / Mark III",
+    "maker": "Sega",
+    "wikidata": [
+      "Q209868"
+    ],
+    "source_names": [
+      "Sega - Master System - Mark III"
+    ],
+    "releases": 1249,
+    "games": 780,
+    "conflicts_open": 98,
+    "games_undumped": 0
+  },
+  {
+    "id": "mbc-550",
+    "kind": "computer",
+    "name": "Sanyo MBC-550",
+    "maker": "Sanyo",
+    "wikidata": [],
+    "source_names": [
+      "Sanyo - MBC-550"
+    ],
+    "releases": 2,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "mega-cd",
+    "kind": "console",
+    "name": "Mega CD / Sega CD",
+    "maker": "Sega",
+    "wikidata": [
+      "Q1047516"
+    ],
+    "source_names": [
+      "Sega - Mega CD & Sega CD",
+      "Sega - Sega Mega CD + Sega CD"
+    ],
+    "releases": 591,
+    "games": 273,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "mega-drive",
+    "kind": "console",
+    "name": "Mega Drive / Genesis",
+    "maker": "Sega",
+    "wikidata": [
+      "Q10676"
+    ],
+    "source_names": [
+      "Sega - Mega Drive - Genesis"
+    ],
+    "releases": 3946,
+    "games": 1801,
+    "conflicts_open": 357,
+    "games_undumped": 0
+  },
+  {
+    "id": "mega-duck",
+    "kind": "handheld",
+    "name": "Mega Duck",
+    "maker": "Welback",
+    "wikidata": [],
+    "source_names": [
+      "Welback - Mega Duck"
+    ],
+    "releases": 26,
+    "games": 26,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "mobigo",
+    "kind": "handheld",
+    "name": "VTech MobiGo",
+    "maker": "VTech",
+    "wikidata": [],
+    "source_names": [
+      "VTech - Mobigo"
+    ],
+    "releases": 62,
+    "games": 46,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "mp3-disc",
+    "kind": "media",
+    "name": "MP3 disc",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "MP3 Audio Disc",
+      "MP3 CD"
+    ],
+    "releases": 57,
+    "games": 32,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "msx",
+    "kind": "computer",
+    "name": "MSX",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q853547"
+    ],
+    "source_names": [
+      "Microsoft - MSX"
+    ],
+    "releases": 954,
+    "games": 624,
+    "conflicts_open": 12,
+    "games_undumped": 0
+  },
+  {
+    "id": "msx2",
+    "kind": "computer",
+    "name": "MSX2",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q11232203"
+    ],
+    "source_names": [
+      "Microsoft - MSX2"
+    ],
+    "releases": 202,
+    "games": 158,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "my-vision",
+    "kind": "console",
+    "name": "Nichibutsu My Vision",
+    "maker": "Nichibutsu",
+    "wikidata": [],
+    "source_names": [
+      "Nichibutsu - My Vision"
+    ],
+    "releases": 4,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "mz-2200",
+    "kind": "computer",
+    "name": "Sharp MZ-2200",
+    "maker": "Sharp",
+    "wikidata": [],
+    "source_names": [
+      "Sharp - MZ-2200"
+    ],
+    "releases": 9,
+    "games": 9,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "mz-700",
+    "kind": "computer",
+    "name": "Sharp MZ-700",
+    "maker": "Sharp",
+    "wikidata": [
+      "Q2285259"
+    ],
+    "source_names": [
+      "Sharp - MZ-700"
+    ],
+    "releases": 7,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "n-gage",
+    "kind": "mobile",
+    "name": "N-Gage",
+    "maker": "Nokia",
+    "wikidata": [
+      "Q336434",
+      "Q2447314"
+    ],
+    "source_names": [
+      "Nokia - N-Gage"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "n64",
+    "kind": "console",
+    "name": "Nintendo 64",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q184839"
+    ],
+    "source_names": [
+      "Nintendo - Nintendo 64"
+    ],
+    "releases": 1268,
+    "games": 511,
+    "conflicts_open": 10,
+    "games_undumped": 0
+  },
+  {
+    "id": "naviken",
+    "kind": "other",
+    "name": "Navisoft Naviken",
+    "maker": "Navisoft",
+    "wikidata": [],
+    "source_names": [
+      "Navisoft - Naviken"
+    ],
+    "releases": 11,
+    "games": 10,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "nds",
+    "kind": "handheld",
+    "name": "Nintendo DS",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q170323"
+    ],
+    "source_names": [
+      "Nintendo - Nintendo DS"
+    ],
+    "releases": 700,
+    "games": 691,
+    "conflicts_open": 3,
+    "games_undumped": 0
+  },
+  {
+    "id": "neo-geo-cd",
+    "kind": "console",
+    "name": "Neo Geo CD",
+    "maker": "SNK",
+    "wikidata": [
+      "Q2703883"
+    ],
+    "source_names": [
+      "SNK - Neo Geo CD"
+    ],
+    "releases": 113,
+    "games": 102,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "nes",
+    "kind": "console",
+    "name": "Nintendo Entertainment System",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q172742",
+      "Q491640"
+    ],
+    "source_names": [
+      "Nintendo - Nintendo Entertainment System"
+    ],
+    "releases": 7752,
+    "games": 3799,
+    "conflicts_open": 170,
+    "games_undumped": 0
+  },
+  {
+    "id": "new-3ds",
+    "kind": "handheld",
+    "name": "New Nintendo 3DS",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q17679679"
+    ],
+    "source_names": [
+      "Nintendo - New Nintendo 3DS"
+    ],
+    "releases": 136,
+    "games": 122,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "newton",
+    "kind": "mobile",
+    "name": "Apple Newton",
+    "maker": "Apple",
+    "wikidata": [],
+    "source_names": [
+      "Handheld - Apple - Newton"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ngp",
+    "kind": "handheld",
+    "name": "Neo Geo Pocket",
+    "maker": "SNK",
+    "wikidata": [
+      "Q939881"
+    ],
+    "source_names": [
+      "SNK - NeoGeo Pocket"
+    ],
+    "releases": 13,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ngpc",
+    "kind": "handheld",
+    "name": "Neo Geo Pocket Color",
+    "maker": "SNK",
+    "wikidata": [
+      "Q1977455"
+    ],
+    "source_names": [
+      "SNK - NeoGeo Pocket Color"
+    ],
+    "releases": 128,
+    "games": 76,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "nintendo-kiosk",
+    "kind": "other",
+    "name": "Nintendo Kiosk Video",
+    "maker": "Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Nintendo - Kiosk Video Compact Flash"
+    ],
+    "releases": 4,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "nintendo-misc",
+    "kind": "other",
+    "name": "Nintendo (miscellaneous)",
+    "maker": "Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Nintendo - Misc",
+      "Nintendo - Wallpapers"
+    ],
+    "releases": 469,
+    "games": 459,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "nuon",
+    "kind": "console",
+    "name": "NUON",
+    "maker": "VM Labs",
+    "wikidata": [
+      "Q3111078"
+    ],
+    "source_names": [
+      "VM Labs - NUON",
+      "VM Labs - Nuon"
+    ],
+    "releases": 45,
+    "games": 41,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "obscure-gamers",
+    "kind": "other",
+    "name": "Obscure Gamers (unofficial collection)",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Obscure Gamers"
+    ],
+    "releases": 60,
+    "games": 60,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "odyssey2",
+    "kind": "console",
+    "name": "Magnavox Odyssey 2",
+    "maker": "Magnavox",
+    "wikidata": [
+      "Q576932"
+    ],
+    "source_names": [
+      "Magnavox - Odyssey 2"
+    ],
+    "releases": 133,
+    "games": 84,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "omni",
+    "kind": "other",
+    "name": "Milton Bradley Omni",
+    "maker": "Milton Bradley",
+    "wikidata": [],
+    "source_names": [
+      "Milton-Bradley - Omni"
+    ],
+    "releases": 13,
+    "games": 13,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ouya",
+    "kind": "console",
+    "name": "Ouya",
+    "maker": "Ouya",
+    "wikidata": [
+      "Q1391641"
+    ],
+    "source_names": [
+      "Ouya - Ouya"
+    ],
+    "releases": 1782,
+    "games": 1782,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "palm-os",
+    "kind": "mobile",
+    "name": "Palm OS",
+    "maker": "Palm",
+    "wikidata": [
+      "Q274582"
+    ],
+    "source_names": [
+      "Handheld - Palm OS",
+      "Mobile - Palm OS"
+    ],
+    "releases": 781,
+    "games": 521,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "panasonic-m2",
+    "kind": "console",
+    "name": "Panasonic M2",
+    "maker": "Panasonic",
+    "wikidata": [],
+    "source_names": [
+      "Panasonic - M2"
+    ],
+    "releases": 6,
+    "games": 6,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pasopia",
+    "kind": "computer",
+    "name": "Toshiba Pasopia",
+    "maker": "Toshiba",
+    "wikidata": [],
+    "source_names": [
+      "Toshiba - Pasopia"
+    ],
+    "releases": 13,
+    "games": 13,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pc",
+    "kind": "computer",
+    "name": "IBM PC compatible",
+    "maker": "IBM",
+    "wikidata": [
+      "Q751046",
+      "Q170434",
+      "Q47604",
+      "Q737508",
+      "Q495432",
+      "Q609733",
+      "Q202712",
+      "Q1419081"
+    ],
+    "source_names": [
+      "IBM - PC and Compatibles",
+      "IBM - PC Compatible",
+      "IBM - PC compatible"
+    ],
+    "releases": 71888,
+    "games": 41329,
+    "conflicts_open": 32,
+    "games_undumped": 0
+  },
+  {
+    "id": "pc-88",
+    "kind": "computer",
+    "name": "NEC PC-8800 series",
+    "maker": "NEC",
+    "wikidata": [
+      "Q1338888"
+    ],
+    "source_names": [
+      "NEC - PC-88",
+      "NEC - PC-88 series"
+    ],
+    "releases": 8,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pc-98",
+    "kind": "computer",
+    "name": "NEC PC-9800 series",
+    "maker": "NEC",
+    "wikidata": [
+      "Q183505",
+      "Q109359720"
+    ],
+    "source_names": [
+      "NEC - PC-98",
+      "NEC - PC-98 series"
+    ],
+    "releases": 198,
+    "games": 192,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pc-engine",
+    "kind": "console",
+    "name": "PC Engine / TurboGrafx-16",
+    "maker": "NEC",
+    "wikidata": [
+      "Q1057377"
+    ],
+    "source_names": [
+      "NEC - PC Engine - TurboGrafx-16"
+    ],
+    "releases": 510,
+    "games": 364,
+    "conflicts_open": 74,
+    "games_undumped": 0
+  },
+  {
+    "id": "pc-engine-cd",
+    "kind": "console",
+    "name": "PC Engine CD / TurboGrafx-CD",
+    "maker": "NEC",
+    "wikidata": [
+      "Q10854461"
+    ],
+    "source_names": [
+      "NEC - PC Engine CD & TurboGrafx CD",
+      "NEC - PC Engine CD + TurboGrafx CD"
+    ],
+    "releases": 564,
+    "games": 447,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pc-fx",
+    "kind": "console",
+    "name": "PC-FX",
+    "maker": "NEC",
+    "wikidata": [
+      "Q1136902"
+    ],
+    "source_names": [
+      "NEC - PC-FX & PC-FXGA"
+    ],
+    "releases": 79,
+    "games": 70,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "photo-cd",
+    "kind": "media",
+    "name": "Photo CD",
+    "maker": "Kodak",
+    "wikidata": [],
+    "source_names": [
+      "Photo CD"
+    ],
+    "releases": 322,
+    "games": 298,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pico",
+    "kind": "console",
+    "name": "Sega Pico",
+    "maker": "Sega",
+    "wikidata": [
+      "Q1374482"
+    ],
+    "source_names": [
+      "Sega - PICO"
+    ],
+    "releases": 439,
+    "games": 249,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pippin",
+    "kind": "console",
+    "name": "Apple Pippin",
+    "maker": "Apple / Bandai",
+    "wikidata": [
+      "Q15015195"
+    ],
+    "source_names": [
+      "Apple - Pippin",
+      "Apple-Bandai - Pippin"
+    ],
+    "releases": 121,
+    "games": 117,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "playdia",
+    "kind": "console",
+    "name": "Bandai Playdia",
+    "maker": "Bandai",
+    "wikidata": [],
+    "source_names": [
+      "Bandai - Playdia Quick Interactive System"
+    ],
+    "releases": 39,
+    "games": 39,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pocket-challenge-v2",
+    "kind": "handheld",
+    "name": "Pocket Challenge V2",
+    "maker": "Benesse",
+    "wikidata": [],
+    "source_names": [
+      "Benesse - Pocket Challenge V2"
+    ],
+    "releases": 76,
+    "games": 76,
+    "conflicts_open": 5,
+    "games_undumped": 0
+  },
+  {
+    "id": "pocket-challenge-w",
+    "kind": "handheld",
+    "name": "Pocket Challenge W",
+    "maker": "Benesse",
+    "wikidata": [],
+    "source_names": [
+      "Benesse - Pocket Challenge W"
+    ],
+    "releases": 78,
+    "games": 69,
+    "conflicts_open": 2,
+    "games_undumped": 0
+  },
+  {
+    "id": "pocket-pc",
+    "kind": "mobile",
+    "name": "Pocket PC",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q29758"
+    ],
+    "source_names": [
+      "Handheld - Microsoft - Pocket PC",
+      "Microsoft - Pocket PC",
+      "Mobile - Pocket PC"
+    ],
+    "releases": 533,
+    "games": 184,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "pokemon-mini",
+    "kind": "handheld",
+    "name": "Pokémon Mini",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q1759168"
+    ],
+    "source_names": [
+      "Nintendo - Pokemon Mini"
+    ],
+    "releases": 46,
+    "games": 22,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "polymega",
+    "kind": "console",
+    "name": "Polymega",
+    "maker": "Playmaji",
+    "wikidata": [],
+    "source_names": [
+      "Playmaji - Polymega"
+    ],
+    "releases": 3,
+    "games": 3,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "project-egg",
+    "kind": "other",
+    "name": "Project EGG",
+    "maker": "D4 Enterprise",
+    "wikidata": [],
+    "source_names": [
+      "Project EGG"
+    ],
+    "releases": 1469,
+    "games": 962,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "prologue-21",
+    "kind": "other",
+    "name": "Sega Prologue 21",
+    "maker": "Sega",
+    "wikidata": [],
+    "source_names": [
+      "Sega - Prologue 21 Multimedia Karaoke System"
+    ],
+    "releases": 30,
+    "games": 11,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps-mobile",
+    "kind": "mobile",
+    "name": "PlayStation Mobile",
+    "maker": "Sony",
+    "wikidata": [],
+    "source_names": [
+      "Sony - PlayStation Mobile"
+    ],
+    "releases": 1169,
+    "games": 1169,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps-vita",
+    "kind": "handheld",
+    "name": "PlayStation Vita",
+    "maker": "Sony",
+    "wikidata": [
+      "Q188808"
+    ],
+    "source_names": [
+      "Sony - PlayStation Vita"
+    ],
+    "releases": 51,
+    "games": 51,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps1",
+    "kind": "console",
+    "name": "PlayStation",
+    "maker": "Sony",
+    "wikidata": [
+      "Q10677"
+    ],
+    "source_names": [
+      "Sony - PlayStation"
+    ],
+    "releases": 12786,
+    "games": 7211,
+    "conflicts_open": 59,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps2",
+    "kind": "console",
+    "name": "PlayStation 2",
+    "maker": "Sony",
+    "wikidata": [
+      "Q10680"
+    ],
+    "source_names": [
+      "Sony - PlayStation 2"
+    ],
+    "releases": 12242,
+    "games": 5829,
+    "conflicts_open": 44,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps3",
+    "kind": "console",
+    "name": "PlayStation 3",
+    "maker": "Sony",
+    "wikidata": [
+      "Q10683"
+    ],
+    "source_names": [
+      "Sony - PlayStation 3"
+    ],
+    "releases": 5556,
+    "games": 2900,
+    "conflicts_open": 13,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps4",
+    "kind": "console",
+    "name": "PlayStation 4",
+    "maker": "Sony",
+    "wikidata": [
+      "Q5014725"
+    ],
+    "source_names": [
+      "Sony - PlayStation 4"
+    ],
+    "releases": 11056,
+    "games": 9612,
+    "conflicts_open": 50,
+    "games_undumped": 0
+  },
+  {
+    "id": "ps5",
+    "kind": "console",
+    "name": "PlayStation 5",
+    "maker": "Sony",
+    "wikidata": [
+      "Q63184502"
+    ],
+    "source_names": [
+      "Sony - PlayStation 5"
+    ],
+    "releases": 604,
+    "games": 495,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "psion",
+    "kind": "mobile",
+    "name": "Psion",
+    "maker": "Psion",
+    "wikidata": [],
+    "source_names": [
+      "Handheld - Psion",
+      "Psion"
+    ],
+    "releases": 7,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "psp",
+    "kind": "handheld",
+    "name": "PlayStation Portable",
+    "maker": "Sony",
+    "wikidata": [
+      "Q170325"
+    ],
+    "source_names": [
+      "Sony - PlayStation Portable"
+    ],
+    "releases": 15812,
+    "games": 12598,
+    "conflicts_open": 61,
+    "games_undumped": 0
+  },
+  {
+    "id": "psx-cheat-updates",
+    "kind": "other",
+    "name": "Datel PlayStation Cheat Device Updates",
+    "maker": "Datel",
+    "wikidata": [],
+    "source_names": [
+      "Datel - PlayStation Cheat Device Updates"
+    ],
+    "releases": 34,
+    "games": 24,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "satellaview",
+    "kind": "console",
+    "name": "Satellaview",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q1193565"
+    ],
+    "source_names": [
+      "Nintendo - Satellaview"
+    ],
+    "releases": 622,
+    "games": 619,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "saturn",
+    "kind": "console",
+    "name": "Sega Saturn",
+    "maker": "Sega",
+    "wikidata": [
+      "Q200912"
+    ],
+    "source_names": [
+      "Sega - Saturn",
+      "Sega - Sega Saturn"
+    ],
+    "releases": 2529,
+    "games": 1321,
+    "conflicts_open": 10,
+    "games_undumped": 0
+  },
+  {
+    "id": "sg-1000",
+    "kind": "console",
+    "name": "SG-1000 / SC-3000",
+    "maker": "Sega",
+    "wikidata": [
+      "Q1136956",
+      "Q1322287"
+    ],
+    "source_names": [
+      "Sega - SG-1000 - SC-3000"
+    ],
+    "releases": 247,
+    "games": 124,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "sgi-indigo",
+    "kind": "computer",
+    "name": "SGI Indigo",
+    "maker": "SGI",
+    "wikidata": [],
+    "source_names": [
+      "SGI - Indigo series"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "snes",
+    "kind": "console",
+    "name": "Super Nintendo Entertainment System",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q183259"
+    ],
+    "source_names": [
+      "Nintendo - Super Nintendo Entertainment System"
+    ],
+    "releases": 4406,
+    "games": 2026,
+    "conflicts_open": 347,
+    "games_undumped": 0
+  },
+  {
+    "id": "sony-ebook",
+    "kind": "other",
+    "name": "Sony Electronic Book",
+    "maker": "Sony",
+    "wikidata": [],
+    "source_names": [
+      "Sony - Electronic Book",
+      "Sony Electronic Book"
+    ],
+    "releases": 38,
+    "games": 36,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "sourcecode-various",
+    "kind": "other",
+    "name": "Source code (various)",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Various"
+    ],
+    "releases": 28,
+    "games": 28,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "studio-2",
+    "kind": "console",
+    "name": "RCA Studio II",
+    "maker": "RCA",
+    "wikidata": [],
+    "source_names": [
+      "RCA - Studio II"
+    ],
+    "releases": 19,
+    "games": 19,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "studybox",
+    "kind": "other",
+    "name": "Fukutake StudyBox",
+    "maker": "Fukutake Publishing",
+    "wikidata": [],
+    "source_names": [
+      "Fukutake Publishing - StudyBox"
+    ],
+    "releases": 13,
+    "games": 13,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "sufami-turbo",
+    "kind": "console",
+    "name": "Sufami Turbo",
+    "maker": "Bandai",
+    "wikidata": [],
+    "source_names": [
+      "Nintendo - Sufami Turbo"
+    ],
+    "releases": 13,
+    "games": 13,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "sun-ultra",
+    "kind": "computer",
+    "name": "Sun Ultra",
+    "maker": "Sun Microsystems",
+    "wikidata": [],
+    "source_names": [
+      "Sun Microsystems - Ultra"
+    ],
+    "releases": 9,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "super-acan",
+    "kind": "console",
+    "name": "Funtech Super A'Can",
+    "maker": "Funtech",
+    "wikidata": [],
+    "source_names": [
+      "Funtech - Super Acan"
+    ],
+    "releases": 12,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "super-cassette-vision",
+    "kind": "console",
+    "name": "Epoch Super Cassette Vision",
+    "maker": "Epoch",
+    "wikidata": [
+      "Q8018077"
+    ],
+    "source_names": [
+      "Epoch - Super Cassette Vision"
+    ],
+    "releases": 34,
+    "games": 32,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "super-mario-maker",
+    "kind": "other",
+    "name": "Super Mario Maker courses (unofficial collection)",
+    "maker": "Nintendo",
+    "wikidata": [],
+    "source_names": [
+      "Super Mario Maker Courses"
+    ],
+    "releases": 1001,
+    "games": 1001,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "supergrafx",
+    "kind": "console",
+    "name": "PC Engine SuperGrafx",
+    "maker": "NEC",
+    "wikidata": [
+      "Q202375"
+    ],
+    "source_names": [
+      "NEC - PC Engine SuperGrafx"
+    ],
+    "releases": 7,
+    "games": 7,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "supervision",
+    "kind": "handheld",
+    "name": "Watara Supervision",
+    "maker": "Watara",
+    "wikidata": [],
+    "source_names": [
+      "Watara - Supervision"
+    ],
+    "releases": 74,
+    "games": 70,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "symbian",
+    "kind": "mobile",
+    "name": "Symbian",
+    "maker": "Nokia",
+    "wikidata": [
+      "Q483318"
+    ],
+    "source_names": [
+      "Handheld - Symbian",
+      "Mobile - Symbian"
+    ],
+    "releases": 30,
+    "games": 24,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ti-99-4a",
+    "kind": "computer",
+    "name": "TI-99/4A",
+    "maker": "Texas Instruments",
+    "wikidata": [
+      "Q454390"
+    ],
+    "source_names": [
+      "Texas Instruments - TI-99-4A"
+    ],
+    "releases": 9,
+    "games": 9,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "ti-calculators",
+    "kind": "handheld",
+    "name": "Texas Instruments calculators",
+    "maker": "Texas Instruments",
+    "wikidata": [],
+    "source_names": [
+      "Handheld - Texas Instruments - TI series"
+    ],
+    "releases": 7,
+    "games": 3,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "v-flash",
+    "kind": "console",
+    "name": "VTech V.Flash / V.Smile Pro",
+    "maker": "VTech",
+    "wikidata": [],
+    "source_names": [
+      "VTech - V.Flash & V.Smile Pro"
+    ],
+    "releases": 51,
+    "games": 15,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "v-smile",
+    "kind": "console",
+    "name": "VTech V.Smile",
+    "maker": "VTech",
+    "wikidata": [],
+    "source_names": [
+      "VTech - V.Smile"
+    ],
+    "releases": 463,
+    "games": 85,
+    "conflicts_open": 22,
+    "games_undumped": 0
+  },
+  {
+    "id": "vc4000",
+    "kind": "console",
+    "name": "Interton VC 4000",
+    "maker": "Interton",
+    "wikidata": [],
+    "source_names": [
+      "Interton - VC 4000"
+    ],
+    "releases": 57,
+    "games": 57,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vectrex",
+    "kind": "console",
+    "name": "Vectrex",
+    "maker": "GCE",
+    "wikidata": [
+      "Q767631"
+    ],
+    "source_names": [
+      "GCE - Vectrex"
+    ],
+    "releases": 48,
+    "games": 39,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vg-documents",
+    "kind": "collection",
+    "name": "Video game documents",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Video Game Documents"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vg-magazines",
+    "kind": "collection",
+    "name": "Video game magazine scans",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Video Game Magazine Scans"
+    ],
+    "releases": 596,
+    "games": 596,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vg-manuals",
+    "kind": "collection",
+    "name": "Video game manual scans",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Video Game Manual Scans"
+    ],
+    "releases": 3,
+    "games": 3,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vg-osts",
+    "kind": "collection",
+    "name": "Video game soundtracks",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Video Game OSTs"
+    ],
+    "releases": 458,
+    "games": 438,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vg-scans",
+    "kind": "collection",
+    "name": "Video game scans",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Video Game Scans"
+    ],
+    "releases": 215,
+    "games": 211,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vic20",
+    "kind": "computer",
+    "name": "Commodore VIC-20",
+    "maker": "Commodore",
+    "wikidata": [
+      "Q918232"
+    ],
+    "source_names": [
+      "Commodore - VIC-20"
+    ],
+    "releases": 293,
+    "games": 293,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "video-cd",
+    "kind": "media",
+    "name": "Video CD",
+    "maker": "",
+    "wikidata": [],
+    "source_names": [
+      "Video CD"
+    ],
+    "releases": 627,
+    "games": 269,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "videonow",
+    "kind": "media",
+    "name": "Hasbro VideoNow",
+    "maker": "Hasbro",
+    "wikidata": [],
+    "source_names": [
+      "Hasbro - VideoNow",
+      "Hasbro - VideoNow Color",
+      "Hasbro - VideoNow Jr.",
+      "Hasbro - VideoNow XP"
+    ],
+    "releases": 148,
+    "games": 65,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "videopac-plus",
+    "kind": "console",
+    "name": "Philips Videopac+",
+    "maker": "Philips",
+    "wikidata": [],
+    "source_names": [
+      "Philips - Videopac+"
+    ],
+    "releases": 34,
+    "games": 27,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "virtual-boy",
+    "kind": "console",
+    "name": "Virtual Boy",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q164651"
+    ],
+    "source_names": [
+      "Nintendo - Virtual Boy"
+    ],
+    "releases": 81,
+    "games": 54,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vis",
+    "kind": "console",
+    "name": "Memorex VIS",
+    "maker": "Memorex",
+    "wikidata": [],
+    "source_names": [
+      "Memorex - Visual Information System"
+    ],
+    "releases": 72,
+    "games": 71,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "visicom",
+    "kind": "console",
+    "name": "Toshiba Visicom",
+    "maker": "Toshiba",
+    "wikidata": [],
+    "source_names": [
+      "Toshiba - Visicom"
+    ],
+    "releases": 7,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "vtech-laptop",
+    "kind": "computer",
+    "name": "VTech Learning Laptop",
+    "maker": "VTech",
+    "wikidata": [],
+    "source_names": [
+      "VTech - Learning Laptop"
+    ],
+    "releases": 1,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "wii",
+    "kind": "console",
+    "name": "Wii",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q8079",
+      "Q2014637"
+    ],
+    "source_names": [
+      "Nintendo - Wii"
+    ],
+    "releases": 4031,
+    "games": 1913,
+    "conflicts_open": 19,
+    "games_undumped": 0
+  },
+  {
+    "id": "wii-u",
+    "kind": "console",
+    "name": "Wii U",
+    "maker": "Nintendo",
+    "wikidata": [
+      "Q56942"
+    ],
+    "source_names": [
+      "Nintendo - Wii U"
+    ],
+    "releases": 691,
+    "games": 398,
+    "conflicts_open": 1,
+    "games_undumped": 0
+  },
+  {
+    "id": "wonderswan",
+    "kind": "handheld",
+    "name": "WonderSwan",
+    "maker": "Bandai",
+    "wikidata": [
+      "Q1065792"
+    ],
+    "source_names": [
+      "Bandai - WonderSwan"
+    ],
+    "releases": 257,
+    "games": 228,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "wonderswan-color",
+    "kind": "handheld",
+    "name": "WonderSwan Color",
+    "maker": "Bandai",
+    "wikidata": [
+      "Q1048035"
+    ],
+    "source_names": [
+      "Bandai - WonderSwan Color"
+    ],
+    "releases": 254,
+    "games": 217,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "x1",
+    "kind": "computer",
+    "name": "Sharp X1",
+    "maker": "Sharp",
+    "wikidata": [
+      "Q2710884"
+    ],
+    "source_names": [
+      "Sharp - X1"
+    ],
+    "releases": 8,
+    "games": 8,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "x68000",
+    "kind": "computer",
+    "name": "Sharp X68000",
+    "maker": "Sharp",
+    "wikidata": [
+      "Q1758277"
+    ],
+    "source_names": [
+      "Sharp - X68000"
+    ],
+    "releases": 35,
+    "games": 31,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "xbox",
+    "kind": "console",
+    "name": "Xbox",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q132020"
+    ],
+    "source_names": [
+      "Microsoft - Xbox"
+    ],
+    "releases": 2716,
+    "games": 1252,
+    "conflicts_open": 10,
+    "games_undumped": 0
+  },
+  {
+    "id": "xbox-360",
+    "kind": "console",
+    "name": "Xbox 360",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q48263"
+    ],
+    "source_names": [
+      "Microsoft - Xbox 360"
+    ],
+    "releases": 22811,
+    "games": 20887,
+    "conflicts_open": 24,
+    "games_undumped": 0
+  },
+  {
+    "id": "xbox-one",
+    "kind": "console",
+    "name": "Xbox One",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q13361286"
+    ],
+    "source_names": [
+      "Microsoft - Xbox One"
+    ],
+    "releases": 8767,
+    "games": 8552,
+    "conflicts_open": 8,
+    "games_undumped": 0
+  },
+  {
+    "id": "xbox-series",
+    "kind": "console",
+    "name": "Xbox Series X|S",
+    "maker": "Microsoft",
+    "wikidata": [
+      "Q98973368"
+    ],
+    "source_names": [
+      "Microsoft - Xbox Series X"
+    ],
+    "releases": 167,
+    "games": 143,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "zaurus",
+    "kind": "mobile",
+    "name": "Sharp Zaurus",
+    "maker": "Sharp",
+    "wikidata": [],
+    "source_names": [
+      "Handheld - Sharp - Zaurus",
+      "Sharp - Zaurus"
+    ],
+    "releases": 4,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "zeebo",
+    "kind": "console",
+    "name": "Zeebo",
+    "maker": "Zeebo",
+    "wikidata": [
+      "Q184372"
+    ],
+    "source_names": [
+      "Zeebo - Zeebo"
+    ],
+    "releases": 61,
+    "games": 61,
+    "conflicts_open": 0,
+    "games_undumped": 0
+  },
+  {
+    "id": "zx-spectrum",
+    "kind": "computer",
+    "name": "ZX Spectrum",
+    "maker": "Sinclair",
+    "wikidata": [
+      "Q23882"
+    ],
+    "source_names": [
+      "Sinclair - ZX Spectrum +3"
+    ],
+    "releases": 130,
+    "games": 130,
+    "conflicts_open": 2,
+    "games_undumped": 0
+  }
+]
