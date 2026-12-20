@@ -1,7 +1,9 @@
 # GameAtlas
 
-A catalog of every game the preservation databases know about, aggregated
-into one model and rebuilt daily. Every fact records which source said it, and
+A catalog of every known game, dumped or not, aggregated from the
+preservation databases (No-Intro, Redump, Retool data), Wikidata and IGDB into
+one model and rebuilt daily. It's meant for curating a library the way Retool
+does, and for tracking a collection. Every fact records which source said it, and
 when sources disagree the disagreement is kept, checked, and settled with
 evidence instead of silently picking one.
 
@@ -14,9 +16,9 @@ Like IGDB, from the broadest layer down:
 
 | Layer | What it is | Where |
 |---|---|---|
-| **work** | One game across platforms, a Wikidata item when one matches (Street Fighter II on SNES, Genesis, PC Engine…), else the platform game alone | `data/works.jsonl` |
-| **platform** | A system, with every source's names for it and its Wikidata items | `curated/platforms.tsv`, `data/platforms.json` |
-| **game** | One title on one platform: its clones, revisions, regional releases | `data/games/<platform>.jsonl` |
+| **work** | One game across platforms: a Wikidata item when one matches (Street Fighter II on SNES, Genesis, PC Engine…), else an IGDB game, else the platform game alone | `data/works/<initial>.jsonl` |
+| **platform** | A system, with every source's names for it and its Wikidata items; IGDB platforms no dump source covers (iOS, Android…) are added | `curated/platforms.tsv`, `curated/igdb-platforms.tsv`, `data/platforms.json` |
+| **game** | One title on one platform: its clones, revisions, regional releases. IGDB games nobody has dumped are games with no releases (`"dumped": false`) | `data/games/<platform>.jsonl` (large platforms split by initial) |
 | **release** | One dump-level product: a No-Intro entry or a Redump disc, with its files and hashes | `data/releases/<platform>.jsonl` (large platforms split by initial) |
 | **conflict** | A place where sources disagree, open or decided | `data/conflicts/<platform>.jsonl` |
 
@@ -72,6 +74,15 @@ games on that platform. Through the link a work gets its first release date,
 developers, publishers, genres, series, and its IGDB, MobyGames,
 RetroAchievements and ScreenScraper IDs.
 
+A game links to an IGDB game through the Wikidata item's IGDB ID, else by a
+unique match of its titles against IGDB's names and alternative names on that
+platform. The work then carries `igdb_game`: IGDB's name, type (main game,
+DLC, remake, port…), first release date, release dates per platform and
+region, developers, publishers, porting studios, genres, franchises,
+collections, alternative names, and its parent and version-parent games.
+Every IGDB game on a platform that no dump matched becomes a game there with
+no releases, so the catalog covers games nobody has dumped yet.
+
 ## When sources disagree
 
 The build writes a conflict whenever:
@@ -79,10 +90,11 @@ The build writes a conflict whenever:
 | Kind | Disagreement |
 |---|---|
 | `languages` | Explicit language claims differ (Zh and Zh-Hant agree) |
-| `grouping-merge` | Retool's clone list joins titles No-Intro keeps as separate games |
+| `grouping` | A release No-Intro files under one game and Retool's clone list under another |
 | `link` | No-Intro, Redump IDs and title matches point at different Wikidata items, or a title matches several |
-| `year` | A release is dated before Wikidata's first release of the work |
-| `developer` | No-Intro's developer shares no name with Wikidata's |
+| `igdb` | Wikidata's IGDB game isn't on the platform, while IGDB's title match is |
+| `year` | A release is dated before the work's first release on Wikidata or IGDB |
+| `developer` | No-Intro's developer shares no name with Wikidata's developers or IGDB's developers and porting studios |
 
 A conflict stays `open` until someone checks it, against the game itself or a
 better source, and records a decision in `decisions/<kind>.jsonl`:
@@ -94,10 +106,13 @@ better source, and records a decision in `decisions/<kind>.jsonl`:
 ```
 
 A decision outranks every source, and the conflict shows as `decided`.
-For `grouping-merge`, the value is `"merge"` (one game) or `"separate"`
-(No-Intro's split stands). A single release can also be moved with a
-`grouping:<release id>` decision whose value is the release id whose game it
-joins, or `null` to stand alone.
+For `grouping` (`grouping:<release id>`), the value is `"no-intro"` (it
+stays in No-Intro's game), `"retool"` (it moves to the clone list's game), a
+release id whose game it joins, or `null` to stand alone. For `link` and
+`igdb` it is the Wikidata QID or IGDB game id, or `null` for none.
+
+The open queue and every decision with its evidence are on the
+[web page](https://darkcto.github.io/GameAtlas/), rebuilt after each run.
 
 ## Sources
 
@@ -107,26 +122,40 @@ joins, or `null` to stand alone.
 | [Redump](https://redump.info) | Every system's DAT | Metadata is public domain |
 | [Retool data](https://github.com/alucryd/oxyromon-metadata) | Clone lists, Redump languages and local names, verified annotations, RetroAchievements and MIA lists | BSD-3-Clause |
 | [Wikidata](https://www.wikidata.org) | Works, platforms, dates, companies, genres, series, cross-database IDs | CC0 |
+| [IGDB](https://www.igdb.com) | Every game it knows on every platform, alternative names, release dates, companies, genres, franchises | [Twitch Developer Services Agreement](https://www.twitch.tv/p/legal/developer-agreement/), non-commercial use, attributed |
 
 Dumper names and links and scene release records are left out. See
 [NOTICE](NOTICE).
 
 ## Running it
 
-Python 3.10+, standard library only.
+Bash with GNU awk, jq, curl, unzip and git; sqlite3 for the SQLite file.
 
 ```sh
-python3 -m atlas fetch            # all sources into ~/.cache/gameatlas
-python3 -m atlas fetch nointro    # or some of them
-python3 -m atlas build            # data/ from the cache
-python3 -m atlas sqlite out.sqlite
-python3 -m unittest discover -s tests
+./gameatlas fetch                 # all sources into ~/.cache/gameatlas
+./gameatlas fetch nointro igdb    # or some of them
+./gameatlas build                 # data/ from the cache (about a minute)
+./gameatlas sqlite out.sqlite
+./gameatlas site _site            # the web page
+tests/run.sh
 ```
+
+IGDB needs a Twitch application (dev.twitch.tv, "Applications"): put its
+client ID and secret in `~/.config/gameatlas/igdb.conf`, mode 600:
+
+```sh
+IGDB_CLIENT_ID=...
+IGDB_CLIENT_SECRET=...
+```
+
+or in the environment (the daily workflow reads the repository secrets
+`IGDB_CLIENT_ID` and `IGDB_CLIENT_SECRET`). Without them IGDB is skipped.
 
 `GAMEATLAS_CACHE`, `GAMEATLAS_DATA` and `GAMEATLAS_DECISIONS` move the cache,
 the output and the decisions; `GAMEATLAS_RETOOL_REPO` points at another fork
-of the Retool data. A source missing from the cache stops the build rather
-than emptying its part of `data/`.
+of the Retool data; `GAMEATLAS_KEEP=1` keeps the build's intermediate tables.
+A missing No-Intro or Redump cache stops the build rather than emptying its
+part of `data/`.
 
 A new system in a source stops the build until `curated/platforms.tsv` maps
 it to a platform.

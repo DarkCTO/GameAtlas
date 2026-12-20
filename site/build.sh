@@ -42,7 +42,7 @@ jq -n -c \
     --slurpfile decisions "$tmp/decisions.jsonl" \
     --slurpfile history "$tmp/history.jsonl" \
     '{generated: $generated, repo: $repo, summary: $summary[0],
-      platforms: [$platforms[0][] | {id, name, kind, maker, releases, games, conflicts_open}],
+      platforms: [$platforms[0][] | {id, name, kind, maker, releases, games, games_undumped, conflicts_open}],
       open: $open, decisions: $decisions, history: $history}' >"$out/site.json"
 touch "$out/.nojekyll"
 echo "site: $out ($(jq '.platforms | length' "$out/site.json") platforms, $(jq '.open | length' "$out/site.json") open conflicts)"

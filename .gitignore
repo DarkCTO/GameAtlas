@@ -4,3 +4,4 @@ __pycache__/
 *.tmp
 /cache/
 _site/
+*.sqlite.gz

@@ -60,7 +60,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
 <main>
 <header>
   <h1>GameAtlas</h1>
-  <p>Every known game release, grouped into games and works, rebuilt daily from No-Intro, Redump, Retool data and Wikidata. Where sources disagree, the disagreement is checked and the decision is recorded with its evidence.</p>
+  <p>Every known game: works across platforms, games per platform, and every dumped release with its hashes. Rebuilt daily from No-Intro, Redump, Retool data, Wikidata and IGDB. Where sources disagree, the disagreement is checked and the decision is recorded with its evidence.</p>
 </header>
 
 <div class="tiles" id="tiles"></div>
@@ -102,8 +102,9 @@ function render(S) {
   const prev = S.history[1] ? S.history[1].summary : null;
   const openCount = S.open.length;
   const tiles = sum ? [
-    ["Releases", sum.releases, "releases"], ["Games", sum.games, "games"], ["Works", sum.works, "works"],
-    ["Linked to Wikidata", sum.works_linked, "works_linked"], ["Platforms", S.platforms.length],
+    ["Works", sum.works, "works"], ["Games", sum.games, "games"], ["Games not yet dumped", sum.games_undumped, "games_undumped"],
+    ["Releases (dumps)", sum.releases, "releases"], ["Works on Wikidata", sum.works_wikidata ?? sum.works_linked, "works_wikidata"],
+    ["Works on IGDB", sum.works_igdb, "works_igdb"], ["Platforms", S.platforms.length],
     ["Open conflicts", openCount], ["Decisions", S.decisions.length]
   ] : [["Platforms", S.platforms.length], ["Decisions", S.decisions.length]];
   $("tiles").innerHTML = tiles.map(([label, v, key]) => {
@@ -122,9 +123,9 @@ function render(S) {
   const H = S.history;
   if (!H.length) $("history").innerHTML = `<tr><td class="empty">No data runs yet.</td></tr>`;
   else {
-    const keys = ["releases", "games", "works", "works_linked"];
+    const keys = ["works", "games", "games_undumped", "releases"];
     const openOf = s => Object.entries(s.conflicts || {}).filter(([k]) => k.endsWith("/open")).reduce((a, [, v]) => a + v, 0);
-    $("history").innerHTML = `<tr><th>Day</th><th>Commit</th>${keys.map(k => `<th class="n">${k.replace("_", " ")}</th>`).join("")}<th class="n">open conflicts</th></tr>` +
+    $("history").innerHTML = `<tr><th>Day</th><th>Commit</th>${keys.map(k => `<th class="n">${k === "games_undumped" ? "not dumped" : k}</th>`).join("")}<th class="n">open conflicts</th></tr>` +
       H.map((h, i) => {
         const p = H[i + 1] && H[i + 1].summary;
         const cell = (v, pv) => {
@@ -139,16 +140,16 @@ function render(S) {
   // Platforms
   const kinds = [...new Set(S.platforms.map(p => p.kind))].sort();
   $("pk").innerHTML += kinds.map(k => `<option>${esc(k)}</option>`).join("");
-  let psort = ["releases", -1];
-  const pcols = [["name", "Platform"], ["kind", "Kind"], ["maker", "Maker"], ["releases", "Releases", 1], ["games", "Games", 1], ["conflicts_open", "Open", 1]];
+  let psort = ["games", -1];
+  const pcols = [["name", "Platform"], ["kind", "Kind"], ["maker", "Maker"], ["games", "Games", 1], ["games_undumped", "Not dumped", 1], ["releases", "Releases", 1], ["conflicts_open", "Open", 1]];
   function drawPlatforms() {
     const f = $("pf").value.toLowerCase(), k = $("pk").value;
     const rows = S.platforms.filter(p => (!k || p.kind === k) && (!f || [p.id, p.name, p.maker].join(" ").toLowerCase().includes(f)))
       .sort((a, b) => { const [c, d] = psort; const x = a[c] ?? "", y = b[c] ?? ""; return (x > y ? 1 : x < y ? -1 : 0) * d; });
     $("platforms").innerHTML = `<tr>${pcols.map(([c, l, n]) => `<th data-c="${c}" class="${n ? "n" : ""}">${l}${psort[0] === c ? (psort[1] > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr>` +
       (rows.length ? rows.map(p => `<tr><td>${esc(p.name)} <span class="chip">${esc(p.id)}</span></td><td>${esc(p.kind)}</td><td>${esc(p.maker)}</td>` +
-        `<td class="n">${num(p.releases)}</td><td class="n">${num(p.games)}</td><td class="n ${p.conflicts_open ? "kind-open" : ""}">${num(p.conflicts_open)}</td></tr>`).join("")
-        : `<tr><td class="empty" colspan="6">No platforms match.</td></tr>`);
+        `<td class="n">${num(p.games)}</td><td class="n">${num(p.games_undumped)}</td><td class="n">${num(p.releases)}</td><td class="n ${p.conflicts_open ? "kind-open" : ""}">${num(p.conflicts_open)}</td></tr>`).join("")
+        : `<tr><td class="empty" colspan="7">No platforms match.</td></tr>`);
     $("platforms").querySelectorAll("th").forEach(th => th.onclick = () => {
       const c = th.dataset.c; psort = [c, psort[0] === c ? -psort[1] : (["name", "kind", "maker"].includes(c) ? 1 : -1)]; drawPlatforms();
     });

@@ -1,0 +1,482 @@
+# GameAtlas build. Reads the prepared tables, then the releases sorted by
+# platform, and prints "path<TAB>sort key<TAB>JSON" lines for data/, plus
+# statistics to -v stats=FILE.
+#
+# Tables (by file name): platforms.tsv clonelists.tsv clonelists_rx.tsv
+# metadata.tsv annotations.tsv ra.tsv mia.tsv decisions.tsv wd_items.tsv
+# wd_platform.tsv igdb_platforms.tsv igdb_games.tsv, then releases.tsv,
+# sorted by platform. LC_ALL=C.
+
+BEGIN {
+    FS = "\t"; OFS = "\t"
+    SHARD_OVER = 20000
+    NRANK = split("decision annotation no-intro-checked no-intro redump-db name", RANK, " ")
+    n = split("co ltd inc corp corporation company kk games game entertainment software soft studio studios " \
+        "interactive the of and llc gmbh sa ag", _s, " ")
+    for (i = 1; i <= n; i++) CSTOP[_s[i]] = 1
+}
+
+FNR == 1 { T = FILENAME; sub(/.*\//, "", T); sub(/\.tsv$/, "", T) }
+
+# ---------------------------------------------------------------- tables
+T == "platforms" && !/^#/ && NF == 6 {
+    PNAME[$1] = $3; PKIND[$1] = $2
+    n = split($6, s, "|"); for (i = 1; i <= n; i++) SRCNAME[s[i]] = $1
+    next
+}
+T == "clonelists" {   # stem group term nameType filters
+    k = ++NCL; CL_GROUP[k] = $2; CL_FILT[k] = $5
+    if ($4 == "full") CLF[$1, $3] = k
+    else if ($4 == "regionFree") CLR[$1, tolower($3)] = k
+    else if ($4 == "regex") { NCL--; next }   # matched by grep -P: clonelists_rx
+    else if (!(($1, tolower($3)) in CLS)) CLS[$1, tolower($3)] = k
+    next
+}
+T == "clonelists_rx" { k = ++NCL; CL_GROUP[k] = $2; CL_FILT[k] = $5; if (!(($1, $3) in CLXM)) CLXM[$1, $3] = k; next }
+T == "metadata" { META_L[$1, $2] = $3; META_N[$1, $2] = $4; next }
+T == "annotations" { k = ++ANN_N[$1]; ANN_SHA[$1, k] = $2; ANN_L[$1, k] = $3; ANN_SRC[$1, k] = $4; ANN_HZ[$1, k] = $5; next }
+T == "ra" { RA[$1, $2] = 1; next }
+T == "mia" { MIA[$1, $2] = 1; next }
+T == "decisions" { DEC[$1] = $2; DEC_EV[$1] = $3; NDEC++; next }
+T == "wd_items" {   # qid label label_ja aliases(\037) date redump devs(\037) igdb-slug json-members
+    WL[$1] = $2; WJ[$1] = $3; WA[$1] = $4; WDATE[$1] = $5; WDEV[$1] = $7; WIG[$1] = $8; WJSON[$1] = $9
+    if ($8 != "") IGQ_[$8] = IGQ_[$8] " " $1
+    n = split($6, s, " "); for (i = 1; i <= n; i++) RDQ[s[i]] = RDQ[s[i]] " " $1
+    next
+}
+T == "wd_platform" { WP[$1] = WP[$1] " " $2; next }
+T == "igdb_platforms" { if ($4 == 1 && !($2 in NEWP)) NEWP[$2] = $3 "\t" $5; next }   # igdb id, pid, name, new, kind, slug
+T == "igdb_games" {   # id slug name alternative-names(\037) year pids devs(\037) porting(\037) json
+    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGJ[$1] = $9; IGBYSLUG[$2] = $1
+    n = split($6, s, " "); for (i = 1; i <= n; i++) { IGP[s[i]] = IGP[s[i]] " " $1; IGPLAT[s[i]] = 1 }
+    next
+}
+
+# ---------------------------------------------------------------- releases
+T == "releases" {
+    if ($1 != CUR) { if (CUR != "") flush(CUR); CUR = $1; NR_ = 0; delete ID2I }
+    add_release()
+    next
+}
+
+END {
+    if (CUR != "") flush(CUR)
+    for (ip in IGPLAT) if (!(ip in DONE)) { NR_ = 0; delete ID2I; flush(ip) }   # platforms only IGDB knows
+    write_works()
+    printf "summary\tdecisions\t%d\n", NDEC > stats
+}
+
+# Columns of releases.tsv: pid quals src sys sysver set number name title
+# title_local regions regions_1g1r langs langchecked parent categories
+# devstatus vers developer publisher year wikidata hashes serial json
+function add_release(    r1g1r, hz, v, j, cl, _w, i, id, stem, claims, imp, lang, from, dis, k, n, h, f, sha, c, ann, g, st, ds) {
+    i = ++NR_
+    id = ($3 == "ni") ? "ni:" slug($4) ":" $7 : "rd:" $7
+    ID2I[id] = i; RID[i] = id; RSRC[i] = $3; RSYS[i] = $4; RNAME[i] = $8; RNUM[i] = $7
+    parse($8)
+    stem = $4 ($3 == "ni" ? " (No-Intro)" : " (Redump)")
+    RTITLE[i] = ($9 != "") ? $9 : P_title
+    RTLOC[i] = ($10 != "") ? $10 : META_N[stem, $8]
+    RREG[i] = ($11 != "") ? $11 : P_regions; gsub(/, /, ",", RREG[i])
+    RPARENT[i] = ($15 == "") ? "" : ($3 == "ni" ? "ni:" slug($4) ":" $15 : "rd:" $15)
+    RCATS[i] = $16; gsub(/, /, ",", RCATS[i])
+    r1g1r = $12; gsub(/, */, ",", r1g1r)
+    RDEV[i] = $19; RPUB[i] = $20; RYEAR[i] = $21; RWD[i] = $22
+
+    # Hashes: SHA-1s for annotations, any hash for RetroAchievements and MIA.
+    n = split($23, h, ";"); sha = ","; RRA[i] = 0; RMIA[i] = 0
+    for (k = 1; k <= n; k++) {
+        if (h[k] == "") continue
+        split(tolower(h[k]), f, "[ ]")   # empty hashes keep their place
+        if (f[1] != "") sha = sha f[1] ","
+        if ((f[1] != "" && ($4, f[1]) in RA) || (f[2] != "" && ($4, f[2]) in RA)) RRA[i] = 1
+        if (f[4] == "mia" || (f[3] != "" && (stem, f[3]) in MIA)) RMIA[i] = 1
+    }
+
+    # Languages: every source's claim, the strongest wins until a decision.
+    claims = ""; NCLM = 0; delete CLM_F; delete CLM_V
+    if ($3 == "ni" && $13 != "") claim($14 == 1 ? "no-intro-checked" : "no-intro", $13)
+    if ($3 == "rd" && META_L[stem, $8] != "") claim("redump-db", META_L[stem, $8])
+    if (P_langs != "") claim("name", P_langs)
+    hz = ""
+    for (k = 1; k <= ANN_N[stem]; k++) if (subset(ANN_SHA[stem, k], sha)) {
+        if (ANN_L[stem, k] != "") claim("annotation", ANN_L[stem, k])
+        hz = ANN_HZ[stem, k]; break
+    }
+    c = "languages:" id
+    if (c in DEC) { v = DEC[c]; gsub(/[]["[:space:]]/, "", v); claim("decision", v) }
+    lang = ""; from = ""
+    for (k = 1; k <= NRANK && lang == ""; k++) for (j = 1; j <= NCLM; j++) if (CLM_F[j] == RANK[k]) { lang = CLM_V[j]; from = RANK[k]; break }
+    imp = implied_langs(RREG[i])
+    if (lang == "" && imp != "") { lang = imp; from = "region" }
+    dis = 0
+    for (j = 1; j <= NCLM; j++) if (CLM_F[j] != "decision") for (k = j + 1; k <= NCLM; k++)
+        if (CLM_F[k] != "decision" && base_langs(CLM_V[j]) != base_langs(CLM_V[k])) dis = 1
+    RLANG[i] = lang
+    for (j = 1; j <= NCLM; j++) claims = claims (j > 1 ? "," : "") "{\"from\":" jstr(CLM_F[j]) ",\"value\":" jarr(CLM_V[j], ",") \
+        (CLM_F[j] == "decision" ? ",\"note\":" jstr(DEC_EV[c]) : "") "}"
+    if (imp != "") claims = claims (claims != "" ? "," : "") "{\"from\":\"region\",\"value\":" jarr(imp, ",") "}"
+    if (dis) {
+        cl = ""; for (j = 1; j <= NCLM; j++) if (CLM_F[j] != "decision") cl = cl (cl != "" ? "," : "") "{\"from\":" jstr(CLM_F[j]) ",\"value\":" jarr(CLM_V[j], ",") "}"
+        conflict($1, c, "languages", jstr(id), RNAME[i] ": sources list different languages", cl)
+    }
+
+    # Retool's clone list.
+    g = ""
+    if ((stem, $8) in CLF) g = cl_group(CLF[stem, $8], $8)
+    else if ((stem, tolower(P_free)) in CLR) g = cl_group(CLR[stem, tolower(P_free)], $8)
+    else if ((stem, short_name($8)) in CLS) g = cl_group(CLS[stem, short_name($8)], $8)
+    else if ((stem, $8) in CLXM) g = cl_group(CLXM[stem, $8], $8)
+    RGROUP[i] = g
+
+    # Development status: the name's tags and No-Intro's field.
+    st = P_status; ds = tolower($17)
+    split("beta:beta proto:proto alpha:alpha demo:demo trial:demo sample:demo promo:promo pirate:pirate", _w, " ")
+    for (k in _w) { split(_w[k], f, ":"); if (index(ds, f[1]) && index("," st ",", "," f[2] ",") == 0) st = st (st != "" ? "," : "") f[2] }
+    if (index("," RCATS[i] ",", ",Preproduction,") && st !~ /beta|proto|alpha/) st = st (st != "" ? "," : "") "preproduction"
+    RSTAT[i] = st
+
+    RJSON[i] = mem("id", jstr(id)) mem("source", $3 == "ni" ? "\"no-intro\"" : "\"redump\"") mem("set", jstr($6)) \
+        mem("system", jstr($4)) mem("distribution", jarr($2, ",")) mem("number", jstr($7)) mem("name", jstr($8)) \
+        mem("title", jstr(RTITLE[i])) mem("title_local", jopt(RTLOC[i])) mem("regions", jarr(RREG[i], ",")) \
+        mem("regions_1g1r", jarr(r1g1r, ",")) mem("languages", jarr(lang, ",")) mem("languages_from", jopt(from)) \
+        mem("claims", claims != "" ? "{\"languages\":[" claims "]}" : "") mem("parent", jopt(RPARENT[i])) \
+        mem("categories", jarr(RCATS[i], ",")) mem("status", jarr(st, ",")) \
+        mem("version", jopt($18 != "" ? $18 : P_versions)) mem("disc", jopt(P_disc)) mem("serials", jopt($24)) \
+        mem("developer", jopt($19)) mem("publisher", jopt($20)) mem("year", jopt($21)) mem("wikidata", jopt($22)) \
+        mem("retool_group", jopt(g)) mem("retroachievements", RRA[i] ? "true" : "") mem("mia", RMIA[i] ? "true" : "") mem("refresh_rate", jopt(hz)) $25
+}
+
+function claim(from, value) { NCLM++; CLM_F[NCLM] = from; CLM_V[NCLM] = value; gsub(/, /, ",", CLM_V[NCLM]) }
+
+function base_langs(v,    n, p, i, out, s) {   # Zh-Hant and Zh agree; order doesn't count
+    n = split(v, p, ","); delete _b
+    for (i = 1; i <= n; i++) { s = p[i]; sub(/-.*/, "", s); _b[s] = 1 }
+    out = ""; n = asorti(_b, p); for (i = 1; i <= n; i++) out = out p[i] ","
+    return out
+}
+
+function subset(list, have,    n, p, i) {   # every SHA-1 of list in ",a,b,"
+    n = split(list, p, ","); if (n == 0) return 0
+    for (i = 1; i <= n; i++) if (index(have, "," p[i] ",") == 0) return 0
+    return 1
+}
+
+# The group, after the title's filters: "R<TAB>USA,Europe<TAB>group" (any of
+# the name's regions) or "S<TAB>text<TAB>group" (in the name), "\036" between.
+# Like Retool, the last filter that matches wins.
+function cl_group(k, name,    g, n, f, i, kv, r, j, m) {
+    g = CL_GROUP[k]
+    if (CL_FILT[k] == "") return g
+    n = split(CL_FILT[k], f, "\036")
+    for (i = 1; i <= n; i++) {
+        split(f[i], kv, "\035")
+        if (kv[1] == "S") { if (index(name, kv[2])) g = kv[3]; continue }
+        m = split(kv[2], r, ",")
+        for (j = 1; j <= m; j++) if (index("," P_regions ",", "," r[j] ",")) { g = kv[3]; break }
+    }
+    return g
+}
+
+function conflict(pid, id, kind, subject, summary, claims) {
+    if (id in SEEN_C) return
+    SEEN_C[id] = 1
+    print "conflicts/" pid ".jsonl", nat(id), "{\"id\":" jstr(id) ",\"kind\":" jstr(kind) ",\"platform\":" jstr(pid) \
+        ",\"subject\":" subject ",\"summary\":" jstr(summary) ",\"claims\":[" claims "],\"status\":" \
+        ((id in DEC) ? "\"decided\"" : "\"open\"") "}"
+    CK[kind, (id in DEC) ? "decided" : "open"]++
+    if (!(id in DEC)) COPEN[pid]++
+}
+
+# ---------------------------------------------------------------- games
+function lead_of(key,    n, m, i, best, bk, k, r, pos, regs, j) {
+    if (KTYPE[key] == "ni" && (KROOT[key] in ID2I) && KOF[ID2I[KROOT[key]]] == key) return ID2I[KROOT[key]]
+    n = split(KMEM[key], m, " "); best = ""
+    for (i = 1; i <= n; i++) {
+        r = m[i]; pos = 9; split(RREG[r], regs, ",")
+        for (j in regs) if ((regs[j] in REGION_POS) && REGION_POS[regs[j]] < pos) pos = REGION_POS[regs[j]]
+        k = (RSTAT[r] != "" ? 1 : 0) pos nat(RNAME[r])
+        if (best == "" || k < bk) { best = r; bk = k }
+    }
+    return best
+}
+
+function flush(pid,    i, key, n, k, rg, keys, home, m, j, hl, here, c, d, target, idx, gid, base, lead, title, s, y, yr, cnt) {
+    delete KMEM; delete KTYPE; delete KROOT; delete KOF; delete KN
+    for (i = 1; i <= NR_; i++) {
+        if (RSRC[i] == "ni") { root = (RPARENT[i] in ID2I) ? RPARENT[i] : RID[i]; key = "ni" SUBSEP RSYS[i] SUBSEP root; KTYPE[key] = "ni"; KROOT[key] = root }
+        else { key = "rg" SUBSEP RSYS[i] SUBSEP tolower(RGROUP[i] != "" ? RGROUP[i] : group_name(RNAME[i])); KTYPE[key] = "rg"; KROOT[key] = key }
+        kadd(key, i)
+    }
+
+    # Where Retool's clone list and No-Intro's parent/clone disagree: a Retool
+    # group whose No-Intro releases sit in more than one No-Intro game. Its
+    # home is the game named like the group (else the largest); every release
+    # outside it is a conflict of its own.
+    delete RGK; delete RGM
+    delete RGN; delete RGC; delete RGKEY
+    for (i = 1; i <= NR_; i++) if (RSRC[i] == "ni" && RGROUP[i] != "") {
+        rg = RSYS[i] "\035" RGROUP[i]
+        RGM[rg] = RGM[rg] " " i
+        if (!((rg, KOF[i]) in RGC)) RGKEY[rg, ++RGN[rg]] = KOF[i]
+        RGC[rg, KOF[i]]++
+    }
+    delete MOVE
+    for (rg in RGN) {
+        n = RGN[rg]
+        if (n < 2) continue
+        split(rg, s, "\035"); home = ""
+        for (j = 1; j <= n; j++) { k = RGKEY[rg, j]; if (group_name(RNAME[lead_of(k)]) == group_name(s[2]) && (home == "" || better(rg, k, home))) home = k }
+        if (home == "") for (j = 1; j <= n; j++) { k = RGKEY[rg, j]; if (home == "" || better(rg, k, home)) home = k }
+        hl = lead_of(home)
+        m = split(RGM[rg], idx, " ")
+        for (j = 1; j <= m; j++) {
+            i = idx[j]; if (KOF[i] == home) continue
+            here = lead_of(KOF[i]); c = "grouping:" RID[i]
+            conflict(pid, c, "grouping", jstr(RID[i]), RNAME[i] ": No-Intro files it under " quo(RNAME[here]) \
+                ", Retool's clone list under " quo(s[2]) " with " quo(RNAME[hl]),
+                "{\"from\":\"no-intro\",\"value\":" jstr(RID[here]) ",\"name\":" jstr(RNAME[here]) "}," \
+                "{\"from\":\"retool-clonelist\",\"value\":" jstr(RID[hl]) ",\"name\":" jstr(RNAME[hl]) ",\"group\":" jstr(s[2]) "}")
+            MOVE[i] = home
+        }
+    }
+    # Decisions: "retool" moves it to the clone list's game, "no-intro" keeps
+    # it, a release id joins that release's game, null stands alone.
+    for (i = 1; i <= NR_; i++) {
+        c = "grouping:" RID[i]; if (!(c in DEC)) continue
+        d = DEC[c]; gsub(/^"|"$/, "", d)
+        if (d == "no-intro") continue
+        kdel(KOF[i], i)
+        if (d == "retool" && (i in MOVE)) kadd(MOVE[i], i)
+        else if (d in ID2I) kadd(KOF[ID2I[d]], i)
+        else { key = "decision" SUBSEP RSYS[i] SUBSEP RID[i]; KTYPE[key] = "decision"; KROOT[key] = RID[i]; kadd(key, i) }
+    }
+
+    # Games, named by their lead release; ids made unique in a stable order.
+    delete ORD; delete USED; delete USEDN
+    for (key in KMEM) if (KMEM[key] != "") { split(key, s, SUBSEP); ORD[nat(s[3]) SUBSEP key] = key }
+    n = asorti(ORD, keys)
+    NG = 0; delete G_ID; delete RES; delete TAKEN
+    for (j = 1; j <= n; j++) {   # every plain slug is reserved first
+        key = ORD[keys[j]]; JL[j] = lead_of(key)
+        JT[j] = (KTYPE[key] == "rg" && RGROUP[JL[j]] != "") ? RGROUP[JL[j]] : RTITLE[JL[j]]
+        JS[j] = slug(JT[j]); RES[pid ":" JS[j]] = 1
+    }
+    for (j = 1; j <= n; j++) {
+        if (!(JS[j] in TAKEN)) { TAKEN[JS[j]] = 1; gid = pid ":" JS[j]; USED[gid] = 1 }
+        else gid = uniq_gid(pid, JS[j])
+        game(pid, gid, ORD[keys[j]], JL[j], JT[j])
+    }
+    link_platform(pid)
+
+    # Releases: one file, or one per initial on big platforms.
+    for (i = 1; i <= NR_; i++) {
+        if (NR_ <= SHARD_OVER) path = "releases/" pid ".jsonl"
+        else { s1 = substr(RGAME[i], length(pid) + 2, 1); path = "releases/" pid "/" (s1 ~ /[a-z]/ ? s1 : s1 ~ /[0-9]/ ? "0" : "_") ".jsonl" }
+        print path, nat(RID[i]), obj(RJSON[i] mem("game", jstr(RGAME[i])))
+    }
+    printf "platform\t%s\t%d\t%d\t%d\t%d\n", pid, NR_, GAMES[pid], COPEN[pid] + 0, UNDUMPED[pid] + 0 > stats
+    DONE[pid] = 1
+    TOTAL_R += NR_
+}
+
+# A game id not yet taken on the platform: the slug, else slug-2, slug-3...
+# ("Gunman Clive" twice must not take "Gunman Clive 2"'s id).
+function uniq_gid(pid, base,    n, id) {
+    id = pid ":" base
+    if (id in USED || id in RES) { n = (base in USEDN) ? USEDN[base] : 1; do id = pid ":" base "-" (++n); while (id in USED || id in RES); USEDN[base] = n }
+    USED[id] = 1
+    return id
+}
+
+function quo(s) { return "'" s "'" }
+function kadd(key, i) { KMEM[key] = KMEM[key] " " i; KOF[i] = key; KN[key]++ }
+function kdel(key, i) { KMEM[key] = substr(" " KMEM[key] " ", 1); sub(" " i " ", " ", KMEM[key]); gsub(/^ +| +$/, "", KMEM[key]); KN[key]-- }
+function better(rg, a, b) { return RGC[rg, a] > RGC[rg, b] || (RGC[rg, a] == RGC[rg, b] && nat(KROOT[a]) < nat(KROOT[b])) }
+
+function game(pid, gid, key, lead, title,    tl0, n, m, k, r, regs, langs, cats, rel, y, yr, wdc, rdi, titles, ra, tl, dev, pub, js) {
+    n = split(KMEM[key], m, " "); delete _set; delete _dev; delete _pub
+    rel = ""; regs = ""; langs = ""; cats = ""; yr = 0; wdc = ""; rdi = ""; titles = ""; ra = 0; tl = ""
+    delete _ids; for (k = 1; k <= n; k++) _ids[nat(RID[m[k]])] = m[k]
+    asorti(_ids, _o)
+    for (k = 1; k <= n; k++) {
+        r = _ids[_o[k]]; RGAME[r] = gid
+        rel = rel (rel != "" ? "," : "") jstr(RID[r])
+        regs = uniq_add(regs, RREG[r]); langs = uniq_add(langs, RLANG[r]); cats = uniq_add(cats, RCATS[r])
+        y = year_of(RYEAR[r]); if (y && (!yr || y < yr)) yr = y
+        if (RWD[r] != "") wdc = uniq_add(wdc, RWD[r])
+        if (RSRC[r] == "rd") rdi = rdi " " RNUM[r]
+        if (RRA[r]) ra = 1
+        if (tl == "" && RTLOC[r] != "") tl = RTLOC[r]
+        if (r == lead && RTLOC[r] != "") tl0 = RTLOC[r]
+        titles = uniq_add(titles, RTITLE[r] "\037" RTLOC[r] "\037" RGROUP[r], "\037")
+        if (RDEV[r] != "") _dev[RDEV[r]]++
+        if (RPUB[r] != "") _pub[RPUB[r]]++
+    }
+    dev = most(_dev); pub = most(_pub)
+    if (tl0 != "") tl = tl0
+    NG++; G_ID[NG] = gid; G_TITLE[NG] = title; G_TITLES[NG] = titles; G_WDC[NG] = wdc; G_RD[NG] = rdi
+    G_YEAR[NG] = yr; G_DEV[NG] = dev
+    G_JSON[NG] = mem("id", jstr(gid)) mem("platform", jstr(pid)) mem("title", jstr(title)) mem("title_local", jopt(tl)) \
+        mem("lead", jstr(RID[lead])) mem("releases", "[" rel "]") mem("regions", jarr(sorted(regs), ",")) \
+        mem("languages", jarr(sorted(langs), ",")) mem("categories", jarr(sorted(cats), ",")) \
+        mem("year", yr ? "\"" yr "\"" : "") mem("developer", jopt(dev)) mem("publisher", jopt(pub)) \
+        mem("wikidata_claims", jarr(sorted(wdc), ",")) mem("retroachievements", ra ? "true" : "") \
+        mem("titles", jarr(sorted(titles, "\037"), "\037"))
+}
+
+function uniq_add(list, add, sep,    n, p, i) {
+    if (sep == "") sep = ","
+    n = split(add, p, sep)
+    for (i = 1; i <= n; i++) if (p[i] != "" && index(sep list sep, sep p[i] sep) == 0) list = list (list != "" ? sep : "") p[i]
+    return list
+}
+
+function sorted(list, sep,    n, p, i, out) {
+    if (sep == "") sep = ","
+    n = split(list, p, sep); asort(p); out = ""
+    for (i = 1; i <= n; i++) out = out (i > 1 ? sep : "") p[i]
+    return out
+}
+
+function most(arr,    k, best, bn) { best = ""; bn = 0; for (k in arr) if (arr[k] > bn || (arr[k] == bn && k < best)) { best = k; bn = arr[k] } return best }
+
+# ---------------------------------------------------------------- works
+# Each game is linked to a Wikidata item (No-Intro's claim, Wikidata's
+# Redump ID, else a unique title match) and to an IGDB game (the Wikidata
+# item's IGDB ID, else a unique title match on the platform). The work is
+# the Wikidata item, else the IGDB game, else the game alone. IGDB games
+# with no dump on the platform become games without releases.
+function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, nh, q, c, claims, link, wy, iy, ey, gy, mine, theirs, cl, wa, ig, igl, xi, nih, total, path, gid, base, js) {
+    delete KEYQ; delete KEYI; delete IGUSED
+    n = split(WP[pid], qs, " ")
+    for (i = 1; i <= n; i++) {
+        q = qs[i]
+        nt = split(WL[q] "\037" WJ[q] "\037" WA[q], ts, "\037")
+        for (k = 1; k <= nt; k++) if (ts[k] != "") { key = match_key(ts[k]); if (index(KEYQ[key] " ", " " q " ") == 0) KEYQ[key] = KEYQ[key] " " q }
+    }
+    n = split(IGP[pid], qs, " ")
+    for (i = 1; i <= n; i++) {
+        ig = qs[i]
+        nt = split(IGN[ig] "\037" IGA[ig], ts, "\037")
+        for (k = 1; k <= nt; k++) if (ts[k] != "") { key = match_key(ts[k]); if (index(KEYI[key] " ", " " ig " ") == 0) KEYI[key] = KEYI[key] " " ig }
+    }
+    NOUT = 0; delete OUT_ID; delete OUT_JS
+    for (i = 1; i <= NG; i++) {
+        # Wikidata
+        delete STRONG; ns = 0; claims = ""
+        nt = split(G_WDC[i], ts, ","); for (k = 1; k <= nt; k++) if (!(ts[k] in STRONG)) { STRONG[ts[k]] = "no-intro"; ns++ }
+        nt = split(G_RD[i], ts, " ")
+        for (k = 1; k <= nt; k++) { split(RDQ[ts[k]], wa, " "); for (c in wa) if (wa[c] != "") { if (!(wa[c] in STRONG)) { STRONG[wa[c]] = "wikidata-redump-id"; ns++ } } }
+        delete HITS; nh = 0; delete IHITS; nih = 0
+        nt = split(G_TITLES[i], ts, "\037")
+        for (k = 1; k <= nt; k++) if (ts[k] != "") {
+            key = match_key(ts[k])
+            split(KEYQ[key], wa, " "); for (c in wa) if (wa[c] != "" && !(wa[c] in HITS)) { HITS[wa[c]] = 1; nh++ }
+            split(KEYI[key], wa, " "); for (c in wa) if (wa[c] != "" && !(wa[c] in IHITS)) { IHITS[wa[c]] = 1; nih++ }
+        }
+        for (q in STRONG) claims = claims (claims != "" ? "," : "") "{\"from\":" jstr(STRONG[q]) ",\"value\":" jstr(q) "}"
+        if (nh) { cl = ""; for (q in HITS) cl = cl (cl != "" ? " " : "") q; claims = claims (claims != "" ? "," : "") "{\"from\":\"title-match\",\"value\":" jarr(sorted(cl, " "), " ") "}" }
+        c = "link:" G_ID[i]; q = ""; link = ""
+        if (c in DEC) { q = DEC[c]; gsub(/^"|"$/, "", q); if (q == "null") q = ""; link = "decision" }
+        else if (ns == 1) { for (q in STRONG) ; link = "id" }
+        else if (ns == 0 && nh == 1) { for (q in HITS) ; link = "title" }
+        if (ns > 1 || (ns == 1 && nh && !(first_key(STRONG) in HITS)) || (ns == 0 && nh > 1))
+            conflict(pid, c, "link", jstr(G_ID[i]), G_TITLE[i] ": sources point at different Wikidata items", claims)
+
+        # IGDB
+        c = "igdb:" G_ID[i]; ig = ""; igl = ""
+        xi = (q != "" && WIG[q] in IGBYSLUG) ? IGBYSLUG[WIG[q]] : ""
+        if (c in DEC) { ig = DEC[c]; gsub(/^"|"$/, "", ig); if (ig == "null") ig = ""; igl = "decision" }
+        else if (xi != "") { ig = xi; igl = "wikidata" }
+        else if (nih == 1) { for (ig in IHITS) ; igl = "title" }
+        if (xi != "" && nih == 1 && !(xi in IHITS) && index(" " IGP[pid] " ", " " xi " ") == 0) {
+            for (k in IHITS) ;
+            conflict(pid, c, "igdb", jstr(G_ID[i]), G_TITLE[i] ": Wikidata's IGDB game " quo(IGN[xi]) " isn't on this platform; IGDB's title match is " quo(IGN[k]),
+                "{\"from\":\"wikidata\",\"value\":" xi ",\"name\":" jstr(IGN[xi]) "},{\"from\":\"title-match\",\"value\":" k ",\"name\":" jstr(IGN[k]) "}")
+        }
+        if (ig != "") IGUSED[ig] = 1
+
+        # Facts the others state, checked against the release data.
+        gy = G_YEAR[i]; wy = (q != "" && q in WL) ? year_of(WDATE[q]) : 0; iy = (ig != "") ? IGY[ig] + 0 : 0
+        ey = (wy && iy) ? (wy < iy ? wy : iy) : (wy ? wy : iy)
+        if (ey && gy && gy < ey)
+            conflict(pid, "year:" G_ID[i], "year", jstr(G_ID[i]), G_TITLE[i] ": released " gy " here, but the earliest release elsewhere is " ey,
+                "{\"from\":\"no-intro\",\"value\":\"" gy "\"}" (wy ? ",{\"from\":\"wikidata\",\"value\":" jstr(WDATE[q]) "}" : "") \
+                (iy ? ",{\"from\":\"igdb\",\"value\":\"" iy "\"}" : ""))
+        # The dump's developer against everyone credited elsewhere: Wikidata's
+        # developers, IGDB's developers and porting studios (a port's dump
+        # names the porting studio).
+        wd_dev = (q != "") ? WDEV[q] : ""; ig_dev = (ig != "") ? IGDEV[ig] (IGPORT[ig] != "" ? "\037" IGPORT[ig] : "") : ""
+        theirs = ctoks(wd_dev " " ig_dev)
+        if (G_DEV[i] != "" && theirs != "") {
+            mine = ctoks(G_DEV[i])
+            if (mine != "" && !overlap(mine, theirs))
+                conflict(pid, "developer:" G_ID[i], "developer", jstr(G_ID[i]), G_TITLE[i] ": developer " quo(G_DEV[i]) " vs " \
+                    (wd_dev != "" ? "Wikidata " quo(listed(wd_dev)) : "") (wd_dev != "" && ig_dev != "" ? " and " : "") (ig_dev != "" ? "IGDB " quo(listed(ig_dev)) : ""),
+                    "{\"from\":\"no-intro\",\"value\":" jstr(G_DEV[i]) "}" (wd_dev != "" ? ",{\"from\":\"wikidata\",\"value\":" jarr(wd_dev, "\037") "}" : "") \
+                    (ig_dev != "" ? ",{\"from\":\"igdb\",\"value\":" jarr(ig_dev, "\037") "}" : ""))
+        }
+        w = work_of(q, ig, G_ID[i])
+        work_add(w, G_ID[i], pid, ig, G_TITLE[i], G_DEV[i])
+        NOUT++; OUT_ID[NOUT] = G_ID[i]
+        OUT_JS[NOUT] = obj(G_JSON[i] mem("wikidata", jopt(q)) mem("link", jopt(link)) mem("igdb", ig) mem("igdb_link", jopt(igl)) mem("work", jstr(w)))
+    }
+
+    # IGDB's games on this platform that no dump matched.
+    n = split(IGP[pid], qs, " ")
+    for (i = 1; i <= n; i++) {
+        ig = qs[i]; if (ig in IGUSED) continue
+        IGUSED[ig] = 1
+        gid = uniq_gid(pid, slug(IGN[ig]))
+        q = (split(IGQ_[IGS[ig]], wa, " ") == 1) ? wa[1] : ""
+        w = work_of(q, ig, gid)
+        work_add(w, gid, pid, ig, IGN[ig], substr(IGDEV[ig], 1, index(IGDEV[ig] "\037", "\037") - 1))
+        NOUT++; OUT_ID[NOUT] = gid; NUNDUMPED++; UNDUMPED[pid]++
+        OUT_JS[NOUT] = obj(mem("id", jstr(gid)) mem("platform", jstr(pid)) mem("title", jstr(IGN[ig])) ",\"releases\":[]" \
+            mem("year", IGY[ig] != "" ? jstr(IGY[ig]) : "") mem("developer", jopt(substr(IGDEV[ig], 1, index(IGDEV[ig] "\037", "\037") - 1))) \
+            mem("wikidata", jopt(q)) mem("link", q != "" ? "\"igdb\"" : "") mem("igdb", ig) mem("igdb_link", "\"igdb\"") \
+            mem("titles", jarr(IGA[ig], "\037")) mem("work", jstr(w)) ",\"dumped\":false")
+    }
+    for (i = 1; i <= NOUT; i++) {
+        path = (NOUT <= SHARD_OVER) ? "games/" pid ".jsonl" : "games/" pid "/" shard(substr(OUT_ID[i], length(pid) + 2, 1)) ".jsonl"
+        print path, nat(OUT_ID[i]), OUT_JS[i]
+    }
+    GAMES[pid] = NOUT
+}
+
+function shard(c) { return c ~ /[a-z]/ ? c : c ~ /[0-9]/ ? "0" : "_" }
+
+function work_of(q, ig, gid,    wa) {
+    if (q != "") return q
+    if (ig != "") return (split(IGQ_[IGS[ig]], wa, " ") == 1) ? wa[1] : "igdb:" IGS[ig]
+    return gid
+}
+
+function work_add(w, gid, pid, ig, title, dev) {
+    WORK_G[w] = WORK_G[w] (WORK_G[w] != "" ? "," : "") jstr(gid)
+    if (index(" " WORK_P[w] " ", " " pid " ") == 0) WORK_P[w] = WORK_P[w] (WORK_P[w] != "" ? " " : "") pid
+    if (ig != "" && !(w in WORK_IG)) WORK_IG[w] = ig
+    if (!(w in WORK_OWN)) WORK_OWN[w] = mem("title", jstr(title)) mem("developers", jarr(dev, "\037"))
+}
+
+function first_key(arr,    k) { for (k in arr) return k }
+function listed(s) { gsub(/\037/, ", ", s); return s }
+function ctoks(s,    n, w, i, out) { s = tolower(s); n = split(s, w, /[^a-z0-9]+/); out = " "; for (i = 1; i <= n; i++) if (length(w[i]) > 1 && !(w[i] in CSTOP)) out = out w[i] " "; return out == " " ? "" : out }
+function overlap(a, b,    n, w, i) { n = split(a, w, " "); for (i = 1; i <= n; i++) if (w[i] != "" && index(b, " " w[i] " ")) return 1; return 0 }
+
+# Works, one file per initial of the title.
+function write_works(    w, n, js, ig, t, nl, ni) {
+    for (w in WORK_G) {
+        n++; ig = WORK_IG[w]
+        if (w in WL) { js = mem("id", jstr(w)) mem("wikidata", jstr(w)) WJSON[w]; t = WL[w]; nl++ }
+        else if (w ~ /^igdb:/) { js = mem("id", jstr(w)) mem("title", jstr(IGN[ig])) mem("developers", jarr(IGDEV[ig], "\037")); t = IGN[ig] }
+        else { js = mem("id", jstr(w)) WORK_OWN[w]; t = w; sub(/^[^:]*:/, "", t) }
+        if (ig != "") { js = js mem("igdb_game", IGJ[ig]); ni++ }
+        if (t == "") t = w
+        print "works/" shard(substr(slug(t), 1, 1)) ".jsonl", nat(w), obj(js mem("platforms", jarr(WORK_P[w], " ")) mem("games", "[" sorted(WORK_G[w]) "]"))
+    }
+    printf "summary\treleases\t%d\nsummary\tworks\t%d\nsummary\tworks_wikidata\t%d\nsummary\tworks_igdb\t%d\nsummary\tgames_undumped\t%d\n", TOTAL_R, n, nl, ni, NUNDUMPED > stats
+    for (k in CK) { split(k, p, SUBSEP); printf "conflicts\t%s/%s\t%d\n", p[1], p[2], CK[k] > stats }
+    for (np in NEWP) if (np in GAMES) printf "newplatform\t%s\t%s\n", np, NEWP[np] > stats
+}

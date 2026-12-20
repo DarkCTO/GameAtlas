@@ -13,9 +13,14 @@ Redump, https://redump.info
 Wikidata, https://www.wikidata.org
   CC0 1.0.
 
+IGDB, https://www.igdb.com (data provided by IGDB.com, a Twitch service)
+  Used through the IGDB API under the Twitch Developer Services Agreement
+  (https://www.twitch.tv/p/legal/developer-agreement/), for non-commercial
+  use, with attribution to IGDB.
+
 Retool clone lists and metadata, via alucryd/oxyromon-metadata (a fork of
 unexpectedpanda/retool-clonelists-metadata), and Retool's naming tables used in
-atlas/names.py:
+lib/names.awk:
 
   BSD 3-Clause License
   Copyright (c) 2022, unexpectedpanda (retool-clonelists-metadata)
