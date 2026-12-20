@@ -1,0 +1,7 @@
+# IGDB platforms that the automatic mapping gets wrong or can't see.
+# Columns: IGDB platform slug, GameAtlas platform id ("-" to leave out).
+# Everything else maps by name (or by the slug when it equals one of our ids);
+# an IGDB platform with no match becomes a platform of its own, id = slug.
+win	pc
+dos	pc
+mac	macintosh

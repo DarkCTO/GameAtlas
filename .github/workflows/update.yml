@@ -4,8 +4,8 @@ on:
     - cron: "17 5 * * *"   # daily; DAT-o-MATIC builds its daily pack overnight
   workflow_dispatch:
     inputs:
-      wikidata:
-        description: "Refresh Wikidata too"
+      refresh:
+        description: "Refresh Wikidata and IGDB too (otherwise Sundays only)"
         type: boolean
         default: false
 permissions:
@@ -16,40 +16,45 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     env:
       GAMEATLAS_CACHE: ${{ github.workspace }}/../cache
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - name: Tools
+        run: sudo apt-get update -q && sudo apt-get install -y -q gawk zip
       - name: Tests
-        run: python3 -m unittest discover -s tests
-      - name: Restore the Wikidata cache
+        run: bash tests/run.sh
+      - name: Restore the Wikidata and IGDB caches
         uses: actions/cache/restore@v4
         with:
-          path: ${{ env.GAMEATLAS_CACHE }}/wikidata
-          key: wikidata-${{ github.run_id }}
-          restore-keys: wikidata-
+          path: |
+            ${{ env.GAMEATLAS_CACHE }}/wikidata
+            ${{ env.GAMEATLAS_CACHE }}/igdb
+          key: slow-sources-${{ github.run_id }}
+          restore-keys: slow-sources-
       - name: Fetch No-Intro, Redump and the Retool data
-        run: python3 -m atlas fetch nointro redump retool
-      - name: Fetch Wikidata (Sundays, on request, or with no cache)
+        run: ./gameatlas fetch nointro redump retool
+      - name: Fetch Wikidata and IGDB (Sundays, on request, or with no cache)
         continue-on-error: true
+        env:
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
         run: |
-          if [ "$(date -u +%u)" = 7 ] || [ "${{ inputs.wikidata }}" = true ] || [ ! -f "$GAMEATLAS_CACHE/wikidata/labels.json" ]; then
-            python3 -m atlas fetch wikidata
-          else
-            echo "Not Sunday: keeping the cached Wikidata"
-          fi
-      - name: Save the Wikidata cache
+          refresh=false
+          if [ "$(date -u +%u)" = 7 ] || [ "${{ inputs.refresh }}" = true ]; then refresh=true; fi
+          if [ "$refresh" = true ] || [ ! -f "$GAMEATLAS_CACHE/wikidata/labels.json" ]; then ./gameatlas fetch wikidata; fi
+          if [ "$refresh" = true ] || [ ! -s "$GAMEATLAS_CACHE/igdb/games.jsonl" ]; then ./gameatlas fetch igdb; fi
+      - name: Save the Wikidata and IGDB caches
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: ${{ env.GAMEATLAS_CACHE }}/wikidata
-          key: wikidata-${{ github.run_id }}
+          path: |
+            ${{ env.GAMEATLAS_CACHE }}/wikidata
+            ${{ env.GAMEATLAS_CACHE }}/igdb
+          key: slow-sources-${{ github.run_id }}
       - name: Build
-        run: python3 -m atlas build
+        run: ./gameatlas build
       - name: Commit
         id: commit
         run: |
@@ -60,7 +65,7 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No changes"
           else
-            git commit -q -m "Data: $(date -u +%Y-%m-%d)" -m "$(python3 -c 'import json;print(json.dumps(json.load(open("data/summary.json")),indent=1))')"
+            git commit -q -m "Data: $(date -u +%Y-%m-%d)" -m "$(jq . data/summary.json)"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
@@ -69,7 +74,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 -m atlas sqlite gameatlas.sqlite
+          ./gameatlas sqlite gameatlas.sqlite
           gzip -9 -k gameatlas.sqlite
           gh release view latest >/dev/null 2>&1 || gh release create latest --title "Latest data" --notes "Rebuilt daily from data/."
           gh release upload latest gameatlas.sqlite.gz --clobber

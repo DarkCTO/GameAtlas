@@ -1,0 +1,349 @@
+#!/usr/bin/env bash
+# GameAtlas: every known game release, grouped into games and works.
+#
+#   gameatlas fetch [nointro redump retool wikidata igdb]   refresh the cache
+#   gameatlas build [OUT]                                   cache -> data/
+#   gameatlas sqlite FILE                                   data/ -> SQLite
+#   gameatlas site [OUT]                                    data/ -> web page
+#
+# Needs bash, GNU awk, jq, curl, unzip, git (and sqlite3 for "sqlite").
+set -euo pipefail
+. "$(dirname "$(readlink -f "$0")")/lib/common.sh"
+. "$GA_ROOT/lib/fetch.sh"
+. "$GA_ROOT/lib/igdb.sh"
+
+AWK=(env LC_ALL=C awk)
+
+# ---------------------------------------------------------------- build
+
+# The DATs as one TSV of releases (see lib/extract.awk), each line led by
+# its platform id and distribution qualifiers.
+# One DAT a job, as many jobs as CPUs, each into its own file.
+releases_tsv() {
+    local zip="$GA_CACHE/nointro/daily-db.zip" f member set sys version n=0 jobs dir="$GA_TMP/dats"
+    jobs="$(nproc 2> /dev/null || echo 2)"
+    mkdir -p "$dir"
+    while IFS= read -r member; do
+        set="${member%%/*}"; f="${member#*/}"
+        [[ "$f" =~ ^(.+)\ \(DB\ Export\)\ \(([0-9-]+)\)\.xml$ ]] || die "unexpected file in the No-Intro pack: $member"
+        sys="${BASH_REMATCH[1]}"; version="${BASH_REMATCH[2]}"
+        n=$((n + 1)); [ "$(jobs -rp | wc -l)" -lt "$jobs" ] || wait -n
+        # unzip reads names as patterns: [ ] * ? escaped.
+        { unzip -p "$zip" "$(sed 's/[][*?]/\\&/g' <<< "$member")" | tr -d '\000-\010\013\014\016-\037' |
+            "${AWK[@]}" -v fmt=ni -v set="$set" -v sys="$sys" -v version="$version" -f "$GA_ROOT/lib/json.awk" -f "$GA_ROOT/lib/extract.awk" \
+            > "$dir/ni.$n.tsv" || echo "$member" >> "$dir/failed"; } &
+    done < <(unzip -Z1 "$zip" | grep '\.xml$')
+    for f in "$GA_CACHE"/redump/*.zip; do
+        n=$((n + 1)); [ "$(jobs -rp | wc -l)" -lt "$jobs" ] || wait -n
+        { unzip -p "$f" '*.dat' | tr -d '\000-\010\013\014\016-\037' |
+            "${AWK[@]}" -v fmt=rd -f "$GA_ROOT/lib/json.awk" -f "$GA_ROOT/lib/extract.awk" > "$dir/rd.$n.tsv" ||
+            echo "$f" >> "$dir/failed"; } &
+    done
+    wait
+    [ ! -f "$dir/failed" ] || die "could not read: $(tr '\n' ' ' < "$dir/failed")"
+    cat "$dir"/*.tsv
+    rm -rf "$dir"
+}
+
+# Prefix each release with its platform id and the system name's
+# qualifiers: "Unofficial - Sony - PlayStation Portable (PSN) (Decrypted)"
+# is psp with "PSN,Decrypted".
+platform_ids() {
+    "${AWK[@]}" -F'\t' -v OFS='\t' '
+        FNR == NR { if (!/^#/ && NF == 6) { n = split($6, s, "|"); for (i = 1; i <= n; i++) P[s[i]] = $1 } next }
+        {
+            sys = $2; sub(/^(Non-Redump|Source Code|Unofficial) - /, "", sys); q = ""
+            while (match(sys, / *\(([^()]*)\)$/, m)) { q = m[1] (q != "" ? "," q : ""); sys = substr(sys, 1, RSTART - 1) }
+            if (!(sys in P)) { print "gameatlas: no platform for \"" $2 "\": add it to curated/platforms.tsv" > "/dev/stderr"; bad = 1; next }
+            print P[sys], q, $0
+        }
+        END { exit bad }' "$GA_ROOT/curated/platforms.tsv" -
+}
+
+# Retool data: clone lists, Redump metadata, annotations, RetroAchievements
+# and MIA lists, as the tables lib/build.awk reads.
+retool_tables() {
+    local d="$GA_CACHE/retool-data" out="$1"
+    : > "$out/clonelists.tsv"; : > "$out/metadata.tsv"; : > "$out/annotations.tsv"; : > "$out/ra.tsv"; : > "$out/mia.tsv"
+    [ -d "$d" ] || { log "no Retool data in the cache: building without it"; return 0; }
+    local f stem
+    for f in "$d"/clonelists/*.json; do
+        stem="$(basename "$f" .json)"
+        jq -r --arg stem "$stem" '.variants[]? | .group as $g | select($g) | .titles[]? | select(.searchTerm) |
+            [$stem, $g, .searchTerm, (.nameType // "short"),
+             ([.filters[]? | (.results.group // empty) as $to |
+                if .conditions.matchRegions then "R\u001d" + (.conditions.matchRegions | join(",")) + "\u001d" + $to
+                elif .conditions.matchString then "S\u001d" + .conditions.matchString + "\u001d" + $to
+                else empty end] | join("\u001e"))] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+    done >> "$out/clonelists.tsv"
+    for f in "$d"/metadata/*.json; do
+        stem="$(basename "$f" .json)"
+        jq -r --arg stem "$stem" 'to_entries[] | select(.value | type == "object") | [$stem, .key, ((.value.languages // []) | join(",")), (.value.localName // "")] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+    done >> "$out/metadata.tsv"
+    for f in "$d"/annotations/*.json; do
+        stem="$(basename "$f" .json)"
+        jq -r --arg stem "$stem" '.releases[]? | select((.sha1 // []) | length > 0) |
+            [$stem, (.sha1 | map(ascii_downcase) | join(",")), ((.languages // []) | join(",")), (.source // ""), (.refresh_rate // "")] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+    done >> "$out/annotations.tsv"
+    for f in "$d"/retroachievements/*.json; do
+        stem="$(basename "$f" .json)"
+        jq -r --arg stem "$stem" '.retroachievements[]? | (.sha1, .md5) | select(.) | [$stem, ascii_downcase] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+    done >> "$out/ra.tsv"
+    for f in "$d"/mias/*.json; do
+        stem="$(basename "$f" .json)"
+        jq -r --arg stem "$stem" '.mias[]? | select(.crc) | [$stem, (.crc | ascii_downcase)] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+    done >> "$out/mia.tsv"
+}
+
+# Retool's regex titles are Python regexes (lookaheads and all), which awk
+# can't run: grep -P matches them against the release names here, and the
+# build reads the hits as the clone list's last resort.
+clone_regexes() {
+    local t="$1" stem group term filters
+    : > "$t/clonelists_rx.tsv"
+    "${AWK[@]}" -F'\t' '$4 == "regex"' "$t/clonelists.tsv" | while IFS=$'\t' read -r stem group term _ filters; do
+        "${AWK[@]}" -F'\t' -v stem="$stem" '$4 " (" ($3 == "ni" ? "No-Intro" : "Redump") ")" == stem { print $8 }' "$t/releases.tsv" |
+            { grep -P -- "$term" || true; } | while IFS= read -r name; do printf '%s\t%s\t%s\t%s\t%s\n' "$stem" "$group" "$name" full "$filters"; done
+    done > "$t/clonelists_rx.tsv"
+}
+
+# IGDB: its platforms mapped onto ours (curated/igdb-platforms.tsv, then the
+# slug, then the name; the rest become platforms of their own) and one row a
+# game: id, slug, name, alternative names, first year, platforms, developers,
+# JSON members for the work.
+igdb_tables() {
+    local d="$GA_CACHE/igdb" out="$1"
+    : > "$out/igdb_platforms.tsv"; : > "$out/igdb_games.tsv"
+    [ -s "$d/games.jsonl" ] && [ -s "$d/platforms.jsonl" ] || { log "no IGDB data in the cache: building without it"; return 0; }
+    jq -r '[.id, .slug, .name, (.abbreviation // ""), (.alternative_name // ""), (.platform_type // "")] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' \
+        "$d/platforms.jsonl" > "$out/igdb_platforms.raw"
+    "${AWK[@]}" -F'\t' -v OFS='\t' -f "$GA_ROOT/lib/names.awk" -e '
+        FILENAME ~ /igdb-platforms/ { if (!/^#/ && NF >= 2) OVER[$1] = $2; next }
+        FILENAME ~ /platforms.tsv$/ {
+            if (/^#/ || NF != 6) next
+            PID[$1] = 1; K[match_key($3)] = $1
+            n = split($6, s, "|")
+            for (i = 1; i <= n; i++) { t = s[i]; K[match_key(t)] = $1; if (sub(/^[^-]+ - /, "", t)) K[match_key(t)] = $1 }
+            next
+        }
+        {   # IGDB platform: id slug name abbreviation alternative type
+            kind = ($6 == 1) ? "console" : ($6 == 2) ? "arcade" : ($6 == 4) ? "operating-system" : ($6 == 5) ? "handheld" : ($6 == 6) ? "computer" : "other"
+            if ($2 in OVER) pid = OVER[$2]
+            else if ($2 in PID) pid = $2
+            else if (match_key($3) in K) pid = K[match_key($3)]
+            else if ($5 != "" && match_key($5) in K) pid = K[match_key($5)]
+            else pid = ""
+            print $1, (pid != "" ? pid : $2), $3, (pid == "" ? 1 : 0), kind, $2
+        }' "$GA_ROOT/curated/igdb-platforms.tsv" "$GA_ROOT/curated/platforms.tsv" "$out/igdb_platforms.raw" > "$out/igdb_platforms.tsv"
+    # Names of companies, genres, franchises, collections, game types, regions.
+    jq -n -c '[inputs | {key: (.id | tostring), value: (.name // .type // .region)}] | from_entries' "$d/companies.jsonl" > "$out/igdb_companies.json"
+    local f
+    for f in genres franchises collections game_types release_date_regions; do
+        if [ -s "$d/$f.jsonl" ]; then jq -n -c '[inputs | {key: (.id | tostring), value: (.name // .type // .region)}] | from_entries' "$d/$f.jsonl"; else echo '{}'; fi > "$out/igdb_$f.json"
+    done
+    "${AWK[@]}" -F'\t' '{ printf "%s%s:%s", (NR > 1 ? "," : "{"), "\"" $1 "\"", "\"" $2 "\"" } END { print (NR ? "}" : "{}") }' "$out/igdb_platforms.tsv" > "$out/igdb_pids.json"
+    jq -r --slurpfile co "$out/igdb_companies.json" --slurpfile ge "$out/igdb_genres.json" --slurpfile fr "$out/igdb_franchises.json" \
+        --slurpfile cl "$out/igdb_collections.json" --slurpfile gt "$out/igdb_game_types.json" --slurpfile rr "$out/igdb_release_date_regions.json" \
+        --slurpfile pid "$out/igdb_pids.json" '
+        def names($m): map(tostring | $m[0][.] // empty) | unique;
+        def day: if . then (todate | .[0:10]) else null end;
+        (.involved_companies // []) as $ic
+        | ([$ic[] | select(.developer) | .company] | names($co)) as $dev
+        | [.id, .slug, .name,
+           ([.alternative_names[]?.name] | unique | join("\u001f")),
+           (if .first_release_date then (.first_release_date | todate | .[0:4]) else "" end),
+           ([.platforms[]? | tostring | $pid[0][.] // empty] | unique | join(" ")),
+           ($dev | join("\u001f")),
+           ([$ic[] | select(.porting) | .company] | names($co) | join("\u001f")),
+           ({id: .id, slug: .slug, name: .name, url: .url, type: ((.game_type // null) | if . then ($gt[0][tostring] // tostring) else null end),
+             first_release_date: (.first_release_date | day), parent_game: .parent_game, version_parent: .version_parent,
+             version_title: .version_title, developers: $dev,
+             publishers: ([$ic[] | select(.publisher) | .company] | names($co)),
+             porting: ([$ic[] | select(.porting) | .company] | names($co)),
+             genres: ((.genres // []) | names($ge)), franchises: ((.franchises // []) | names($fr)),
+             collections: ((.collections // []) | names($cl)),
+             alternative_names: [.alternative_names[]? | {name, comment} | with_entries(select(.value != null))],
+             release_dates: ([.release_dates[]? | select(.date) | {platform: ($pid[0][.platform | tostring] // null),
+                 date: (.date | day), region: ((.release_region // null) | if . then ($rr[0][tostring] // tostring) else null end)}
+                 | with_entries(select(.value != null))] | unique)}
+            | with_entries(select(.value != null and .value != [])) | tojson)
+          ] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$d/games.jsonl" > "$out/igdb_games.tsv"
+}
+
+decisions_tsv() {   # conflict id, value as JSON, evidence
+    local f
+    for f in "$GA_DECISIONS"/*.jsonl; do
+        [ -f "$f" ] || continue
+        jq -r 'select(.conflict and has("value") and .evidence and .checked) // error("\(input_filename): a decision needs conflict, value, evidence and checked")
+            | [.conflict, (.value | tojson), .evidence] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+    done
+}
+
+# Wikidata: one row per item (with the names of its companies, genres and
+# series), and which platform each item is on.
+wikidata_tables() {
+    local d="$GA_CACHE/wikidata" out="$1"
+    : > "$out/wd_items.tsv"; : > "$out/wd_platform.tsv"
+    compgen -G "$d/Q*.json" > /dev/null || { log "no Wikidata in the cache: building without it"; return 0; }
+    "${AWK[@]}" -F'\t' '!/^#/ && NF == 6 { n = split($5, q, " "); for (i = 1; i <= n; i++) print $1 "\t" q[i] }' "$GA_ROOT/curated/platforms.tsv" |
+        while IFS=$'\t' read -r pid qid; do
+            if [ -f "$d/$qid.json" ]; then jq -r --arg p "$pid" '.items[] | "\($p)\t\(.id)"' "$d/$qid.json"; fi
+        done | sort -u > "$out/wd_platform.tsv"   # platform id, item
+    jq -r -n --slurpfile labels "$d/labels.json" '
+        def named: map($labels[0][.] // .) | unique;
+        [inputs.items[]] | unique_by(.id)[] |
+        (.developers | named) as $dev |
+        [.id, (.label // ""), (.label_ja // ""), (.aliases | join("\u001f")), (.date // ""), (.redump | join(" ")),
+         ($dev | join("\u001f")),
+         (.igdb // ""),
+         ({title: .label, title_ja: .label_ja, date: .date, developers: $dev, publishers: (.publishers | named),
+           genres: (.genres | named), series: (.series | named), igdb: .igdb, mobygames: .mobygames,
+           retroachievements: .retroachievements, screenscraper: .screenscraper, wikidata_platforms: .platforms}
+          | with_entries(select(.value != null and .value != [])) | tojson | if . == "{}" then "" else "," + .[1:-1] end)
+        ] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$d"/Q*.json > "$out/wd_items.tsv"
+}
+
+cmd_build() {
+    need jq unzip sort
+    local out="${1:-$GA_DATA}"
+    [ -f "$GA_CACHE/nointro/daily-db.zip" ] && compgen -G "$GA_CACHE/redump/*.zip" > /dev/null ||
+        die "No-Intro or Redump is missing from the cache: run \"gameatlas fetch\" first (a build without a source would empty its part of data/)"
+    ga_tmp
+    local t="$GA_TMP" start=$SECONDS
+    log "build: reading the sources"
+    local pids=() pid
+    retool_tables "$t" & pids+=($!)
+    decisions_tsv > "$t/decisions.tsv" & pids+=($!)
+    wikidata_tables "$t" & pids+=($!)
+    igdb_tables "$t" & pids+=($!)
+    releases_tsv | platform_ids | LC_ALL=C sort -t$'\t' -k1,1 -s > "$t/releases.tsv"
+    for pid in "${pids[@]}"; do wait "$pid" || die "preparing the tables failed"; done
+    clone_regexes "$t"
+    grep -v '^#' "$GA_ROOT/curated/platforms.tsv" > "$t/platforms.tsv"
+    log "build: $(wc -l < "$t/releases.tsv") releases, grouping and linking ($((SECONDS - start))s)"
+    "${AWK[@]}" -v stats="$t/stats.tsv" -f "$GA_ROOT/lib/json.awk" -f "$GA_ROOT/lib/names.awk" -f "$GA_ROOT/lib/build.awk" \
+        "$t/platforms.tsv" "$t/clonelists.tsv" "$t/clonelists_rx.tsv" "$t/metadata.tsv" "$t/annotations.tsv" "$t/ra.tsv" "$t/mia.tsv" \
+        "$t/decisions.tsv" "$t/wd_items.tsv" "$t/wd_platform.tsv" "$t/igdb_platforms.tsv" "$t/igdb_games.tsv" "$t/releases.tsv" > "$t/out.tsv"
+    log "build: writing $out ($((SECONDS - start))s)"
+    write_data "$t" "$out"
+    log "build: done in $((SECONDS - start))s"
+    jq -c . "$out/summary.json" >&2
+}
+
+# out.tsv lines are "path<TAB>sort key<TAB>JSON": sorted, then each file
+# written whole. Files of the earlier build are removed first.
+write_data() {
+    local t="$1" out="$2" sub
+    mkdir -p "$out"
+    for sub in releases games conflicts; do rm -rf "${out:?}/$sub"; done
+    rm -rf "$out/works" "$out/works.jsonl"
+    LC_ALL=C sort -t$'\t' -k1,1 -k2,2 -S 25% "$t/out.tsv" |
+        "${AWK[@]}" -F'\t' -v out="$out" '
+            $1 != path { if (path != "") close(f); path = $1; f = out "/" path; d = f; sub(/\/[^\/]*$/, "", d)
+                         if (!(d in made)) { system("mkdir -p \"" d "\""); made[d] = 1 } }
+            { i = index($0, "\t"); j = index(substr($0, i + 1), "\t"); print substr($0, i + j + 1) > f }'
+    # platforms.json and summary.json from the statistics.
+    jq -n -R --rawfile pt "$t/platforms.tsv" --rawfile st "$t/stats.tsv" '
+        ($st | split("\n") | map(select(length > 0) | split("\t"))) as $s
+        | ($s | map(select(.[0] == "platform")) | map({key: .[1], value: {releases: (.[2] | tonumber), games: (.[3] | tonumber),
+            conflicts_open: (.[4] | tonumber), games_undumped: (.[5] | tonumber)}}) | from_entries) as $n
+        | [($pt | split("\n")[] | select(length > 0) | split("\t") |
+            {id: .[0], kind: .[1], name: .[2], maker: .[3], wikidata: (.[4] | split(" ") | map(select(. != ""))), source_names: (.[5] | split("|"))}),
+           ($s[] | select(.[0] == "newplatform") | {id: .[1], kind: .[3], name: .[2], source: "igdb"})]
+        | map(. + ($n[.id] // {releases: 0, games: 0, conflicts_open: 0, games_undumped: 0})) | sort_by(.id)' > "$out/platforms.json"
+    jq -n --rawfile st "$t/stats.tsv" --slurpfile p "$out/platforms.json" '
+        ($st | split("\n") | map(select(length > 0) | split("\t"))) as $s
+        | {releases: ($p[0] | map(.releases) | add), games: ($p[0] | map(.games) | add)}
+          + ($s | map(select(.[0] == "summary")) | map({key: .[1], value: (.[2] | tonumber)}) | from_entries)
+          + {conflicts: ($s | map(select(.[0] == "conflicts")) | sort_by(.[1]) | map({key: .[1], value: (.[2] | tonumber)}) | from_entries)}' > "$out/summary.json"
+    # Sources and their versions, for the record.
+    jq -n --arg ni "$(cat "$GA_CACHE/nointro/daily-db.name" 2> /dev/null || true)" \
+        --arg rt "$(git -C "$GA_CACHE/retool-data" rev-parse HEAD 2> /dev/null || true)" \
+        --arg wd "$(jq -r '.fetched' "$GA_CACHE"/wikidata/Q*.json 2> /dev/null | sort | tail -n1)" \
+        --arg rd "$(cd "$GA_CACHE/redump" && ls ./*.zip | wc -l)" \
+        --arg ig "$(cat "$GA_CACHE/igdb/fetched" 2> /dev/null || true)" \
+        '{nointro: $ni, redump_dats: ($rd | tonumber), retool_data: $rt, wikidata_fetched: $wd, igdb_fetched: $ig}
+         | with_entries(select(.value != "" and .value != null))' > "$out/sources.json"
+}
+
+# ---------------------------------------------------------------- sqlite
+cmd_sqlite() {
+    need sqlite3 jq
+    local db="${1:?usage: gameatlas sqlite FILE}" d="$GA_DATA"
+    [ -f "$d/summary.json" ] || die "no data in $d: run \"gameatlas build\" first"
+    rm -f "$db"
+    ga_tmp
+    find "$d/releases" -name '*.jsonl' -exec cat {} + > "$GA_TMP/releases.jsonl"
+    find "$d/games" -name '*.jsonl' -exec cat {} + > "$GA_TMP/games.jsonl"
+    cat "$d"/conflicts/*.jsonl > "$GA_TMP/conflicts.jsonl" 2> /dev/null || : > "$GA_TMP/conflicts.jsonl"
+    jq -c '.[]' "$d/platforms.json" > "$GA_TMP/platforms.jsonl"
+    cat "$GA_DECISIONS"/*.jsonl > "$GA_TMP/decisions.jsonl" 2> /dev/null || : > "$GA_TMP/decisions.jsonl"
+    cat "$d"/works/*.jsonl > "$GA_TMP/works.jsonl"
+    local tbl
+    for tbl in releases games conflicts platforms decisions works; do
+        # One JSON object a row: imported in ASCII mode (no quoting; rows end
+        # with 0x1E), then read with SQLite's JSON functions.
+        tr '\n' '\036' < "$GA_TMP/$tbl.jsonl" > "$GA_TMP/$tbl.txt"
+    done
+    sqlite3 "$db" <<SQL
+.mode ascii
+CREATE TEMP TABLE raw(j TEXT);
+.import $GA_TMP/platforms.txt raw
+CREATE TABLE platforms(id TEXT PRIMARY KEY, name TEXT, kind TEXT, maker TEXT, releases INT, games INT, json TEXT);
+INSERT INTO platforms SELECT j->>'id', j->>'name', j->>'kind', j->>'maker', j->>'releases', j->>'games', j FROM raw;
+DELETE FROM raw;
+.import $GA_TMP/works.txt raw
+CREATE TABLE works(id TEXT PRIMARY KEY, title TEXT, wikidata TEXT, igdb TEXT, date TEXT, json TEXT);
+INSERT INTO works SELECT j->>'id', coalesce(j->>'title', j->>'$.igdb_game.name'), j->>'wikidata', coalesce(j->>'$.igdb_game.slug', j->>'igdb'), coalesce(j->>'date', j->>'$.igdb_game.first_release_date'), j FROM raw;
+DELETE FROM raw;
+.import $GA_TMP/games.txt raw
+CREATE TABLE games(id TEXT PRIMARY KEY, platform TEXT, title TEXT, work TEXT, wikidata TEXT, igdb INT, year TEXT, lead TEXT, dumped INT, json TEXT);
+INSERT INTO games SELECT j->>'id', j->>'platform', j->>'title', j->>'work', j->>'wikidata', j->>'igdb', j->>'year', j->>'lead', coalesce(j->>'dumped', 1), j FROM raw;
+DELETE FROM raw;
+.import $GA_TMP/releases.txt raw
+CREATE TABLE releases(id TEXT PRIMARY KEY, game TEXT, source TEXT, system TEXT, name TEXT, title TEXT, regions TEXT, languages TEXT, json TEXT);
+INSERT INTO releases SELECT j->>'id', j->>'game', j->>'source', j->>'system', j->>'name', j->>'title', j->'regions', j->'languages', j FROM raw;
+CREATE TABLE files(release TEXT, name TEXT, size INT, crc32 TEXT, md5 TEXT, sha1 TEXT, sha256 TEXT);
+INSERT INTO files SELECT j->>'id', coalesce(f.value->>'name', f.value->>'id'), f.value->>'size', lower(f.value->>'crc32'), lower(f.value->>'md5'), lower(f.value->>'sha1'), lower(f.value->>'sha256')
+  FROM raw, json_each(j, '$.files') f;
+DELETE FROM raw;
+.import $GA_TMP/conflicts.txt raw
+CREATE TABLE conflicts(id TEXT PRIMARY KEY, kind TEXT, platform TEXT, status TEXT, summary TEXT, json TEXT);
+INSERT INTO conflicts SELECT j->>'id', j->>'kind', j->>'platform', j->>'status', j->>'summary', j FROM raw;
+DELETE FROM raw;
+.import $GA_TMP/decisions.txt raw
+CREATE TABLE decisions(conflict TEXT PRIMARY KEY, value TEXT, evidence TEXT, checked TEXT, json TEXT);
+INSERT INTO decisions SELECT j->>'conflict', j->'value', j->>'evidence', j->>'checked', j FROM raw;
+CREATE INDEX releases_game ON releases(game);
+CREATE INDEX games_work ON games(work);
+CREATE INDEX games_platform ON games(platform);
+CREATE INDEX files_sha1 ON files(sha1);
+CREATE INDEX files_md5 ON files(md5);
+CREATE INDEX files_crc32 ON files(crc32);
+VACUUM;
+SQL
+    log "sqlite: $db ($(sqlite3 "$db" 'SELECT count(*) FROM releases') releases, $(sqlite3 "$db" 'SELECT count(*) FROM files') files)"
+}
+
+# ---------------------------------------------------------------- main
+cmd_fetch() {
+    need curl jq unzip git
+    ga_tmp
+    local what=("$@") s failed=0
+    [ ${#what[@]} -gt 0 ] || what=(nointro redump retool wikidata igdb)
+    for s in "${what[@]}"; do
+        case "$s" in
+            nointro | redump | retool | wikidata | igdb) "fetch_$s" || { log "fetch $s failed"; failed=1; } ;;
+            *) die "unknown source: $s (nointro redump retool wikidata igdb)" ;;
+        esac
+    done
+    return "$failed"
+}
+
+case "${1:-}" in
+    fetch) shift; cmd_fetch "$@" ;;
+    build) shift; cmd_build "$@" ;;
+    sqlite) shift; cmd_sqlite "$@" ;;
+    site) shift; bash "$GA_ROOT/site/build.sh" "$@" ;;
+    *) sed -n '2,8s/^# \{0,1\}//p' "$0"; [ -n "${1:-}" ] && exit 2; exit 0 ;;
+esac

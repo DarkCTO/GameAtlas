@@ -1,0 +1,226 @@
+#!/usr/bin/env bash
+# GameAtlas tests: synthetic sources only (invented games and hashes), run
+# through build, sqlite and site, plus the IGDB fetcher against a fake curl.
+set -uo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+T="$(mktemp -d "${TMPDIR:-/tmp}/gameatlas-test.XXXXXX")"
+if [ -n "${KEEP_TEST:-}" ]; then echo "test dir: $T" >&2; else trap 'rm -rf "$T"' EXIT; fi
+
+# Never touch the real home: every test runs in a sandbox.
+export HOME="$T/home" XDG_CONFIG_HOME="$T/home/.config" XDG_CACHE_HOME="$T/home/.cache" \
+    XDG_DATA_HOME="$T/home/.local/share" XDG_STATE_HOME="$T/home/.local/state" XDG_RUNTIME_DIR="$T/run"
+mkdir -p "$HOME" "$XDG_RUNTIME_DIR"
+unset IGDB_CLIENT_ID IGDB_CLIENT_SECRET GAMEATLAS_KEEP
+export GAMEATLAS_CACHE="$T/cache" GAMEATLAS_DATA="$T/data" GAMEATLAS_DECISIONS="$T/decisions" GA_PAUSE=0 GA_IGDB_PAUSE=0
+
+pass=0 fail=0
+ok() { pass=$((pass + 1)); }
+bad() { fail=$((fail + 1)); printf 'FAIL: %s\n' "$*"; }
+check() {   # check <description> <command...>
+    local d="$1"; shift
+    if "$@" > /dev/null 2>&1; then ok; else bad "$d"; fi
+}
+jqt() {   # jqt <description> <file> <jq expression that must be true>
+    if [ "$(jq -s "$3" "$2" 2> /dev/null)" = true ]; then ok; else bad "$1 ($3)"; fi
+}
+mkzip() {   # mkzip <zip> <dir>: the dir's contents, stored with their paths
+    (cd "$2" && if command -v zip > /dev/null; then zip -qr "$1" -- *; else bsdtar -a -cf "$1" -- *; fi)
+}
+
+# ---------------------------------------------------------------- fixtures
+C="$GAMEATLAS_CACHE"
+mkdir -p "$C/nointro" "$T/ni/No-Intro" "$C/redump" "$T/rd" "$C/wikidata" "$C/igdb" "$GAMEATLAS_DECISIONS"
+mkdir -p "$C/retool-data"/{clonelists,metadata,annotations,retroachievements,mias}
+
+cat > "$T/ni/No-Intro/Nintendo - Nintendo Entertainment System (DB Export) (20260101-000000).xml" << 'EOF'
+<?xml version="1.0" encoding="utf-8"?>
+<header>
+	<version>20260101-000000</version>
+</header>
+<datafile>
+	<game name="Test Quest (USA)">
+		<archive number="0001" clone="P" regions_1g1r="USA" name="Test Quest" region="USA" languages="En" langchecked="yes" categories="Games" details="{&quot;Developer&quot;:&quot;Fictional Soft&quot;,&quot;Year&quot;:&quot;1985&quot;,&quot;Wikidata ID&quot;:&quot;Q900001&quot;}"/>
+		<source>
+			<details section="Trusted Dump" d_date="2020-01-01" region="USA" dumper="Someone" link1="http://example.invalid/"/>
+			<serials media_serial1="TQ-USA"/>
+			<file id="1" extension="nes" size="16" crc32="00000001" md5="00000000000000000000000000000001" sha1="0000000000000000000000000000000000000001" sha256="01"/>
+		</source>
+	</game>
+	<game name="Test Quest (Japan)">
+		<archive number="0002" clone="0001" regions_1g1r="Japan" name="Test Quest" name_alt="テストクエスト" region="Japan" languages="Ja" categories="Games"/>
+		<source>
+			<details section="Trusted Dump" region="Japan"/>
+			<file id="2" extension="nes" size="16" crc32="00000002" md5="00000000000000000000000000000002" sha1="0000000000000000000000000000000000000002"/>
+		</source>
+	</game>
+	<game name="Test Quest II (Europe) (En,Fr,De)">
+		<archive number="0003" clone="P" name="Test Quest II" region="Europe" languages="En,Fr" categories="Games"/>
+		<release>scene stuff that must not appear</release>
+		<source>
+			<details section="Trusted Dump" region="Europe"/>
+			<file id="3" extension="nes" size="16" crc32="00000003" md5="00000000000000000000000000000003" sha1="0000000000000000000000000000000000000003"/>
+		</source>
+	</game>
+	<game name="Sequel Quest (USA)">
+		<archive number="0004" clone="P" name="Sequel Quest" region="USA" languages="En" categories="Games"/>
+		<source><details section="Trusted Dump"/><file id="4" extension="nes" size="16" crc32="00000004" sha1="0000000000000000000000000000000000000004"/></source>
+	</game>
+	<game name="Sequel Quest (Japan)">
+		<archive number="0005" clone="P" name="Sequel Quest" region="Japan" languages="Ja" categories="Games"/>
+		<source><details section="Trusted Dump"/><file id="5" extension="nes" size="16" crc32="00000005" sha1="0000000000000000000000000000000000000005"/></source>
+	</game>
+</datafile>
+EOF
+mkzip "$C/nointro/daily-db.zip" "$T/ni"
+echo "No-Intro test pack" > "$C/nointro/daily-db.name"
+
+cat > "$T/rd/Sony - PlayStation - Datfile (2) (2026-01-01).dat" << 'EOF'
+<?xml version="1.0"?>
+<datafile>
+	<header>
+		<name>Sony - PlayStation</name>
+		<version>2026-01-01 00-00-00</version>
+	</header>
+	<game name="Disc Saga (USA) (Disc 1)" id="70001">
+		<category>Games</category>
+		<serial>SLUS-99901</serial>
+		<rom name="Disc Saga (USA) (Disc 1).bin" size="100" crc="0000000a" md5="0000000000000000000000000000000a" sha1="000000000000000000000000000000000000000a"/>
+	</game>
+	<game name="Disc Saga (USA) (Disc 2)" id="70002">
+		<category>Games</category>
+		<rom name="Disc Saga (USA) (Disc 2).bin" size="100" crc="0000000b" md5="0000000000000000000000000000000b" sha1="000000000000000000000000000000000000000b"/>
+	</game>
+	<game name="Disc Saga (Europe) (En,Fr) (Disc 1)" id="70003">
+		<category>Games</category>
+		<rom name="Disc Saga (Europe) (En,Fr) (Disc 1).bin" size="100" crc="0000000c" md5="0000000000000000000000000000000c" sha1="000000000000000000000000000000000000000c"/>
+	</game>
+</datafile>
+EOF
+mkzip "$C/redump/PSX.zip" "$T/rd"
+
+# Retool's clone list puts both Sequel Quests in one group: No-Intro keeps
+# them apart, so that's a grouping conflict.
+cat > "$C/retool-data/clonelists/Nintendo - Nintendo Entertainment System (No-Intro).json" << 'EOF'
+{"variants": [{"group": "Sequel Quest", "titles": [{"searchTerm": "Sequel Quest"}]}]}
+EOF
+cat > "$C/retool-data/metadata/Sony - PlayStation (Redump).json" << 'EOF'
+{"Disc Saga (Europe) (En,Fr) (Disc 1)": {"languages": ["En", "Fr", "De"], "localName": "Disc Saga EU"}}
+EOF
+echo '{"releases": [{"name": "Test Quest (USA)", "sha1": ["0000000000000000000000000000000000000001"], "refresh_rate": "60"}]}' \
+    > "$C/retool-data/annotations/Nintendo - Nintendo Entertainment System (No-Intro).json"
+echo '{"retroachievements": [{"sha1": "0000000000000000000000000000000000000001"}]}' \
+    > "$C/retool-data/retroachievements/Nintendo - Nintendo Entertainment System.json"
+echo '{"mias": [{"crc": "0000000B"}]}' > "$C/retool-data/mias/Sony - PlayStation (Redump).json"
+
+cat > "$C/wikidata/Q172742.json" << 'EOF'
+{"qid": "Q172742", "fetched": "2026-01-01", "items": [
+ {"id": "Q900001", "label": "Test Quest", "label_ja": null, "aliases": [], "platforms": ["Q172742"], "date": "1989-06-01",
+  "redump": [], "igdb": "test-quest", "mobygames": null, "retroachievements": null, "screenscraper": null,
+  "developers": ["Q900100"], "publishers": [], "genres": [], "series": []}]}
+EOF
+cat > "$C/wikidata/Q10677.json" << 'EOF'
+{"qid": "Q10677", "fetched": "2026-01-01", "items": [
+ {"id": "Q900002", "label": "Disc Saga", "label_ja": null, "aliases": [], "platforms": ["Q10677"], "date": "1999",
+  "redump": ["70001"], "igdb": null, "mobygames": null, "retroachievements": null, "screenscraper": null,
+  "developers": [], "publishers": [], "genres": [], "series": []}]}
+EOF
+echo '{"Q900100": "Other Studio"}' > "$C/wikidata/labels.json"
+
+# IGDB: Test Quest (linked through Wikidata), a game nobody dumped, and a
+# phone-only game on a platform we don't track yet.
+cd "$C/igdb" || exit 1
+cat > platforms.jsonl << 'EOF'
+{"id":18,"name":"Nintendo Entertainment System","abbreviation":"NES","slug":"nes","platform_type":1}
+{"id":7,"name":"PlayStation","slug":"ps","platform_type":1}
+{"id":39,"name":"iOS","slug":"ios","platform_type":4}
+EOF
+cat > games.jsonl << 'EOF'
+{"id":5001,"name":"Test Quest","slug":"test-quest","first_release_date":612662400,"platforms":[18],"involved_companies":[{"id":1,"company":72,"developer":true}]}
+{"id":5002,"name":"Never Dumped","slug":"never-dumped","first_release_date":631152000,"platforms":[18,39],"alternative_names":[{"id":2,"name":"Nie Gedumpt"}]}
+{"id":5003,"name":"Phone Only","slug":"phone-only","platforms":[39],"genres":[8]}
+EOF
+printf '%s\n' '{"id":70,"name":"Fictional Soft"}' '{"id":72,"name":"Other Studio"}' > companies.jsonl
+echo '{"id":8,"name":"Puzzle"}' > genres.jsonl
+: > franchises.jsonl; : > collections.jsonl; : > game_types.jsonl; : > release_date_regions.jsonl
+echo 2026-01-01 > fetched
+cd "$ROOT" || exit 1
+
+cat > "$GAMEATLAS_DECISIONS/test.jsonl" << 'EOF'
+{"conflict": "languages:rd:70003", "value": ["En", "Fr", "De"], "evidence": "Test: the box lists German too.", "checked": "2026-01-01", "by": "test"}
+EOF
+
+# ---------------------------------------------------------------- build
+"$ROOT/gameatlas" build > "$T/build.log" 2>&1 || { cat "$T/build.log"; bad "build failed"; }
+D="$GAMEATLAS_DATA"
+NES="$D/releases/nes.jsonl" PSX="$D/releases/ps1.jsonl"
+check "every output line is JSON" bash -c "find '$D' -name '*.jsonl' -exec cat {} + | jq -e -c . > /dev/null"
+jqt "No-Intro releases" "$NES" 'length == 5'
+jqt "Redump releases" "$PSX" 'length == 3'
+jqt "scene release records are left out" "$NES" 'map(tostring) | all(contains("scene") | not)'
+jqt "dumper names are left out" "$NES" 'map(tostring) | all(contains("Someone") | not)'
+jqt "clone joins its parent's game" "$NES" 'map(select(.number == "0001" or .number == "0002") | .game) | unique == ["nes:test-quest"]'
+jqt "langchecked claim" "$NES" '.[] | select(.number == "0001") | .languages_from == "no-intro-checked"'
+jqt "refresh rate from the annotations" "$NES" '.[] | select(.number == "0001") | .refresh_rate == "60"'
+jqt "RetroAchievements by hash" "$NES" '.[] | select(.number == "0001") | .retroachievements == true'
+jqt "MIA by CRC, any case" "$PSX" '.[] | select(.number == "70002") | .mia == true'
+jqt "Redump discs group into one game" "$PSX" 'map(.game) | unique == ["ps1:disc-saga"]'
+jqt "Redump local name" "$PSX" '.[] | select(.number == "70003") | .title_local == "Disc Saga EU"'
+jqt "decision outranks the sources" "$PSX" '.[] | select(.number == "70003") | .languages == ["En","Fr","De"] and .languages_from == "decision"'
+jqt "name vs No-Intro languages: conflict" "$D/conflicts/nes.jsonl" 'map(select(.id == "languages:ni:nintendo-nintendo-entertainment-system:0003")) | length == 1'
+jqt "grouping conflict per release" "$D/conflicts/nes.jsonl" 'map(select(.kind == "grouping")) | length == 1 and .[0].status == "open"'
+jqt "decided conflicts say so" "$D/conflicts/ps1.jsonl" 'map(select(.id == "languages:rd:70003")) | .[0].status == "decided"'
+jqt "Wikidata link by No-Intro's ID" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .wikidata == "Q900001" and .link == "id"'
+jqt "Wikidata link by Redump ID" "$D/games/ps1.jsonl" '.[] | select(.id == "ps1:disc-saga") | .wikidata == "Q900002"'
+jqt "IGDB through Wikidata" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .igdb == 5001 and .igdb_link == "wikidata"'
+jqt "year conflict (1985 here, 1989 elsewhere)" "$D/conflicts/nes.jsonl" 'any(.id == "year:nes:test-quest")'
+jqt "developer conflict" "$D/conflicts/nes.jsonl" 'any(.id == "developer:nes:test-quest")'
+jqt "undumped IGDB game on a tracked platform" "$D/games/nes.jsonl" 'any(.id == "nes:never-dumped" and .dumped == false and .releases == [])'
+jqt "new platform from IGDB" "$D/platforms.json" '.[0] | any(.id == "ios" and .source == "igdb" and .games == 2)'
+jqt "one work across platforms" "$D/works/n.jsonl" 'any(.id == "igdb:never-dumped" and .platforms == ["nes","ios"])'
+jqt "Wikidata work carries IGDB" "$D/works/t.jsonl" 'any(.id == "Q900001" and .igdb_game.developers == ["Other Studio"])'
+jqt "summary" "$D/summary.json" '.[0] | .releases == 8 and .games_undumped == 3 and .decisions == 1'
+
+# ---------------------------------------------------------------- sqlite, site
+if command -v sqlite3 > /dev/null; then
+    "$ROOT/gameatlas" sqlite "$T/atlas.sqlite" > /dev/null 2>&1 || bad "sqlite failed"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 8 ] && ok || bad "sqlite releases"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT game FROM releases JOIN files ON files.release = releases.id WHERE sha1 = '0000000000000000000000000000000000000002'")" = nes:test-quest ] && ok || bad "sqlite hash lookup"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM games WHERE dumped = 0")" = 3 ] && ok || bad "sqlite undumped games"
+fi
+"$ROOT/gameatlas" site "$T/site" > /dev/null 2>&1 || bad "site failed"
+jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 8 and (.open | length) > 0'
+check "site page carries its data" grep -q '"repo":' "$T/site/index.html"
+
+# ---------------------------------------------------------------- IGDB fetch
+# A fake curl: Twitch's token endpoint and two pages of games. It records
+# its arguments, so the test can check the secret never shows in them.
+mkdir -p "$T/bin" "$XDG_CONFIG_HOME/gameatlas"
+cat > "$T/bin/curl" << 'EOF'
+#!/usr/bin/env bash
+printf '%s\n' "$*" >> "$FAKE_LOG"
+url="${!#}" body=""
+for ((i = 1; i <= $#; i++)); do [ "${!i}" = --data-binary ] && { j=$((i + 1)); body="${!j}"; }; done
+case "$body" in @*) body="$(cat "${body#@}")" ;; esac
+case "$url" in
+    *oauth2/token) grep -q 'client_secret=s3cret-value' <<< "$body" && echo '{"access_token":"tok"}' ;;
+    */games)
+        if grep -q 'id > 0;' <<< "$body"; then
+            seq 1 500 | jq -c -s 'map({id: ., name: "Game \(.)", slug: "game-\(.)"})'
+        else echo '[{"id":501,"name":"Last","slug":"last"}]'; fi ;;
+    */*) echo '[{"id":1,"name":"One"}]' ;;
+esac
+EOF
+chmod +x "$T/bin/curl"
+printf 'IGDB_CLIENT_ID=client-x\nIGDB_CLIENT_SECRET="s3cret-value"\nIGDB_EVIL=$(touch %s/pwned)\n' "$T" > "$XDG_CONFIG_HOME/gameatlas/igdb.conf"
+export FAKE_LOG="$T/curl.log"
+PATH="$T/bin:$PATH" GAMEATLAS_IGDB_URL=http://igdb.invalid/v4 GAMEATLAS_TWITCH_URL=http://twitch.invalid/oauth2/token \
+    "$ROOT/gameatlas" fetch igdb > "$T/fetch.log" 2>&1 || { cat "$T/fetch.log"; bad "igdb fetch failed"; }
+[ "$(wc -l < "$C/igdb/games.jsonl")" = 501 ] && ok || bad "igdb pages: $(wc -l < "$C/igdb/games.jsonl")"
+check "the secret never shows in curl's arguments" bash -c "! grep -q s3cret '$FAKE_LOG'"
+check "the secret never shows in the log" bash -c "! grep -q s3cret '$T/fetch.log'"
+check "the config file is read, not run" test ! -e "$T/pwned"
+rm "$XDG_CONFIG_HOME/gameatlas/igdb.conf"
+PATH="$T/bin:$PATH" "$ROOT/gameatlas" fetch igdb > "$T/fetch2.log" 2>&1 && grep -q 'no credentials' "$T/fetch2.log" && ok || bad "no credentials: skip"
+
+printf '%d passed, %d failed\n' "$pass" "$fail"
+[ "$fail" -eq 0 ]
