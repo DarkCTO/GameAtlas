@@ -62,6 +62,15 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--chip); }
 .gview .rel { border-top: 1px solid var(--line); padding: 8px 0; font-size: 14px; }
 .gview .rel b { font-weight: 600; }
 .gview .files { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.media { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; align-items: flex-start; }
+.media figure { margin: 0; }
+.media img { display: block; max-height: 220px; max-width: 100%; border-radius: 4px; border: 1px solid var(--line); background: var(--chip); }
+.media figcaption { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.media .shots img { max-height: 120px; }
+.media a.vid { position: relative; display: block; }
+.media a.vid::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 30px; color: #fff; text-shadow: 0 0 8px #000; }
+.media iframe { width: min(560px, 100%); aspect-ratio: 16 / 9; border: 0; border-radius: 4px; }
+.mediahead { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
 .letters { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--line); }
 .letters button { font: inherit; font-size: 13px; background: var(--chip); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; padding: 1px 7px; cursor: pointer; }
 .letters button.on { background: var(--accent); color: var(--bg); }
@@ -266,8 +275,29 @@ function render(S) {
       ` <span class="muted">${esc((r.r || []).join(", "))}${r.l ? " · " + esc(r.l.join(", ")) : ""}${r.v ? " · " + esc(r.v) : ""}</span>` +
       (r.s || []).map(x => ` <span class="chip">${esc(x)}</span>`).join("") + (r.ra ? ' <span class="chip">RetroAchievements</span>' : "") +
       (r.f || []).map(f => `<div class="files">${esc(f.n)} · ${num(f.s)} bytes · CRC32 <code>${esc(f.c || "–")}</code> · SHA-1 <code>${esc(f.h || "–")}</code></div>`).join("") + "</div>").join("");
+    // Media, fetched now from where it lives: IGDB's image server and YouTube
+    // (by the IDs in GameAtlas), and libretro's thumbnails on GitHub (by the
+    // release's No-Intro/Redump name). Images that don't exist remove themselves.
+    const m = g.m || {}, IG = (size, id) => `https://images.igdb.com/igdb/image/upload/t_${size}/${id}.jpg`;
+    const lead = (g.rel || []).find(r => r.id === g.ld) || (g.rel || [])[0];
+    // libretro-thumbnails: one GitHub repo per system ("Sony - PlayStation" is
+    // Sony_-_PlayStation), files named after the release, &*/:`<>?\| as "_".
+    const lr = (kind, r) => r && r.sy ? `https://raw.githubusercontent.com/libretro-thumbnails/${encodeURIComponent(r.sy.replace(/ /g, "_"))}/master/${kind}/${encodeURIComponent(r.n.replace(/[&*\/:`<>?\\|"]/g, "_"))}.png` : null;
+    const fig = (src, cap, href) => src ? `<figure><a href="${href || src}" target="_blank" rel="noopener"><img loading="lazy" src="${src}" alt="${esc(cap)}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(cap)}</figcaption></figure>` : "";
+    let media = fig(m.cover && IG("cover_big", m.cover), "Cover (IGDB)", m.cover && IG("original", m.cover)) +
+      fig(lr("Named_Boxarts", lead), "Box (libretro)") + fig(lr("Named_Titles", lead), "Title screen (libretro)") + fig(lr("Named_Snaps", lead), "In game (libretro)");
+    const shots = [...(m.screenshots || []).slice(0, 8).map(id => fig(IG("screenshot_med", id), "Screenshot (IGDB)", IG("1080p", id))),
+      ...(m.artworks || []).slice(0, 4).map(id => fig(IG("screenshot_med", id), "Artwork (IGDB)", IG("1080p", id)))].join("");
+    const vids = (m.videos || []).slice(0, 4).map(x => `<figure><a class="vid" href="https://www.youtube.com/watch?v=${encodeURIComponent(x.id)}" data-yt="${esc(x.id)}" target="_blank" rel="noopener">` +
+      `<img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(x.id)}/mqdefault.jpg" alt="${esc(x.name || "Video")}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(x.name || "Video")} (YouTube)</figcaption></figure>`).join("");
+    const mediaHtml = (media ? `<div class="media">${media}</div>` : "") + (shots ? `<div class="media shots">${shots}</div>` : "") +
+      (vids ? `<div class="mediahead">Videos</div><div class="media">${vids}</div>` : "");
     v.innerHTML = `<h3>${esc(g.t)}</h3><div class="muted">${g.du === false ? "Known from IGDB, not dumped yet" : num((g.rel || []).length) + " release" + ((g.rel || []).length === 1 ? "" : "s")}</div>` +
-      `<dl>${facts}</dl>${rels}`;
+      `${mediaHtml}<dl>${facts}</dl>${rels}`;
+    v.querySelectorAll("a[data-yt]").forEach(a => a.onclick = e => {   // play in place
+      e.preventDefault();
+      a.closest("figure").outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(a.dataset.yt)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`;
+    });
     v.scrollIntoView({behavior: "smooth", block: "start"});
   };
   let timer; $("gs").oninput = () => { clearTimeout(timer); timer = setTimeout(G.search, 200); };

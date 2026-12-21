@@ -43,18 +43,33 @@ igdb_query() {
     http -H "@$h" -H 'Accept: application/json' --data-binary "$2" "$GA_IGDB/$1"
 }
 
-# igdb_dump <endpoint> <fields> > JSON lines: every record, 500 a request,
-# in id order.
+# igdb_dump <endpoint> <fields> [first last] > JSON lines: every record (with
+# an id in first..last), 500 a request, in id order.
 igdb_dump() {
-    local ep="$1" fields="$2" last=0 page n
+    local ep="$1" fields="$2" last="${3:-0}" stop="${4:-}" page n range=""
     while :; do
-        page="$(igdb_query "$ep" "fields $fields; where id > $last; sort id asc; limit 500;")" || return 1
+        [ -n "$stop" ] && range=" & id <= $stop"
+        page="$(igdb_query "$ep" "fields $fields; where id > $last$range; sort id asc; limit 500;")" || return 1
         n="$(jq 'length' <<< "$page")"
         [ "$n" -gt 0 ] || break
         jq -c '.[]' <<< "$page"
         last="$(jq '.[-1].id' <<< "$page")"
         [ "$n" -eq 500 ] || break
     done
+}
+
+# igdb_dump_parallel <endpoint> <fields> <workers>: the id range split
+# between workers, each at 1 request a second (IGDB allows 4 a second).
+igdb_dump_parallel() {
+    local ep="$1" fields="$2" w="$3" top step i pids=() failed=0
+    top="$(igdb_query "$ep" "fields id; sort id desc; limit 1;" | jq '.[0].id // 0')" || return 1
+    step=$(((top + w) / w))
+    for ((i = 0; i < w; i++)); do
+        GA_PAUSE=1 igdb_dump "$ep" "$fields" $((i * step)) $(((i + 1) * step)) > "$GA_TMP/igdb.$ep.$i" & pids+=($!)
+    done
+    for i in "${pids[@]}"; do wait "$i" || failed=1; done
+    [ "$failed" -eq 0 ] || return 1
+    for ((i = 0; i < w; i++)); do cat "$GA_TMP/igdb.$ep.$i"; done
 }
 
 fetch_igdb() {
@@ -71,10 +86,10 @@ fetch_igdb() {
         [franchises]="name"
         [collections]="name"
         [game_types]="type"
-        [games]="name,slug,url,first_release_date,game_type,game_status,parent_game,version_parent,version_title,platforms,genres,franchises,collections,alternative_names.name,alternative_names.comment,release_dates.date,release_dates.platform,release_dates.release_region,involved_companies.company,involved_companies.developer,involved_companies.publisher,involved_companies.porting"
+        [games]="name,slug,url,first_release_date,game_type,game_status,parent_game,version_parent,version_title,platforms,genres,franchises,collections,alternative_names.name,alternative_names.comment,release_dates.date,release_dates.platform,release_dates.release_region,involved_companies.company,involved_companies.developer,involved_companies.publisher,involved_companies.porting,cover.image_id,screenshots.image_id,artworks.image_id,videos.video_id,videos.name"
     )
     for ep in platforms companies genres franchises collections game_types release_date_regions games; do
-        if igdb_dump "$ep" "${FIELDS[$ep]}" > "$dir/$ep.jsonl.tmp"; then
+        if if [ "$ep" = games ]; then igdb_dump_parallel games "${FIELDS[games]}" 4; else igdb_dump "$ep" "${FIELDS[$ep]}"; fi > "$dir/$ep.jsonl.tmp"; then
             mv -f "$dir/$ep.jsonl.tmp" "$dir/$ep.jsonl"
             log "  IGDB $ep: $(wc -l < "$dir/$ep.jsonl")"
         else

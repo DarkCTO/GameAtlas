@@ -135,7 +135,7 @@ cat > platforms.jsonl << 'EOF'
 {"id":39,"name":"iOS","slug":"ios","platform_type":4}
 EOF
 cat > games.jsonl << 'EOF'
-{"id":5001,"name":"Test Quest","slug":"test-quest","first_release_date":612662400,"platforms":[18],"involved_companies":[{"id":1,"company":72,"developer":true}]}
+{"id":5001,"name":"Test Quest","slug":"test-quest","first_release_date":612662400,"platforms":[18],"cover":{"id":1,"image_id":"cotest1"},"screenshots":[{"id":2,"image_id":"sctest1"}],"videos":[{"id":3,"video_id":"yt0000001","name":"Trailer"}],"involved_companies":[{"id":1,"company":72,"developer":true}]}
 {"id":5002,"name":"Never Dumped","slug":"never-dumped","first_release_date":631152000,"platforms":[18,39],"alternative_names":[{"id":2,"name":"Nie Gedumpt"}]}
 {"id":5003,"name":"Phone Only","slug":"phone-only","platforms":[39],"genres":[8]}
 EOF
@@ -171,6 +171,7 @@ jqt "grouping conflict per release" "$D/conflicts/nes.jsonl" 'map(select(.kind =
 jqt "decided conflicts say so" "$D/conflicts/ps1.jsonl" 'map(select(.id == "languages:rd:70003")) | .[0].status == "decided"'
 jqt "Wikidata link by No-Intro's ID" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .wikidata == "Q900001" and .link == "id"'
 jqt "Wikidata link by Redump ID" "$D/games/ps1.jsonl" '.[] | select(.id == "ps1:disc-saga") | .wikidata == "Q900002"'
+jqt "IGDB media IDs" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .media == {cover: "cotest1", screenshots: ["sctest1"], videos: [{id: "yt0000001", name: "Trailer"}]}'
 jqt "IGDB through Wikidata" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .igdb == 5001 and .igdb_link == "wikidata"'
 jqt "year conflict (1985 here, 1989 elsewhere)" "$D/conflicts/nes.jsonl" 'any(.id == "year:nes:test-quest")'
 jqt "developer conflict" "$D/conflicts/nes.jsonl" 'any(.id == "developer:nes:test-quest")'
@@ -203,10 +204,10 @@ for ((i = 1; i <= $#; i++)); do [ "${!i}" = --data-binary ] && { j=$((i + 1)); b
 case "$body" in @*) body="$(cat "${body#@}")" ;; esac
 case "$url" in
     *oauth2/token) grep -q 'client_secret=s3cret-value' <<< "$body" && echo '{"access_token":"tok"}' ;;
-    */games)
-        if grep -q 'id > 0;' <<< "$body"; then
-            seq 1 500 | jq -c -s 'map({id: ., name: "Game \(.)", slug: "game-\(.)"})'
-        else echo '[{"id":501,"name":"Last","slug":"last"}]'; fi ;;
+    */games)   # 1201 games; answers "highest id" and "where id > a & id <= b"
+        if grep -q 'sort id desc' <<< "$body"; then echo '[{"id":1201}]'; exit; fi
+        lo="$(grep -o 'id > [0-9]*' <<< "$body" | grep -o '[0-9]*')"; hi="$(grep -o 'id <= [0-9]*' <<< "$body" | grep -o '[0-9]*')"
+        jq -n -c --argjson lo "$lo" --argjson hi "${hi:-1201}" '[range($lo + 1; ([$hi, 1201] | min) + 1)] | .[:500] | map({id: ., name: "Game \(.)", slug: "game-\(.)"})' ;;
     */*) echo '[{"id":1,"name":"One"}]' ;;
 esac
 EOF
@@ -215,7 +216,8 @@ printf 'IGDB_CLIENT_ID=client-x\nIGDB_CLIENT_SECRET="s3cret-value"\nIGDB_EVIL=$(
 export FAKE_LOG="$T/curl.log"
 PATH="$T/bin:$PATH" GAMEATLAS_IGDB_URL=http://igdb.invalid/v4 GAMEATLAS_TWITCH_URL=http://twitch.invalid/oauth2/token \
     "$ROOT/gameatlas" fetch igdb > "$T/fetch.log" 2>&1 || { cat "$T/fetch.log"; bad "igdb fetch failed"; }
-[ "$(wc -l < "$C/igdb/games.jsonl")" = 501 ] && ok || bad "igdb pages: $(wc -l < "$C/igdb/games.jsonl")"
+[ "$(wc -l < "$C/igdb/games.jsonl")" = 1201 ] && ok || bad "igdb pages: $(wc -l < "$C/igdb/games.jsonl")"
+[ "$(jq -s 'map(.id) == ([range(1; 1202)])' "$C/igdb/games.jsonl")" = true ] && ok || bad "igdb workers: every id once, in order"
 check "the secret never shows in curl's arguments" bash -c "! grep -q s3cret '$FAKE_LOG'"
 check "the secret never shows in the log" bash -c "! grep -q s3cret '$T/fetch.log'"
 check "the config file is read, not run" test ! -e "$T/pwned"

@@ -43,7 +43,8 @@ jobs:
         run: |
           refresh=false
           if [ "$(date -u +%u)" = 7 ] || [ "${{ inputs.refresh }}" = true ]; then refresh=true; fi
-          if [ "$refresh" = true ] || [ ! -f "$GAMEATLAS_CACHE/wikidata/labels.json" ]; then ./gameatlas fetch wikidata; fi
+          if [ "$refresh" = true ]; then ./gameatlas fetch wikidata
+          else GAMEATLAS_WIKIDATA_MISSING=1 ./gameatlas fetch wikidata; fi   # platforms missing from the cache
           if [ "$refresh" = true ] || [ ! -s "$GAMEATLAS_CACHE/igdb/games.jsonl" ]; then ./gameatlas fetch igdb; fi
       - name: Save the Wikidata and IGDB caches
         if: always()
@@ -55,6 +56,16 @@ jobs:
           key: slow-sources-${{ github.run_id }}
       - name: Build
         run: ./gameatlas build
+      - name: Check for a drop
+        # A source that failed half way must not shrink the published data:
+        # releases, Wikidata and IGDB links may not fall by more than 10%.
+        run: |
+          for k in releases works_wikidata works_igdb; do
+            was=$(git show HEAD:data/summary.json | jq --arg k "$k" '.[$k] // 0')
+            now=$(jq --arg k "$k" '.[$k] // 0' data/summary.json)
+            echo "$k: $was -> $now"
+            if [ "$((now * 10))" -lt "$((was * 9))" ]; then echo "::error::$k fell from $was to $now; not committing"; exit 1; fi
+          done
       - name: Commit
         id: commit
         run: |

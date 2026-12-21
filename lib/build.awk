@@ -46,8 +46,8 @@ T == "wd_items" {   # qid label label_ja aliases(\037) date redump devs(\037) ig
 }
 T == "wd_platform" { WP[$1] = WP[$1] " " $2; next }
 T == "igdb_platforms" { if ($4 == 1 && !($2 in NEWP)) NEWP[$2] = $3 "\t" $5; next }   # igdb id, pid, name, new, kind, slug
-T == "igdb_games" {   # id slug name alternative-names(\037) year pids devs(\037) porting(\037) json
-    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGJ[$1] = $9; IGBYSLUG[$2] = $1
+T == "igdb_games" {   # id slug name alternative-names(\037) year pids devs(\037) porting(\037) media json
+    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGM[$1] = $9; IGJ[$1] = $10; IGBYSLUG[$2] = $1
     n = split($6, s, " "); for (i = 1; i <= n; i++) { IGP[s[i]] = IGP[s[i]] " " $1; IGPLAT[s[i]] = 1 }
     next
 }
@@ -422,7 +422,7 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
         w = work_of(q, ig, G_ID[i])
         work_add(w, G_ID[i], pid, ig, G_TITLE[i], G_DEV[i])
         NOUT++; OUT_ID[NOUT] = G_ID[i]
-        OUT_JS[NOUT] = obj(G_JSON[i] mem("wikidata", jopt(q)) mem("link", jopt(link)) mem("igdb", ig) mem("igdb_link", jopt(igl)) mem("work", jstr(w)))
+        OUT_JS[NOUT] = obj(G_JSON[i] mem("wikidata", jopt(q)) mem("link", jopt(link)) mem("igdb", ig) mem("igdb_link", jopt(igl)) mem("media", ig != "" ? IGM[ig] : "") mem("work", jstr(w)))
     }
 
     # IGDB's games on this platform that no dump matched.
@@ -438,7 +438,7 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
         OUT_JS[NOUT] = obj(mem("id", jstr(gid)) mem("platform", jstr(pid)) mem("title", jstr(IGN[ig])) ",\"releases\":[]" \
             mem("year", IGY[ig] != "" ? jstr(IGY[ig]) : "") mem("developer", jopt(substr(IGDEV[ig], 1, index(IGDEV[ig] "\037", "\037") - 1))) \
             mem("wikidata", jopt(q)) mem("link", q != "" ? "\"igdb\"" : "") mem("igdb", ig) mem("igdb_link", "\"igdb\"") \
-            mem("titles", jarr(IGA[ig], "\037")) mem("work", jstr(w)) ",\"dumped\":false")
+            mem("titles", jarr(IGA[ig], "\037")) mem("media", IGM[ig]) mem("work", jstr(w)) ",\"dumped\":false")
     }
     for (i = 1; i <= NOUT; i++) {
         path = (NOUT <= SHARD_OVER) ? "games/" pid ".jsonl" : "games/" pid "/" shard(substr(OUT_ID[i], length(pid) + 2, 1)) ".jsonl"
