@@ -86,9 +86,10 @@ fetch_igdb() {
         [franchises]="name"
         [collections]="name"
         [game_types]="type"
+        [game_statuses]="status"
         [games]="name,slug,url,first_release_date,game_type,game_status,parent_game,version_parent,version_title,platforms,genres,franchises,collections,alternative_names.name,alternative_names.comment,release_dates.date,release_dates.platform,release_dates.release_region,involved_companies.company,involved_companies.developer,involved_companies.publisher,involved_companies.porting,cover.image_id,screenshots.image_id,artworks.image_id,videos.video_id,videos.name"
     )
-    for ep in platforms companies genres franchises collections game_types release_date_regions games; do
+    for ep in platforms companies genres franchises collections game_types game_statuses release_date_regions games; do
         if if [ "$ep" = games ]; then igdb_dump_parallel games "${FIELDS[games]}" 4; else igdb_dump "$ep" "${FIELDS[$ep]}"; fi > "$dir/$ep.jsonl.tmp"; then
             mv -f "$dir/$ep.jsonl.tmp" "$dir/$ep.jsonl"
             log "  IGDB $ep: $(wc -l < "$dir/$ep.jsonl")"

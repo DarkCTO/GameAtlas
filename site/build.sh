@@ -44,35 +44,32 @@ jq -n -c \
     '{generated: $generated, repo: $repo, summary: $summary[0],
       platforms: [$platforms[0][] | {id, name, kind, maker, releases, games, games_undumped, conflicts_open}],
       open: $open, decisions: $decisions, history: $history}' >"$out/site.json"
-# The game browser: one search index of every game, and one file per
-# platform with its games and their releases (names, regions, languages,
-# status, files with size, CRC32 and SHA-1), fetched when opened.
-rm -rf "$out/p"; mkdir -p "$out/p"
+# The game browser (see site/pages.awk): one file of games per platform (or
+# per initial on big platforms) with their releases, and a search index
+# split by the first two letters of each title word. jq streams compact rows,
+# awk joins games to releases, one sort orders every file.
+rm -rf "$out/p" "$out/s" "$out/w" "$out/search.json"; mkdir -p "$out/p" "$out/s" "$out/w"
 if [ -d "$data/games" ]; then
-    find "$data/games" -name '*.jsonl' -exec cat {} + |
-        jq -n -c 'reduce inputs as $g ({}; .[$g.platform] += [[$g.title, ($g.year // 0 | tonumber? // 0), ($g.releases | length), $g.id[($g.platform | length) + 1:]]])' > "$out/search.json"
-    jq -r '.[] | select(.games > 0) | .id' "$tmp/platforms.json" | while IFS= read -r pid; do
-        jq -n -c --slurpfile g <(find "$data/games" -path "$data/games/$pid.jsonl" -o -path "$data/games/$pid/*.jsonl" | xargs -r cat) \
-            --slurpfile r <(find "$data/releases" -path "$data/releases/$pid.jsonl" -o -path "$data/releases/$pid/*.jsonl" | xargs -r cat) '
-            ($r | map({key: .id, value: ({id: .id, n: .name, sy: .system, r: .regions, l: .languages, s: .status, v: .version, ra: .retroachievements,
-                f: [.files[]? | {n: (.name // ("." + (.ext // "?"))), s: .size, c: .crc32, h: .sha1}]}
-                | with_entries(select(.value != null and .value != [])))}) | from_entries) as $R
-            | [$g[] | {id, t: .title, tl: .title_local, y: .year, d: .developer, p: .publisher, w: .wikidata, ig: .igdb, m: .media, ld: .lead, wk: .work,
-                du: (.dumped // true), rel: [.releases[] | $R[.] // empty]} | with_entries(select(.value != null)) ]
-            | sort_by(.t | ascii_downcase)' > "$out/p/$pid.json"
-        # Over 2 MB: one file per initial of the game id (a-z, 0, _), as in data/.
-        if [ "$(stat -c %s "$out/p/$pid.json")" -gt 2000000 ]; then
-            mkdir -p "$out/p/$pid"
-            jq -c --arg pid "$pid" 'group_by(.id[($pid | length) + 1:][0:1] | if test("[a-z]") then . elif test("[0-9]") then "0" else "_" end)
-                | .[] | [(.[0].id[($pid | length) + 1:][0:1] | if test("[a-z]") then . elif test("[0-9]") then "0" else "_" end), .]' "$out/p/$pid.json" |
-                while IFS= read -r line; do
-                    jq -c '.[1]' <<< "$line" > "$out/p/$pid/$(jq -r '.[0]' <<< "$line").json"
-                done
-            echo '{"split":true}' > "$out/p/$pid.json"
-        fi
-    done
-else
-    echo '[]' > "$out/search.json"
+    find "$data/releases" -name '*.jsonl' -exec cat {} + | jq -r '.id + "\t" + ({id, n: .name, sy: .system, r: .regions, l: .languages, s: .status,
+        v: .version, ra: .retroachievements, f: [.files[]? | {n: (.name // ("." + (.ext // "?"))), s: .size, c: .crc32, h: .sha1}]}
+        | with_entries(select(.value != null and .value != [] and .value != false)) | tojson)' > "$tmp/releases.tsv"
+    find "$data/games" -name '*.jsonl' -exec cat {} + | jq -r '[.platform, .id, .title, (.year // ""), (.releases | length),
+        (if .dumped != false then "" elif .igdb_type == "Mod" then "m" elif .igdb_status == "Cancelled" then "c" else "u" end),
+        (.releases | join(" ")),
+        ({id, t: .title, tl: .title_local, y: .year, d: .developer, p: .publisher, w: .wikidata, ig: .igdb, m: .media, ld: .lead,
+          ty: .igdb_type, st: .igdb_status, wk: .work, du: (.dumped != false)} | with_entries(select(.value != null)) | tojson),
+        (.work // "")]
+        | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' > "$tmp/games.tsv"
+    find "$data/works" -name '*.jsonl' -exec cat {} + | jq -r '[.id, (.title // .label // .igdb_game.name // "")] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' > "$tmp/works.tsv"
+    LC_ALL=C awk -f "$root/lib/json.awk" -f "$root/lib/names.awk" -f "$root/site/pages.awk" \
+        "$tmp/releases.tsv" "$tmp/works.tsv" "$tmp/games.tsv" "$tmp/games.tsv" 2> "$tmp/split.tsv" |
+        LC_ALL=C sort -t$'\t' -k1,1 -k2,2 -S 25% |
+        LC_ALL=C awk -F'\t' -v out="$out" '
+            $1 != path { if (path != "") { print "]" > f; close(f) } path = $1; f = out "/" path; d = f; sub(/\/[^\/]*$/, "", d)
+                         if (!(d in made)) { system("mkdir -p \"" d "\""); made[d] = 1 } printf "[" > f; sep = "" }
+            { i = index($0, "\t"); j = index(substr($0, i + 1), "\t"); printf "%s%s", sep, substr($0, i + j + 1) > f; sep = "," }
+            END { if (path != "") print "]" > f }'
+    while IFS=$'\t' read -r path _ json; do printf '%s\n' "$json" > "$out/$path"; done < "$tmp/split.tsv"
 fi
 
 touch "$out/.nojekyll"

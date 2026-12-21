@@ -66,7 +66,7 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--chip); }
 .media figure { margin: 0; }
 .media img { display: block; max-height: 220px; max-width: 100%; border-radius: 4px; border: 1px solid var(--line); background: var(--chip); }
 .media figcaption { font-size: 11px; color: var(--muted); margin-top: 2px; }
-.media .shots img { max-height: 120px; }
+.media.shots img { max-height: 120px; }
 .media a.vid { position: relative; display: block; }
 .media a.vid::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 30px; color: #fff; text-shadow: 0 0 8px #000; }
 .media iframe { width: min(560px, 100%); aspect-ratio: 16 / 9; border: 0; border-radius: 4px; }
@@ -74,6 +74,10 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--chip); }
 .letters { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--line); }
 .letters button { font: inherit; font-size: 13px; background: var(--chip); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; padding: 1px 7px; cursor: pointer; }
 .letters button.on { background: var(--accent); color: var(--bg); }
+.gview h4 { margin: 18px 0 0; font-size: 15px; padding-top: 10px; border-top: 2px solid var(--line); }
+.gview .plat dl { margin: 6px 0 8px; }
+.pchips { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; }
+.alt { font-size: 12px; }
 </style>
 </head>
 <body>
@@ -129,7 +133,7 @@ function render(S) {
   const openCount = S.open.length;
   const tiles = sum ? [
     ["Works", sum.works, "works"], ["Games", sum.games, "games"], ["Games not yet dumped", sum.games_undumped, "games_undumped"],
-    ["Releases (dumps)", sum.releases, "releases"], ["Works on Wikidata", sum.works_wikidata ?? sum.works_linked, "works_wikidata"],
+    ["Mods and hacks (IGDB)", sum.games_mods, "games_mods"], ["Releases (dumps)", sum.releases, "releases"], ["Works on Wikidata", sum.works_wikidata ?? sum.works_linked, "works_wikidata"],
     ["Works on IGDB", sum.works_igdb, "works_igdb"], ["Platforms", S.platforms.length],
     ["Open conflicts", openCount], ["Decisions", S.decisions.length]
   ] : [["Platforms", S.platforms.length], ["Decisions", S.decisions.length]];
@@ -210,81 +214,106 @@ function render(S) {
   }
   $("df").oninput = drawDecisions; drawDecisions();
 
-  // Games: search.json is {platform: [[title, year, releases, id after "platform:"]]};
-  // p/<platform>.json (or p/<platform>/<initial>.json) has the games with their releases.
+  // Games. One entry per work (a game across its platforms):
+  //   s/<two letters>.json: every work with a title word starting with those
+  //     letters, as [title, work id, year, releases, flag, "platform ...",
+  //     other titles];
+  //   w/<hash>.json: works as [id, title, year, [game ids]];
+  //   p/<platform>.json (or p/<platform>/<initial>.json): the platform's
+  //     games with their releases.
   const G = window.G = {};
   $("gp").innerHTML += [...S.platforms].filter(p => p.games).sort((a, b) => a.name.localeCompare(b.name))
     .map(p => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join("");
-  let index = null, loading = null;
-  const loadIndex = () => loading || (loading = fetch("search.json").then(r => r.json()).then(j => {
-    index = []; for (const [p, list] of Object.entries(j)) for (const g of list) index.push([g[0], p, g[1], g[2], g[3], norm(g[0])]);
-    index.sort((a, b) => a[5].localeCompare(b[5]));
-  }));
-  const norm = t => t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-  const shardOf = id => { const c = id.split(":")[1][0] || "_"; return /[a-z]/.test(c) ? c : /[0-9]/.test(c) ? "0" : "_"; };
+  const STOP = new Set("the of and an in to for on de la le les der die das no wo ni".split(" "));
+  const bucket = w => /^[a-z0-9]{2}/.test(w) ? w.slice(0, 2) : "__";
+  const loadBucket = b => getJSON(`s/${b}.json`).catch(() => []).then(list => list.map(g =>
+    ({t: g[0], wk: g[1], y: g[2], n: g[3], f: g[4] || "", ps: (g[5] || "").split(" ").filter(Boolean), o: g[6] || "", k: norm(g[0]), ko: norm(g[0] + " " + (g[6] || ""))})));
+  const norm = t => t.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const sh = c => c === undefined ? "_" : /[a-z]/.test(c) ? c : /[0-9]/.test(c) ? "0" : "_";
+  const shardOf = (id, depth) => { const s = id.slice(id.indexOf(":") + 1); return depth === 2 ? sh(s[0]) + sh(s[1]) : sh(s[0]); };
+  // Same as whash in site/pages.awk.
+  const whash = s => { let h = 0; for (const b of new TextEncoder().encode(s)) h = (h * 31 + b) % 2048; return h.toString(16).padStart(3, "0"); };
   const files = {};
   const getJSON = u => files[u] || (files[u] = fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
-  async function gamesOf(pid, letter) {
-    const top = await getJSON(`p/${pid}.json`);
-    if (!top.split) return top;
-    return getJSON(`p/${pid}/${letter || "a"}.json`);
+  async function gameOf(id) {
+    const pid = id.slice(0, id.indexOf(":")), top = await getJSON(`p/${pid}.json`).catch(() => []);
+    const games = !top.split ? top : await getJSON(`p/${pid}/${shardOf(id, top.split)}.json`).catch(() => []);
+    return games.find(x => x.id === id);
   }
-  function list(rows, more) {
-    $("gres").innerHTML = rows.length ? `<table><tr><th>Title</th><th>Platform</th><th class="n">Year</th><th class="n">Releases</th></tr>` +
-      rows.map(g => `<tr class="click" data-id="${esc(g.id)}"><td>${esc(g.t)}${g.du === false || g.n === 0 ? ' <span class="chip">not dumped</span>' : ""}</td>` +
-        `<td>${esc(pname[g.p] || g.p)}</td><td class="n">${g.y || ""}</td><td class="n">${num(g.n)}</td></tr>`).join("") +
+  const FLAG = {u: "not dumped", m: "mod / hack", c: "cancelled"};
+  const chips = ps => ps.slice(0, 6).map(p => `<span class="chip" title="${esc(pname[p] || p)}">${esc(p)}</span>`).join(" ") + (ps.length > 6 ? ` <span class="muted">+${ps.length - 6}</span>` : "");
+  function list(rows, more, one) {
+    $("gres").innerHTML = rows.length ? `<table><tr><th>Title</th><th>${one ? "Platform" : "Platforms"}</th><th class="n">Year</th><th class="n">Releases</th></tr>` +
+      rows.map(g => `<tr class="click" data-wk="${esc(g.wk)}" data-id="${esc(g.id || "")}"><td>${esc(g.t)}${FLAG[g.f] ? ` <span class="chip">${FLAG[g.f]}</span>` : ""}` +
+        `${g.o ? `<div class="muted alt">${esc(g.o)}</div>` : ""}</td><td>${one ? esc(pname[g.ps[0]] || g.ps[0]) : chips(g.ps)}</td><td class="n">${g.y || ""}</td><td class="n">${num(g.n)}</td></tr>`).join("") +
       (more ? `<tr><td colspan="4" class="more">${more}</td></tr>` : "") + "</table>"
       : `<div class="empty">No games match.</div>`;
-    $("gres").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => G.open(tr.dataset.id));
+    $("gres").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => tr.dataset.wk ? G.work(tr.dataset.wk, tr.dataset.id) : G.open(tr.dataset.id));
   }
   G.search = async () => {
     const q = norm($("gs").value), p = $("gp").value;
     if (q.length < 2) { if (p) return G.browse(); $("gres").innerHTML = `<div class="empty">Type a title, or pick a platform to browse its games.</div>`; return; }
-    $("gres").innerHTML = `<div class="empty">Loading the index…</div>`;
-    await loadIndex();
-    const words = q.split(" ");
-    const hits = index.filter(g => (!p || g[1] === p) && words.every(w => g[5].includes(w)));
-    const rank = g => g[5] === q ? 0 : g[5].startsWith(q + " ") ? 1 : g[5].startsWith(q) ? 2 : (" " + g[5] + " ").includes(" " + q + " ") ? 3 : 4;
-    hits.sort((a, b) => rank(a) - rank(b) || b[3] - a[3]);
-    list(hits.slice(0, 300).map(g => ({t: g[0], p: g[1], y: g[2], n: g[3], id: g[1] + ":" + g[4]})),
-      hits.length > 300 ? `Showing 300 of ${num(hits.length)}. Add words to narrow it.` : "");
+    const words = q.split(" "), keys = words.filter(w => w.length >= 2 && !STOP.has(w)).sort((a, b) => b.length - a.length);
+    if (!keys.length) { $("gres").innerHTML = `<div class="empty">Type a word of two letters or more.</div>`; return; }
+    $("gres").innerHTML = `<div class="empty">Searching…</div>`;
+    const index = await loadBucket(bucket(keys[0]));
+    if (norm($("gs").value) !== q) return;   // a newer search is under way
+    const hits = index.filter(g => (!p || g.ps.includes(p)) && words.every(w => g.ko.includes(w)));
+    const rank = g => g.k === q ? 0 : g.k.startsWith(q + " ") ? 1 : g.k.startsWith(q) ? 2 : (" " + g.k + " ").includes(" " + q + " ") ? 3 : g.ko.includes(q) ? 4 : 5;
+    hits.sort((a, b) => rank(a) - rank(b) || b.ps.length - a.ps.length || b.n - a.n);
+    list(hits.slice(0, 300), hits.length > 300 ? `Showing 300 of ${num(hits.length)}. Add words to narrow it.` : "");
   };
   G.browse = async (letter) => {
     const p = $("gp").value; if (!p) return G.search();
     $("gres").innerHTML = `<div class="empty">Loading ${esc(pname[p] || p)}…</div>`;
     const top = await getJSON(`p/${p}.json`);
-    const games = top.split ? await getJSON(`p/${p}/${letter || "a"}.json`) : top;
-    list(games.slice(0, 2000).map(g => ({t: g.t, p, y: g.y, n: (g.rel || []).length, id: g.id, du: g.du})),
-      games.length > 2000 ? `Showing 2,000 of ${num(games.length)}. Search to narrow it.` : "");
+    const L = "0abcdefghijklmnopqrstuvwxyz_".split("");
+    const games = !top.split ? top : top.split === 1 ? await getJSON(`p/${p}/${letter || "a"}.json`).catch(() => [])
+      : (await Promise.all(L.map(c => getJSON(`p/${p}/${letter || "a"}${c}.json`).catch(() => [])))).flat().sort((a, b) => a.t.localeCompare(b.t));
+    list(games.slice(0, 2000).map(g => ({t: g.t, ps: [p], y: g.y, n: (g.rel || []).length, id: g.id, wk: g.wk,
+      f: g.du !== false ? "" : g.ty === "Mod" ? "m" : g.st === "Cancelled" ? "c" : "u"})),
+      games.length > 2000 ? `Showing 2,000 of ${num(games.length)}. Search to narrow it.` : "", true);
     if (top.split) {
-      const L = "0abcdefghijklmnopqrstuvwxyz_".split("");
       $("gres").insertAdjacentHTML("afterbegin", `<div class="letters">${L.map(c => `<button data-l="${c}" class="${c === (letter || "a") ? "on" : ""}">${c === "0" ? "#" : c === "_" ? "other" : c.toUpperCase()}</button>`).join("")}</div>`);
       $("gres").querySelectorAll(".letters button").forEach(b => b.onclick = () => G.browse(b.dataset.l));
     }
   };
+  // A game by its id (#g= links): its work.
   G.open = async (id) => {
-    const pid = id.split(":")[0], v = $("gview");
+    const g = await gameOf(id);
+    if (!g) { const v = $("gview"); v.hidden = false; v.innerHTML = `<div class="muted">Not found: ${esc(id)}</div>`; return; }
+    return g.wk ? G.work(g.wk, id) : G.show(g.t, null, [g], id);
+  };
+  G.work = async (wk, from) => {
+    const v = $("gview");
     v.hidden = false; v.innerHTML = `<div class="muted">Loading…</div>`;
-    const g = (await gamesOf(pid, shardOf(id))).find(x => x.id === id);
-    if (!g) { v.innerHTML = `<div class="muted">Not found: ${esc(id)}</div>`; return; }
+    const w = (await getJSON(`w/${whash(wk)}.json`).catch(() => [])).find(x => x[0] === wk);
+    if (!w) { if (from) { const g = await gameOf(from); if (g) return G.show(g.t, null, [g], from); } v.innerHTML = `<div class="muted">Not found: ${esc(wk)}</div>`; return; }
+    const games = (await Promise.all(w[3].map(gameOf))).filter(Boolean);
+    G.show(w[1], wk, games, from);
+  };
+  G.show = (title, wk, games, from) => {
+    const v = $("gview");
     const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`;
-    const facts = [["Platform", pname[pid] || pid], ["Local title", g.tl], ["Year", g.y], ["Developer", g.d], ["Publisher", g.p],
-      ["Wikidata", g.w && link("https://www.wikidata.org/wiki/" + g.w, g.w)], ["IGDB", g.ig && String(g.ig)], ["Work", g.wk], ["Id", g.id]]
+    // Most releases first, the game the visitor came from on top.
+    games.sort((a, b) => (b.id === from) - (a.id === from) || (b.rel || []).length - (a.rel || []).length || (pname[a.id.split(":")[0]] || "").localeCompare(pname[b.id.split(":")[0]] || ""));
+    const pick = f => games.map(f).find(x => x);
+    const nrel = games.reduce((a, g) => a + (g.rel || []).length, 0);
+    const plats = [...new Set(games.map(g => g.id.split(":")[0]))];
+    const qid = pick(g => g.w), years = games.map(g => +g.y).filter(Boolean);
+    const facts = [["Year", years.length ? Math.min(...years) : null], ["Developer", pick(g => g.d)], ["Publisher", pick(g => g.p)],
+      ["Wikidata", qid && link("https://www.wikidata.org/wiki/" + qid, qid)], ["Work", wk]]
       .filter(f => f[1]).map(([k, x]) => `<dt>${k}</dt><dd>${/^<a /.test(x) ? x : esc(x)}</dd>`).join("");
-    const rels = (g.rel || []).map(r => `<div class="rel"><b>${esc(r.n)}</b>` +
-      ` <span class="muted">${esc((r.r || []).join(", "))}${r.l ? " · " + esc(r.l.join(", ")) : ""}${r.v ? " · " + esc(r.v) : ""}</span>` +
-      (r.s || []).map(x => ` <span class="chip">${esc(x)}</span>`).join("") + (r.ra ? ' <span class="chip">RetroAchievements</span>' : "") +
-      (r.f || []).map(f => `<div class="files">${esc(f.n)} · ${num(f.s)} bytes · CRC32 <code>${esc(f.c || "–")}</code> · SHA-1 <code>${esc(f.h || "–")}</code></div>`).join("") + "</div>").join("");
     // Media, fetched now from where it lives: IGDB's image server and YouTube
     // (by the IDs in GameAtlas), and libretro's thumbnails on GitHub (by the
     // release's No-Intro/Redump name). Images that don't exist remove themselves.
-    const m = g.m || {}, IG = (size, id) => `https://images.igdb.com/igdb/image/upload/t_${size}/${id}.jpg`;
-    const lead = (g.rel || []).find(r => r.id === g.ld) || (g.rel || [])[0];
+    const m = pick(g => g.m) || {}, IG = (size, id) => `https://images.igdb.com/igdb/image/upload/t_${size}/${id}.jpg`;
+    const lead = pick(g => (g.rel || []).find(r => r.id === g.ld) || (g.rel || [])[0]);
     // libretro-thumbnails: one GitHub repo per system ("Sony - PlayStation" is
     // Sony_-_PlayStation), files named after the release, &*/:`<>?\| as "_".
     const lr = (kind, r) => r && r.sy ? `https://raw.githubusercontent.com/libretro-thumbnails/${encodeURIComponent(r.sy.replace(/ /g, "_"))}/master/${kind}/${encodeURIComponent(r.n.replace(/[&*\/:`<>?\\|"]/g, "_"))}.png` : null;
     const fig = (src, cap, href) => src ? `<figure><a href="${href || src}" target="_blank" rel="noopener"><img loading="lazy" src="${src}" alt="${esc(cap)}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(cap)}</figcaption></figure>` : "";
-    let media = fig(m.cover && IG("cover_big", m.cover), "Cover (IGDB)", m.cover && IG("original", m.cover)) +
+    const media = fig(m.cover && IG("cover_big", m.cover), "Cover (IGDB)", m.cover && IG("original", m.cover)) +
       fig(lr("Named_Boxarts", lead), "Box (libretro)") + fig(lr("Named_Titles", lead), "Title screen (libretro)") + fig(lr("Named_Snaps", lead), "In game (libretro)");
     const shots = [...(m.screenshots || []).slice(0, 8).map(id => fig(IG("screenshot_med", id), "Screenshot (IGDB)", IG("1080p", id))),
       ...(m.artworks || []).slice(0, 4).map(id => fig(IG("screenshot_med", id), "Artwork (IGDB)", IG("1080p", id)))].join("");
@@ -292,8 +321,20 @@ function render(S) {
       `<img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(x.id)}/mqdefault.jpg" alt="${esc(x.name || "Video")}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(x.name || "Video")} (YouTube)</figcaption></figure>`).join("");
     const mediaHtml = (media ? `<div class="media">${media}</div>` : "") + (shots ? `<div class="media shots">${shots}</div>` : "") +
       (vids ? `<div class="mediahead">Videos</div><div class="media">${vids}</div>` : "");
-    v.innerHTML = `<h3>${esc(g.t)}</h3><div class="muted">${g.du === false ? "Known from IGDB, not dumped yet" : num((g.rel || []).length) + " release" + ((g.rel || []).length === 1 ? "" : "s")}</div>` +
-      `${mediaHtml}<dl>${facts}</dl>${rels}`;
+    // One section per platform's game, with its releases.
+    const rel = r => `<div class="rel"><b>${esc(r.n)}</b>` +
+      ` <span class="muted">${esc((r.r || []).join(", "))}${r.l ? " · " + esc(r.l.join(", ")) : ""}${r.v ? " · " + esc(r.v) : ""}</span>` +
+      (r.s || []).map(x => ` <span class="chip">${esc(x)}</span>`).join("") + (r.ra ? ' <span class="chip">RetroAchievements</span>' : "") +
+      (r.f || []).map(f => `<div class="files">${esc(f.n)} · ${num(f.s)} bytes · CRC32 <code>${esc(f.c || "–")}</code> · SHA-1 <code>${esc(f.h || "–")}</code></div>`).join("") + "</div>";
+    const sections = games.map(g => {
+      const pid = g.id.split(":")[0], n = (g.rel || []).length;
+      const state = g.du === false ? (g.ty === "Mod" ? "a mod or hack listed on IGDB" : g.st === "Cancelled" ? "cancelled (IGDB)" : "known from IGDB, not dumped yet") : num(n) + " release" + (n === 1 ? "" : "s");
+      const gf = [["Title here", g.t !== title && g.t], ["Local title", g.tl], ["Year", g.y], ["Developer", g.d], ["IGDB", g.ig && String(g.ig)],
+        ["IGDB type", g.ty && g.ty !== "Main Game" && g.ty], ["Id", g.id]].filter(f => f[1]).map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join("");
+      return `<div class="plat" id="g-${esc(g.id)}"><h4>${esc(pname[pid] || pid)} <span class="muted">· ${state}</span></h4><dl>${gf}</dl>${(g.rel || []).map(rel).join("")}</div>`;
+    }).join("");
+    v.innerHTML = `<h3>${esc(title)}</h3><div class="muted">${plats.length} platform${plats.length === 1 ? "" : "s"} · ${num(nrel)} release${nrel === 1 ? "" : "s"}</div>` +
+      `<div class="pchips">${chips(plats)}</div>${mediaHtml}<dl>${facts}</dl>${sections}`;
     v.querySelectorAll("a[data-yt]").forEach(a => a.onclick = e => {   // play in place
       e.preventDefault();
       a.closest("figure").outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(a.dataset.yt)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`;
@@ -302,11 +343,13 @@ function render(S) {
   };
   let timer; $("gs").oninput = () => { clearTimeout(timer); timer = setTimeout(G.search, 200); };
   $("gp").onchange = () => ($("gs").value.trim().length >= 2 ? G.search() : G.browse());
-  // Links: #q=title searches, #g=platform:game opens a game, #p=platform browses one.
+  // Links: #q=title searches, #w=work opens a game across its platforms,
+  // #g=platform:game opens a game's work, #p=platform browses one.
   const h = new URLSearchParams(location.hash.slice(1));
   if (h.get("q")) { $("gs").value = h.get("q"); G.search(); }
   if (h.get("p")) { $("gp").value = h.get("p"); G.browse(); }
-  if (h.get("g")) G.open(h.get("g"));
+  if (h.get("w")) G.work(h.get("w"));
+  else if (h.get("g")) G.open(h.get("g"));
 }
 </script>
 </body>

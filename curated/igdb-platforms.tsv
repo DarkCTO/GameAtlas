@@ -1,7 +1,30 @@
 # IGDB platforms that the automatic mapping gets wrong or can't see.
-# Columns: IGDB platform slug, GameAtlas platform id ("-" to leave out).
+# Columns: IGDB platform slug, GameAtlas platform id. "-" leaves the IGDB
+# platform out; an id that isn't in curated/platforms.tsv becomes a new
+# platform with that id.
 # Everything else maps by name (or by the slug when it equals one of our ids);
 # an IGDB platform with no match becomes a platform of its own, id = slug.
 win	pc
 dos	pc
 mac	macintosh
+# IGDB lists Japanese-only Famicom and Super Famicom games apart; our NES and
+# SNES platforms hold both.
+famicom	nes
+sfam	snes
+atari8bit	atari-8bit
+sega-cd	mega-cd
+sg1000	sg-1000
+turbografx16--1	pc-engine
+turbografx-16-slash-pc-engine-cd	pc-engine-cd
+odyssey-2-slash-videopac-g7000	odyssey2
+watara-slash-quickshot-supervision	supervision
+mega-duck-slash-cougar-boy	mega-duck
+pc-8800-series	pc-88
+advanced-pico-beena	beena
+leapster-explorer-slash-leadpad-explorer	leapfrog-explorer
+# Arcade games of every board: a platform of its own, not the source-code
+# catch-all "arcade-sourcecode".
+arcade	arcade
+# A store, not hardware; and a duplicate entry.
+vc	-
+duplicate-stadia	-
