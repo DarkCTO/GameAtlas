@@ -54,6 +54,17 @@ input { flex: 1 1 220px; }
 code { font-size: 12px; word-break: break-all; }
 .limit { max-height: 560px; overflow: auto; }
 footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+tr.click { cursor: pointer; } tr.click:hover td { background: var(--chip); }
+.gview { margin-top: 12px; padding: 14px 16px; }
+.gview h3 { margin: 0 0 4px; font-size: 19px; }
+.gview dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; margin: 10px 0 14px; font-size: 14px; }
+.gview dt { color: var(--muted); } .gview dd { margin: 0; }
+.gview .rel { border-top: 1px solid var(--line); padding: 8px 0; font-size: 14px; }
+.gview .rel b { font-weight: 600; }
+.gview .files { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.letters { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.letters button { font: inherit; font-size: 13px; background: var(--chip); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; padding: 1px 7px; cursor: pointer; }
+.letters button.on { background: var(--accent); color: var(--bg); }
 </style>
 </head>
 <body>
@@ -65,6 +76,12 @@ footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
 
 <div class="tiles" id="tiles"></div>
 <p class="muted" id="stamp"></p>
+
+<h2 id="games">Games</h2>
+<div class="tools"><input id="gs" placeholder="Search every game by title (e.g. Chrono Trigger)" aria-label="Search games" autocomplete="off">
+  <select id="gp" aria-label="Platform"><option value="">All platforms</option></select></div>
+<div class="panel scroll limit" id="gres"><div class="empty">Type a title, or pick a platform to browse its games.</div></div>
+<div id="gview" class="panel gview" hidden></div>
 
 <h2>Changes by run</h2>
 <div class="panel scroll limit"><table id="history"></table></div>
@@ -147,9 +164,10 @@ function render(S) {
     const rows = S.platforms.filter(p => (!k || p.kind === k) && (!f || [p.id, p.name, p.maker].join(" ").toLowerCase().includes(f)))
       .sort((a, b) => { const [c, d] = psort; const x = a[c] ?? "", y = b[c] ?? ""; return (x > y ? 1 : x < y ? -1 : 0) * d; });
     $("platforms").innerHTML = `<tr>${pcols.map(([c, l, n]) => `<th data-c="${c}" class="${n ? "n" : ""}">${l}${psort[0] === c ? (psort[1] > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr>` +
-      (rows.length ? rows.map(p => `<tr><td>${esc(p.name)} <span class="chip">${esc(p.id)}</span></td><td>${esc(p.kind)}</td><td>${esc(p.maker)}</td>` +
+      (rows.length ? rows.map(p => `<tr class="click" data-p="${esc(p.id)}"><td>${esc(p.name)} <span class="chip">${esc(p.id)}</span></td><td>${esc(p.kind)}</td><td>${esc(p.maker)}</td>` +
         `<td class="n">${num(p.games)}</td><td class="n">${num(p.games_undumped)}</td><td class="n">${num(p.releases)}</td><td class="n ${p.conflicts_open ? "kind-open" : ""}">${num(p.conflicts_open)}</td></tr>`).join("")
         : `<tr><td class="empty" colspan="7">No platforms match.</td></tr>`);
+    $("platforms").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => { $("gp").value = tr.dataset.p; $("gs").value = ""; G.browse(); location.hash = "games"; });
     $("platforms").querySelectorAll("th").forEach(th => th.onclick = () => {
       const c = th.dataset.c; psort = [c, psort[0] === c ? -psort[1] : (["name", "kind", "maker"].includes(c) ? 1 : -1)]; drawPlatforms();
     });
@@ -182,6 +200,83 @@ function render(S) {
         : `<tr><td class="empty" colspan="4">No decisions match.</td></tr>`);
   }
   $("df").oninput = drawDecisions; drawDecisions();
+
+  // Games: search.json is {platform: [[title, year, releases, id after "platform:"]]};
+  // p/<platform>.json (or p/<platform>/<initial>.json) has the games with their releases.
+  const G = window.G = {};
+  $("gp").innerHTML += [...S.platforms].filter(p => p.games).sort((a, b) => a.name.localeCompare(b.name))
+    .map(p => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join("");
+  let index = null, loading = null;
+  const loadIndex = () => loading || (loading = fetch("search.json").then(r => r.json()).then(j => {
+    index = []; for (const [p, list] of Object.entries(j)) for (const g of list) index.push([g[0], p, g[1], g[2], g[3], norm(g[0])]);
+    index.sort((a, b) => a[5].localeCompare(b[5]));
+  }));
+  const norm = t => t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const shardOf = id => { const c = id.split(":")[1][0] || "_"; return /[a-z]/.test(c) ? c : /[0-9]/.test(c) ? "0" : "_"; };
+  const files = {};
+  const getJSON = u => files[u] || (files[u] = fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+  async function gamesOf(pid, letter) {
+    const top = await getJSON(`p/${pid}.json`);
+    if (!top.split) return top;
+    return getJSON(`p/${pid}/${letter || "a"}.json`);
+  }
+  function list(rows, more) {
+    $("gres").innerHTML = rows.length ? `<table><tr><th>Title</th><th>Platform</th><th class="n">Year</th><th class="n">Releases</th></tr>` +
+      rows.map(g => `<tr class="click" data-id="${esc(g.id)}"><td>${esc(g.t)}${g.du === false || g.n === 0 ? ' <span class="chip">not dumped</span>' : ""}</td>` +
+        `<td>${esc(pname[g.p] || g.p)}</td><td class="n">${g.y || ""}</td><td class="n">${num(g.n)}</td></tr>`).join("") +
+      (more ? `<tr><td colspan="4" class="more">${more}</td></tr>` : "") + "</table>"
+      : `<div class="empty">No games match.</div>`;
+    $("gres").querySelectorAll("tr.click").forEach(tr => tr.onclick = () => G.open(tr.dataset.id));
+  }
+  G.search = async () => {
+    const q = norm($("gs").value), p = $("gp").value;
+    if (q.length < 2) { if (p) return G.browse(); $("gres").innerHTML = `<div class="empty">Type a title, or pick a platform to browse its games.</div>`; return; }
+    $("gres").innerHTML = `<div class="empty">Loading the index…</div>`;
+    await loadIndex();
+    const words = q.split(" ");
+    const hits = index.filter(g => (!p || g[1] === p) && words.every(w => g[5].includes(w)));
+    const rank = g => g[5] === q ? 0 : g[5].startsWith(q + " ") ? 1 : g[5].startsWith(q) ? 2 : (" " + g[5] + " ").includes(" " + q + " ") ? 3 : 4;
+    hits.sort((a, b) => rank(a) - rank(b) || b[3] - a[3]);
+    list(hits.slice(0, 300).map(g => ({t: g[0], p: g[1], y: g[2], n: g[3], id: g[1] + ":" + g[4]})),
+      hits.length > 300 ? `Showing 300 of ${num(hits.length)}. Add words to narrow it.` : "");
+  };
+  G.browse = async (letter) => {
+    const p = $("gp").value; if (!p) return G.search();
+    $("gres").innerHTML = `<div class="empty">Loading ${esc(pname[p] || p)}…</div>`;
+    const top = await getJSON(`p/${p}.json`);
+    const games = top.split ? await getJSON(`p/${p}/${letter || "a"}.json`) : top;
+    list(games.slice(0, 2000).map(g => ({t: g.t, p, y: g.y, n: (g.rel || []).length, id: g.id, du: g.du})),
+      games.length > 2000 ? `Showing 2,000 of ${num(games.length)}. Search to narrow it.` : "");
+    if (top.split) {
+      const L = "0abcdefghijklmnopqrstuvwxyz_".split("");
+      $("gres").insertAdjacentHTML("afterbegin", `<div class="letters">${L.map(c => `<button data-l="${c}" class="${c === (letter || "a") ? "on" : ""}">${c === "0" ? "#" : c === "_" ? "other" : c.toUpperCase()}</button>`).join("")}</div>`);
+      $("gres").querySelectorAll(".letters button").forEach(b => b.onclick = () => G.browse(b.dataset.l));
+    }
+  };
+  G.open = async (id) => {
+    const pid = id.split(":")[0], v = $("gview");
+    v.hidden = false; v.innerHTML = `<div class="muted">Loading…</div>`;
+    const g = (await gamesOf(pid, shardOf(id))).find(x => x.id === id);
+    if (!g) { v.innerHTML = `<div class="muted">Not found: ${esc(id)}</div>`; return; }
+    const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`;
+    const facts = [["Platform", pname[pid] || pid], ["Local title", g.tl], ["Year", g.y], ["Developer", g.d], ["Publisher", g.p],
+      ["Wikidata", g.w && link("https://www.wikidata.org/wiki/" + g.w, g.w)], ["IGDB", g.ig && String(g.ig)], ["Work", g.wk], ["Id", g.id]]
+      .filter(f => f[1]).map(([k, x]) => `<dt>${k}</dt><dd>${/^<a /.test(x) ? x : esc(x)}</dd>`).join("");
+    const rels = (g.rel || []).map(r => `<div class="rel"><b>${esc(r.n)}</b>` +
+      ` <span class="muted">${esc((r.r || []).join(", "))}${r.l ? " · " + esc(r.l.join(", ")) : ""}${r.v ? " · " + esc(r.v) : ""}</span>` +
+      (r.s || []).map(x => ` <span class="chip">${esc(x)}</span>`).join("") + (r.ra ? ' <span class="chip">RetroAchievements</span>' : "") +
+      (r.f || []).map(f => `<div class="files">${esc(f.n)} · ${num(f.s)} bytes · CRC32 <code>${esc(f.c || "–")}</code> · SHA-1 <code>${esc(f.h || "–")}</code></div>`).join("") + "</div>").join("");
+    v.innerHTML = `<h3>${esc(g.t)}</h3><div class="muted">${g.du === false ? "Known from IGDB, not dumped yet" : num((g.rel || []).length) + " release" + ((g.rel || []).length === 1 ? "" : "s")}</div>` +
+      `<dl>${facts}</dl>${rels}`;
+    v.scrollIntoView({behavior: "smooth", block: "start"});
+  };
+  let timer; $("gs").oninput = () => { clearTimeout(timer); timer = setTimeout(G.search, 200); };
+  $("gp").onchange = () => ($("gs").value.trim().length >= 2 ? G.search() : G.browse());
+  // Links: #q=title searches, #g=platform:game opens a game, #p=platform browses one.
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get("q")) { $("gs").value = h.get("q"); G.search(); }
+  if (h.get("p")) { $("gp").value = h.get("p"); G.browse(); }
+  if (h.get("g")) G.open(h.get("g"));
 }
 </script>
 </body>
