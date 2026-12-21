@@ -1,93 +1,51 @@
+{"id":"3do:quarantine","title":"Quarantine","platforms":["3do"],"games":["3do:quarantine"]}
+{"id":"3do:quarterback-attack","title":"Quarterback Attack","platforms":["3do"],"games":["3do:quarterback-attack"]}
 {"id":"3ds:q","title":"Q","platforms":["3ds"],"games":["3ds:q"]}
 {"id":"3ds:q-2","title":"Q","platforms":["3ds"],"games":["3ds:q-2"]}
 {"id":"3ds:qduefmk0az71nhyd","title":"qDUeFmk0Az71nHyD","platforms":["3ds"],"games":["3ds:qduefmk0az71nhyd"]}
-{"id":"Q217423","wikidata":"Q217423","title":"Quake","date":"1996-06-22","developers":["Nightdive Studios","id Software"],"publishers":["Activision","Atari, Inc.","Bethesda Softworks","ClickBoom","MacSoft Games","Macmillan Inc.","Midway Games","Sega"],"genres":["first-person shooter","science fiction video game"],"series":["Quake"],"igdb":"quake","mobygames":"374","retroachievements":"10347","wikidata_platforms":["Q100047","Q13361286","Q13522376","Q1406","Q184198","Q184839","Q19610114","Q200912","Q388","Q47604","Q5014725","Q63184502","Q98973368"],"platforms":["macintosh","n64","pc","ps4","saturn"],"games":["macintosh:quake","n64:quake","pc:gamestar-5-2001","pc:quake","pc:quake-2","ps4:quake","saturn:quake"]}
-{"id":"Q290534","wikidata":"Q290534","title":"Quake 4","date":"2005-10-18","developers":["Raven Software"],"publishers":["Activision"],"genres":["biopunk","first-person shooter","science fiction video game"],"series":["Quake"],"igdb":"quake-4","mobygames":"19650","wikidata_platforms":["Q132020","Q1406","Q14116","Q388","Q48263"],"platforms":["xbox-360"],"games":["xbox-360:quake-4"]}
-{"id":"Q726545","wikidata":"Q726545","title":"Quake III Arena","date":"1999-12-02","developers":["id Software"],"publishers":["Activision","Suntendy Interactive Multimedia Co.,Ltd."],"genres":["arena shooter","first-person shooter"],"series":["Quake"],"igdb":"quake-iii-arena","mobygames":"649","wikidata_platforms":["Q100047","Q10680","Q132020","Q13522376","Q1406","Q170325","Q184198","Q388","Q43627","Q48263","Q483318","Q62563","Q751046","Q94"],"platforms":["dreamcast","macintosh","pc","ps2"],"games":["dreamcast:quake-iii-arena","macintosh:quake-iii-arena","pc:quake-3","pc:quake-iii-arena","ps2:quake-iii-revolution"]}
-{"id":"Q737103","wikidata":"Q737103","title":"Quake II","date":"1997-12-09","developers":["id Software"],"publishers":["Activision"],"genres":["first-person shooter","science fiction video game"],"series":["Quake"],"igdb":"quake-ii--2","mobygames":"30996","wikidata_platforms":["Q100047","Q10677","Q13522376","Q1406","Q184198","Q184839","Q19610114","Q388","Q48263"],"platforms":["macintosh","n64","pc","ps1"],"games":["macintosh:quake-ii","n64:quake-ii","pc:cd-action-07-2003","pc:quake-ii","ps1:quake-ii"]}
-{"id":"Q1132943","wikidata":"Q1132943","title":"Queen: The eYe","date":"1997-12-31","publishers":["Electronic Arts"],"genres":["action-adventure game"],"igdb":"queen-the-eye","mobygames":"2220","wikidata_platforms":["Q1406","Q170434"],"platforms":["pc"],"games":["pc:queen-the-eye"]}
-{"id":"Q1478513","wikidata":"Q1478513","title":"Quest 64","title_ja":"エルテイルモンスターズ","date":"1998-06-01","developers":["Imagineer"],"publishers":["THQ"],"genres":["role-playing video game"],"igdb":"quest-64","mobygames":"6688","retroachievements":"10216","wikidata_platforms":["Q184839"],"platforms":["n64"],"games":["n64:holy-magic-century"]}
-{"id":"Q1565343","wikidata":"Q1565343","title":"Q*bert","title_ja":"Qバート","date":"1982-12-31","developers":["Atari"],"publishers":["Gottlieb"],"genres":["action puzzle video game","platform game","puzzle video game"],"igdb":"q-bert","mobygames":"8853","retroachievements":"16123","wikidata_platforms":["Q1046862","Q1061441","Q10677","Q10683","Q1121542","Q1136956","Q172742","Q184198","Q186437","Q188808","Q192851","Q203992","Q206261","Q207539","Q23882","Q249075","Q454390","Q48493","Q5014725","Q576932","Q743222","Q853547","Q918232","Q99775"],"platforms":["atari-2600","atari-5200","c64","colecovision","gbc","intellivision","msx","nes","odyssey2","ps1","sg-1000","vic20"],"games":["atari-2600:q-bert","atari-2600:q-bert-2","atari-5200:q-bert","c64:q-bert","c64:q-bert-2","colecovision:q-bert","gbc:q-bert","intellivision:q-bert","msx:q-bert","nes:q-bert","odyssey2:q-bert","ps1:q-bert","sg-1000:q-bert","vic20:q-bert"]}
-{"id":"Q1811765","wikidata":"Q1811765","title":"Quedex","date":"1987-01-01","developers":["Stavros Fasoulas"],"publishers":["Thalamus Ltd"],"genres":["puzzle video game"],"igdb":"quedex","mobygames":"5277","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:mindroll","c64:quedex"]}
-{"id":"Q1852990","wikidata":"Q1852990","title":"Q.A.D. - Quintessential Art of Destruction","date":"1998-01-01","genres":["action game"],"mobygames":"20298","wikidata_platforms":["Q170434"],"platforms":["pc"],"games":["pc:qad-quintessential-art-of-destruction"]}
-{"id":"Q1894954","wikidata":"Q1894954","title":"Quartet","title_ja":"カルテット","date":"1986-01-01","developers":["Sega"],"publishers":["Sega"],"genres":["action game","platform game"],"igdb":"quartet","mobygames":"12584","retroachievements":"10035","wikidata_platforms":["Q209868","Q23882","Q478829","Q99775"],"platforms":["c64","master-system"],"games":["c64:quartet","c64:quartet-2","master-system:quartet"]}
-{"id":"Q1930231","wikidata":"Q1930231","title":"Quadralien","date":"1988-01-01","genres":["strategy video game"],"mobygames":"2040","wikidata_platforms":["Q100047","Q627302"],"platforms":["amiga"],"games":["amiga:quadralien","amiga:quadralien-2"]}
-{"id":"Q1952382","wikidata":"Q1952382","title":"Quest for Quintana Roo","date":"1983-01-01","genres":["action-adventure game"],"igdb":"quest-for-quintana-roo","mobygames":"12347","wikidata_platforms":["Q1046862","Q206261","Q99775"],"platforms":["atari-2600","colecovision"],"games":["atari-2600:quest-for-quintana-roo","colecovision:quest-for-quintana-roo"]}
-{"id":"Q1953575","wikidata":"Q1953575","title":"Qix","title_ja":"QIX","date":"1981-12-31","developers":["Taito"],"publishers":["Taito"],"genres":["action game"],"igdb":"qix","mobygames":"3476","wikidata_platforms":["Q100047","Q1282269","Q172742","Q186437","Q743222","Q753657","Q99775"],"platforms":["amiga","apple-2gs","atari-5200","atari-lynx","c64","gb","nes"],"games":["amiga:qix","apple-2gs:qix","atari-5200:qix","atari-lynx:qix","c64:qix","c64:qix-2","c64:qix-3","gb:qix","nes:qix"]}
-{"id":"Q2061841","wikidata":"Q2061841","title":"Quarantine","title_ja":"デススロットル","date":"1994-01-01","developers":["Rockstar Toronto"],"publishers":["GameTek"],"genres":["cyberpunk video game","first-person shooter","post-apocalyptic video game"],"igdb":"quarantine","mobygames":"96","wikidata_platforms":["Q10677","Q170434","Q200912","Q229429"],"platforms":["3do","pc","ps1"],"games":["3do:quarantine","pc:quarantine","ps1:hard-rock-cab"]}
-{"id":"Q2091435","wikidata":"Q2091435","title":"Q*bert 3","date":"1992-01-01","genres":["action game"],"mobygames":"7708","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:q-bert-3"]}
-{"id":"Q2097250","wikidata":"Q2097250","title":"Quick Draw McGraw","date":"1990-01-01","genres":["shoot 'em up"],"igdb":"quick-draw-mcgraw","mobygames":"72257","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:quick-draw-mcgraw"]}
-{"id":"Q2208302","wikidata":"Q2208302","title":"Quarterback Attack with Mike Ditka","date":"1995-01-01","developers":["Digital Pictures"],"publishers":["Digital Pictures"],"genres":["American football video game"],"igdb":"quarterback-attack-with-mike-ditka","mobygames":"4473","wikidata_platforms":["Q170434","Q229429","Q48493","Q94"],"platforms":["3do"],"games":["3do:quarterback-attack"]}
-{"id":"Q2287101","wikidata":"Q2287101","title":"QuackShot","title_ja":"アイラブドナルドダック グルジア王の秘宝","date":"1991-12-19","developers":["Sonic Team"],"publishers":["Sega"],"genres":["Metroidvania"],"igdb":"quackshot-starring-donald-duck","mobygames":"7960","retroachievements":"218","wikidata_platforms":["Q10676"],"platforms":["mega-drive"],"games":["mega-drive:quackshot-starring-donald-duck"]}
-{"id":"Q2399757","wikidata":"Q2399757","title":"Questron II","date":"1988-01-01","genres":["role-playing video game"],"series":["Questron"],"igdb":"questron-ii","mobygames":"11336","wikidata_platforms":["Q100047","Q627302","Q99775"],"platforms":["amiga","c64"],"games":["amiga:questron-ii","c64:questron-ii"]}
-{"id":"Q2445332","wikidata":"Q2445332","title":"Quik the Thunder Rabbit","date":"1994-01-01","publishers":["Titus Interactive"],"genres":["platform game"],"igdb":"quik-the-thunder-rabbit","mobygames":"13155","wikidata_platforms":["Q100047"],"platforms":["amiga","amiga-cd32","pc"],"games":["amiga-cd32:quik-the-thunder-rabbit","amiga:quik-the-thunder-rabbit","pc:quik-the-thunder-rabbit"]}
+{"id":"3ds:quell-memento","title":"Quell Memento","platforms":["3ds"],"games":["3ds:quell-memento"]}
+{"id":"3ds:quell-reflect","title":"Quell Reflect","platforms":["3ds"],"games":["3ds:quell-reflect"]}
+{"id":"3ds:quest-of-dungeons","title":"Quest of Dungeons","platforms":["3ds"],"games":["3ds:quest-of-dungeons"]}
+{"id":"3ds:quest-of-dungeons-2","title":"Quest of Dungeons","platforms":["3ds"],"games":["3ds:quest-of-dungeons-2"]}
+{"id":"Q54856","title":"Star Wars Trilogy - Apprentice of the Force","platforms":["gba"],"games":["gba:star-wars-trilogy-apprentice-of-the-force"]}
+{"id":"Q726545","wikidata":"Q726545","title":"Quake III Arena","date":"1999-12-02","developers":["id Software"],"publishers":["Activision","Suntendy Interactive Multimedia Co.,Ltd."],"genres":["arena shooter","first-person shooter"],"series":["Quake"],"igdb":"quake-iii-arena","mobygames":"649","wikidata_platforms":["Q100047","Q10680","Q132020","Q13522376","Q1406","Q170325","Q184198","Q388","Q43627","Q48263","Q483318","Q62563","Q751046","Q94"],"platforms":["pc","ps2"],"games":["pc:quake-3","pc:quake-iii-arena","ps2:quake-iii-revolution"]}
+{"id":"Q1565343","wikidata":"Q1565343","title":"Q*bert","title_ja":"Qバート","date":"1982-12-31","developers":["Atari"],"publishers":["Gottlieb"],"genres":["action puzzle video game","platform game","puzzle video game"],"igdb":"q-bert","mobygames":"8853","retroachievements":"11786","wikidata_platforms":["Q1046862","Q1061441","Q10677","Q10683","Q1121542","Q1136956","Q172742","Q184198","Q186437","Q188808","Q192851","Q203992","Q206261","Q207539","Q23882","Q249075","Q454390","Q48493","Q5014725","Q576932","Q743222","Q853547","Q918232","Q99775"],"platforms":["atari-5200","colecovision","intellivision","odyssey2","ps1","sg-1000","vic20"],"games":["atari-5200:q-bert","colecovision:q-bert","intellivision:q-bert","odyssey2:q-bert","ps1:q-bert","sg-1000:q-bert","vic20:q-bert"]}
+{"id":"Q1688483","title":"Jet Force Gemini","platforms":["n64"],"games":["n64:jet-force-gemini"]}
+{"id":"Q1952382","wikidata":"Q1952382","title":"Quest for Quintana Roo","date":"1983-01-01","genres":["action-adventure game"],"igdb":"quest-for-quintana-roo","mobygames":"12347","wikidata_platforms":["Q1046862","Q206261","Q99775"],"platforms":["colecovision"],"games":["colecovision:quest-for-quintana-roo"]}
+{"id":"Q1953575","wikidata":"Q1953575","title":"Qix","title_ja":"QIX","date":"1981-12-31","developers":["Taito"],"publishers":["Taito"],"genres":["action game"],"igdb":"qix","mobygames":"3476","wikidata_platforms":["Q100047","Q1282269","Q172742","Q186437","Q743222","Q753657","Q99775"],"platforms":["atari-5200","atari-lynx"],"games":["atari-5200:qix","atari-lynx:qix"]}
 {"id":"Q2460810","wikidata":"Q2460810","date":"1993-01-01","genres":["sports video game"],"mobygames":"40045","wikidata_platforms":["Q1023103"],"platforms":["cd-i"],"games":["cd-i:caesars-world-of-boxing"]}
-{"id":"Q2617164","wikidata":"Q2617164","title":"Quattro Sports","date":"1993-01-01","genres":["sports video game"],"mobygames":"18462","wikidata_platforms":["Q172742","Q99775"],"platforms":["nes"],"games":["nes:super-sports-challenge-quattro-sports"]}
-{"id":"Q2627949","wikidata":"Q2627949","title":"Q10 Tankbuster","date":"1992-01-01","genres":["shoot 'em up"],"mobygames":"64255","wikidata_platforms":["Q23882","Q99775"],"platforms":["c64"],"games":["c64:q10-tankbuster"]}
-{"id":"Q2687236","wikidata":"Q2687236","title":"Questron","date":"1984-01-01","developers":["Strategic Simulations"],"genres":["role-playing video game"],"series":["Questron"],"igdb":"questron","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:questron"]}
-{"id":"Q2851830","wikidata":"Q2851830","title":"Questprobe featuring Spider-Man","date":"1984-12-31","developers":["Adventure International"],"igdb":"questprobe-featuring-spider-man","mobygames":"1870","wikidata_platforms":["Q1115913","Q170434","Q23882","Q749976","Q868568","Q99775"],"platforms":["c64","pc"],"games":["c64:spider-man","pc:spider-man"]}
-{"id":"Q2892548","wikidata":"Q2892548","title":"Quantum Conundrum","title_ja":"クウォンタム コナンドラム 超次元量子学の問題とその解法","date":"2012-06-21","developers":["Airtight Games"],"publishers":["Square Enix"],"genres":["platform game","puzzle video game","science fiction video game"],"igdb":"quantum-conundrum","mobygames":"56882","wikidata_platforms":["Q10683","Q1406","Q48263"],"platforms":["xbox-360"],"games":["xbox-360:quantum-conundrum","xbox-360:quantum-conundrum-2"]}
-{"id":"Q3041965","wikidata":"Q3041965","date":"1991-01-01","genres":["golf video game"],"mobygames":"61292","wikidata_platforms":["Q1047516"],"platforms":["mega-cd"],"games":["mega-cd:dynamic-country-club"]}
-{"id":"Q3155274","wikidata":"Q3155274","date":"1994-01-01","publishers":["Sega"],"genres":["strategy video game"],"mobygames":"61287","wikidata_platforms":["Q1047516"],"platforms":["mega-cd"],"games":["mega-cd:ishii-hisaichi-no-daiseikai"]}
-{"id":"Q3410036","wikidata":"Q3410036","date":"1993-01-01","genres":["puzzle video game"],"mobygames":"54911","wikidata_platforms":["Q1047516"],"platforms":["mega-cd"],"games":["mega-cd:psychic-detective-series-vol-3-aya"]}
-{"id":"Q3414738","wikidata":"Q3414738","title":"Quiz: Tonosama no Yabō","title_ja":"クイズ殿様の野望#クイズ殿様の野望（第1作）","developers":["Capcom"],"publishers":["Capcom"],"genres":["puzzle video game"],"igdb":"quiz-tonosama-no-yabou","mobygames":"54949","wikidata_platforms":["Q1047516","Q1057377","Q10676"],"platforms":["mega-cd"],"games":["mega-cd:quiz-tonosama-no-yabou"]}
-{"id":"Q3414740","wikidata":"Q3414740","title":"Quiz Nanairo Dreams","title_ja":"クイズなないろDREAMS 虹色町の奇跡","date":"1996-08-01","developers":["Capcom"],"publishers":["Capcom"],"igdb":"quiz-nana-iro-dreams","wikidata_platforms":["Q10677","Q192851","Q200912"],"platforms":["ps1","saturn"],"games":["ps1:quiz-nanairo-dreams-nijiiro-chou-no-kiseki","saturn:quiz-nanairo-dreams-nijiiro-chou-no-kiseki"]}
-{"id":"Q3414742","wikidata":"Q3414742","title":"Quiz Party","date":"2012-01-01","developers":["Wizarbox"],"publishers":["CK Games"],"wikidata_platforms":["Q8079"],"platforms":["wii"],"games":["wii:quiz-party"]}
-{"id":"Q3414747","wikidata":"Q3414747","title":"Quiz Scramble Special","title_ja":"クイズスクランブル スペシャル","date":"1992-05-29","igdb":"quiz-scramble-special","mobygames":"61255","wikidata_platforms":["Q1047516"],"platforms":["mega-cd"],"games":["mega-cd:quiz-scramble-special"]}
-{"id":"Q3517965","wikidata":"Q3517965","date":"1992-01-01","developers":["Namco Tales Studio"],"publishers":["Namco Tales Studio"],"genres":["turn-based strategy video game"],"wikidata_platforms":["Q1047516"],"platforms":["mega-cd"],"games":["mega-cd:tenbu-mega-cd-special"]}
-{"id":"Q3927068","wikidata":"Q3927068","title":"Quantum Redshift","date":"2002-09-17","developers":["Curly Monsters"],"publishers":["Xbox Game Studios"],"genres":["racing video game"],"igdb":"quantum-redshift","mobygames":"8060","wikidata_platforms":["Q132020"],"platforms":["xbox"],"games":["xbox:quantum-redshift"]}
-{"id":"Q3927427","wikidata":"Q3927427","title":"Queen's Blade: Spiral Chaos","date":"2009-12-17","developers":["Banpresto"],"publishers":["Bandai Namco Entertainment"],"genres":["role-playing video game","strategy video game"],"igdb":"queens-blade-spiral-chaos","wikidata_platforms":["Q170325"],"platforms":["psp"],"games":["psp:queen-s-blade-spiral-chaos","psp:queen-s-blade-spiral-chaos-2"]}
-{"id":"Q3927705","wikidata":"Q3927705","title":"Quest for Glory II: Trial by Fire","date":"1990-01-01","developers":["Sierra Entertainment"],"publishers":["Sierra Entertainment"],"genres":["adventure video game"],"series":["Quest for Glory"],"igdb":"quest-for-glory-ii-trial-by-fire","mobygames":"169","wikidata_platforms":["Q100047","Q170434"],"platforms":["amiga"],"games":["amiga:quest-for-glory-ii-trial-by-fire"]}
-{"id":"Q3927708","wikidata":"Q3927708","title":"Quest for Glory: Shadows of Darkness","date":"1994-09-01","developers":["Sierra Entertainment"],"genres":["adventure video game"],"series":["Quest for Glory"],"igdb":"quest-for-glory-shadows-of-darkness","mobygames":"119","wikidata_platforms":["Q1406","Q170434"],"platforms":["pc"],"games":["pc:quest-for-glory-shadows-of-darkness"]}
-{"id":"Q3928090","wikidata":"Q3928090","title":"Qwak","date":"1989-01-01","publishers":["Superior Software"],"genres":["platform game","puzzle video game"],"igdb":"qwak","mobygames":"7920","wikidata_platforms":["Q100047","Q14116","Q48493"],"platforms":["amiga"],"games":["amiga:qwak"]}
-{"id":"Q5575006","wikidata":"Q5575006","title":"Quantum Theory","date":"2010-09-24","developers":["Koei Tecmo Holdings"],"publishers":["Tecmo"],"genres":["science fiction video game","third-person shooter"],"igdb":"quantum-theory","mobygames":"53821","wikidata_platforms":["Q10683","Q48263"],"platforms":["ps3","xbox-360"],"games":["ps3:quantum-theory","xbox-360:quantum-theory"]}
-{"id":"Q7265384","wikidata":"Q7265384","title":"QBillion","title_ja":"キュービリオン","date":"1989-12-22","developers":["SETA Corporation"],"genres":["puzzle video game"],"wikidata_platforms":["Q186437"],"platforms":["gb"],"games":["gb:q-billion"]}
-{"id":"Q7267752","wikidata":"Q7267752","title":"Qin: Tomb of the Middle Kingdom","date":"1995-01-01","publishers":["WarnerMedia"],"genres":["adventure video game"],"igdb":"qin-tomb-of-the-middle-kingdom","mobygames":"3772","wikidata_platforms":["Q13522376","Q1406","Q170434"],"platforms":["pc"],"games":["pc:qin-tomb-of-the-middle-kingdom"]}
-{"id":"Q7267969","wikidata":"Q7267969","title":"Qix++","date":"2009-12-09","developers":["Taito"],"publishers":["Taito"],"genres":["action game"],"igdb":"qix-plus-plus","mobygames":"44626","wikidata_platforms":["Q170325"],"platforms":["psp"],"games":["psp:qix","psp:qix-2"]}
-{"id":"Q7268387","wikidata":"Q7268387","title":"Quadrel","date":"1991-01-01","developers":["Loriciels"],"publishers":["Loriciels"],"genres":["puzzle video game"],"igdb":"quadrel","mobygames":"13227","wikidata_platforms":["Q100047","Q170434","Q478829","Q627302"],"platforms":["amiga"],"games":["amiga:quadrel","amiga:quadrel-2"]}
-{"id":"Q7268434","wikidata":"Q7268434","title":"Quadrun","date":"1983-01-01","developers":["Atari"],"genres":["third-person shooter"],"igdb":"quadrun","mobygames":"14949","wikidata_platforms":["Q206261"],"platforms":["atari-2600"],"games":["atari-2600:quadrun","atari-2600:quadrun-2"]}
-{"id":"Q7269648","wikidata":"Q7269648","title":"Qubed","date":"2009-09-15","developers":["Q Entertainment"],"publishers":["Sonic Team"],"genres":["shoot 'em up"],"igdb":"qubed","mobygames":"43798","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:qubed"]}
-{"id":"Q7271470","wikidata":"Q7271470","title":"Quest for Camelot","date":"1998-12-01","developers":["Titus Interactive"],"publishers":["Nintendo"],"genres":["action-adventure game"],"igdb":"quest-for-camelot","mobygames":"36036","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:quest-for-camelot"]}
-{"id":"Q7312301","wikidata":"Q7312301","title":"Quest for the Shaven Yak Starring Ren Hoëk and Stimpy","date":"1994-01-01","developers":["Realtime Associates"],"publishers":["Sega"],"genres":["action game","platform game"],"series":["The Ren & Stimpy Show"],"igdb":"quest-for-the-shaven-yak-starring-ren-hoek-and-stimpy","mobygames":"28205","wikidata_platforms":["Q209868","Q751719"],"platforms":["game-gear","master-system"],"games":["game-gear:quest-for-the-shaven-yak-starring-ren-hoek-stimpy","master-system:quest-for-the-shaven-yak-starring-ren-hoek-stimpy"]}
-{"id":"Q11240259","wikidata":"Q11240259","title":"QUOVADIS","date":"1995-01-01","genres":["simulation video game"],"series":["QuoVadis"],"igdb":"quovadis","wikidata_platforms":["Q200912"],"platforms":["saturn"],"games":["saturn:quovadis"]}
-{"id":"Q11240285","wikidata":"Q11240285","title":"Que ~Ancient Leaf no Yousei~","title_ja":"Que 〜エンシェントリーフの妖精〜","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:que-ancient-leaf-no-yousei"]}
-{"id":"Q13361589","wikidata":"Q13361589","title":"Quantum Break","title_ja":"Quantum Break","date":"2016-04-05","developers":["Remedy Entertainment"],"publishers":["Xbox Game Studios"],"genres":["action-adventure game","science fiction video game","third-person shooter"],"igdb":"quantum-break","mobygames":"80876","wikidata_platforms":["Q13361286","Q1406"],"platforms":["xbox-one"],"games":["xbox-one:quantum-break"]}
-{"id":"Q14249608","wikidata":"Q14249608","title":"Quintic Warrior","date":"1983-01-01","genres":["fixed shooter"],"igdb":"quintic-warrior","mobygames":"70145","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:quintic-warrior"]}
-{"id":"Q14675880","wikidata":"Q14675880","title":"Quattro Adventure","date":"1993-01-01","developers":["Codemasters"],"genres":["action game"],"igdb":"quattro-adventure","mobygames":"7591","retroachievements":"4953","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:quattro-adventure"]}
+{"id":"Q3560852","title":"Virtual Pool 64","platforms":["n64"],"games":["n64:virtual-pool-64"]}
 {"id":"Q17218424","wikidata":"Q17218424","title":"Quiz de Gakuensai","title_ja":"クイズ DE 学園祭","date":"1993-01-01","mobygames":"54930","wikidata_platforms":["Q10854461"],"platforms":["pc-engine-cd"],"games":["pc-engine-cd:quiz-de-gakuensai"]}
 {"id":"Q17637382","wikidata":"Q17637382","title":"Quiz King of Fighters","date":"1995-01-01","developers":["Saurus Co., Ltd."],"publishers":["SNK"],"genres":["quiz video game"],"igdb":"quiz-king-of-fighters","mobygames":"134240","wikidata_platforms":["Q1054350","Q2703883"],"platforms":["neo-geo-cd"],"games":["neo-geo-cd:quiz-king-of-fighters"]}
 {"id":"Q20874867","wikidata":"Q20874867","title":"Quest for the Rings","date":"1981-01-01","developers":["Magnavox"],"publishers":["Magnavox"],"igdb":"the-quest-for-the-rings","mobygames":"41987","wikidata_platforms":["Q576932"],"platforms":["odyssey2"],"games":["odyssey2:quest-for-the-rings"]}
-{"id":"Q28127046","wikidata":"Q28127046","title":"Quest of Dungeons","title_ja":"クエストオブダンジョンズ","date":"2014-03-25","genres":["roguelike"],"igdb":"quest-of-dungeons","mobygames":"64922","wikidata_platforms":["Q13361286","Q1406","Q14116","Q19610114","Q203597","Q388","Q48493","Q5014725","Q56942","Q94"],"platforms":["3ds"],"games":["3ds:quest-of-dungeons","3ds:quest-of-dungeons-2"]}
-{"id":"Q63225741","wikidata":"Q63225741","title":"Queen's Gate: Spiral Chaos","date":"2011-07-28","developers":["Bandai Namco Entertainment"],"publishers":["Bandai Namco Entertainment"],"igdb":"queens-gate-spiral-chaos","wikidata_platforms":["Q170325"],"platforms":["psp"],"games":["psp:queen-s-gate-spiral-chaos","psp:queen-s-gate-spiral-chaos-2"]}
-{"id":"Q86731809","wikidata":"Q86731809","title":"Queens Road","title_ja":"Queens Road","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:queen-s-road"]}
-{"id":"Q90134270","wikidata":"Q90134270","title":"Q-Ball: Billiards Master","genres":["pool video game"],"igdb":"q-ball-billiards-master","mobygames":"25527","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:q-ball-billiards-master"]}
-{"id":"Q96603082","wikidata":"Q96603082","genres":["music video game"],"wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:singstar-cantautori-italiani"]}
 {"id":"Q107452172","wikidata":"Q107452172","title":"Q*bert's Qubes","igdb":"q-star-berts-qubes","wikidata_platforms":["Q1046862"],"platforms":["colecovision"],"games":["colecovision:q-bert-s-qubes"]}
-{"id":"Q107468260","wikidata":"Q107468260","title":"Q Boy","date":"1994-03-05","genres":["platform game"],"igdb":"q-boy","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:q-boy"]}
-{"id":"Q108536674","wikidata":"Q108536674","title":"Quantum Error","date":"2023-11-03","developers":["TeamKill Media"],"publishers":["TeamKill Media"],"genres":["first-person shooter","horror video game"],"igdb":"quantum-error","mobygames":"211308","wikidata_platforms":["Q5014725","Q63184502","Q98973368"],"platforms":["ps5"],"games":["ps5:quantum-error"]}
-{"id":"Q108810308","wikidata":"Q108810308","title":"Qix Adventure","title_ja":"クイックスアドベンチャー","igdb":"qix-adventure","mobygames":"78375","retroachievements":"4246","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:qix-adventure"]}
-{"id":"Q111543293","wikidata":"Q111543293","title":"Quell Reflect","date":"2011-08-19","publishers":["Green Man Gaming Publishing"],"igdb":"quell-reflect","mobygames":"97121","wikidata_platforms":["Q1406","Q19610114","Q203597","Q48493","Q94"],"platforms":["3ds"],"games":["3ds:quell-reflect"]}
-{"id":"Q111543295","wikidata":"Q111543295","title":"Quell Memento","date":"2015-05-14","publishers":["Green Man Gaming Publishing"],"igdb":"quell-memento","mobygames":"70992","wikidata_platforms":["Q1406","Q203597"],"platforms":["3ds"],"games":["3ds:quell-memento"]}
-{"id":"Q113299784","wikidata":"Q113299784","title":"Quarantine II: Road Warrior","date":"1996-01-01","developers":["GameTek"],"publishers":["GameTek"],"genres":["vehicular combat game"],"igdb":"quarantine-ii-road-warrior","mobygames":"2740","wikidata_platforms":["Q47604"],"platforms":["pc"],"games":["pc:road-warrior"]}
-{"id":"Q114449465","wikidata":"Q114449465","title":"Q.U.B.E. 10th Anniversary","date":"2022-09-14","developers":["Toxic Games"],"publishers":["Toxic Games"],"genres":["puzzle video game"],"series":["Q.U.B.E."],"igdb":"qube-10th-anniversary","mobygames":"191757","wikidata_platforms":["Q1406","Q19610114","Q5014725","Q63184502","Q98973368"],"platforms":["ps4"],"games":["ps4:q-u-b-e-10th-anniversary"]}
-{"id":"Q114924594","wikidata":"Q114924594","title":"Quest Hunter","date":"2019-03-08","genres":["action role-playing game"],"igdb":"quest-hunter","mobygames":"93701","wikidata_platforms":["Q1406","Q14116","Q19610114","Q388","Q5014725"],"platforms":["ps4"],"games":["ps4:quest-hunter"]}
-{"id":"Q120897929","wikidata":"Q120897929","title":"Quake Arena Arcade","date":"2010-01-01","developers":["Pi Studios","id Software"],"publishers":["Bethesda Softworks"],"genres":["first-person shooter"],"igdb":"quake-arena-arcade","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:quake-arena-arcade"]}
 {"id":"Q125876352","wikidata":"Q125876352","title":"Quiet, Please!","date":"http://www","developers":["Nostatic Software"],"publishers":["Nostatic Software"],"series":["Quiet"],"igdb":"quiet-please","mobygames":"119222","wikidata_platforms":["Q13361286","Q1391641","Q1406","Q14116","Q188808","Q48493","Q4885200","Q94"],"platforms":["ouya"],"games":["ouya:quiet-please"]}
 {"id":"Q125877463","wikidata":"Q125877463","title":"Quiet Christmas","date":"2012-12-20","developers":["Nostatic Software"],"publishers":["Nostatic Software"],"series":["Quiet"],"igdb":"quiet-christmas","mobygames":"119228","wikidata_platforms":["Q13361286","Q1391641","Q1406","Q14116","Q188808","Q48493","Q4885200","Q94"],"platforms":["ouya"],"games":["ouya:quiet-christmas"]}
-{"id":"Q126080176","wikidata":"Q126080176","title":"Quick Step","date":"1983-01-01","developers":["Imagic"],"publishers":["Imagic"],"genres":["action game"],"igdb":"quick-step","mobygames":"16517","wikidata_platforms":["Q206261"],"platforms":["atari-2600"],"games":["atari-2600:quick-step","atari-2600:quick-step-2"]}
-{"id":"Q137580145","wikidata":"Q137580145","title":"Quest: Fantasy Challenge","date":"1999-04-01","developers":["Imagineer"],"publishers":["Virgin Interactive"],"genres":["action game"],"igdb":"quest-fantasy-challenge","mobygames":"55825","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:holy-magic-century"]}
 {"id":"acorn-archimedes:quark","title":"Quark","platforms":["acorn-archimedes"],"games":["acorn-archimedes:quark"]}
 {"id":"acorn-archimedes:quest-for-gold","title":"Quest for Gold","platforms":["acorn-archimedes"],"games":["acorn-archimedes:quest-for-gold"]}
+{"id":"amiga-cd32:quik-the-thunder-rabbit","title":"Quik the Thunder Rabbit","platforms":["amiga-cd32"],"games":["amiga-cd32:quik-the-thunder-rabbit"]}
 {"id":"amiga-cd:quake","title":"Quake","platforms":["amiga-cd"],"games":["amiga-cd:quake"]}
 {"id":"amiga-cd:quake-ii","title":"Quake II","platforms":["amiga-cd"],"games":["amiga-cd:quake-ii"]}
 {"id":"amiga:qball","title":"QBall","platforms":["amiga"],"games":["amiga:qball"]}
+{"id":"amiga:qix","title":"QIX","platforms":["amiga"],"games":["amiga:qix"]}
+{"id":"amiga:quadralien","title":"Quadralien","platforms":["amiga"],"games":["amiga:quadralien"]}
+{"id":"amiga:quadralien-2","title":"Quadralien","platforms":["amiga"],"games":["amiga:quadralien-2"]}
+{"id":"amiga:quadrel","title":"Quadrel","platforms":["amiga"],"games":["amiga:quadrel"]}
+{"id":"amiga:quadrel-2","title":"Quadrel","platforms":["amiga"],"games":["amiga:quadrel-2"]}
 {"id":"amiga:quantox","title":"Quantox","platforms":["amiga"],"games":["amiga:quantox"]}
 {"id":"amiga:quartz","title":"Quartz","platforms":["amiga"],"games":["amiga:quartz"]}
+{"id":"amiga:quest-for-glory-ii-trial-by-fire","title":"Quest for Glory II - Trial by Fire","platforms":["amiga"],"games":["amiga:quest-for-glory-ii-trial-by-fire"]}
+{"id":"amiga:quest-for-the-time-bird-the","title":"Quest for the Time-Bird, The","platforms":["amiga"],"games":["amiga:quest-for-the-time-bird-the"]}
 {"id":"amiga:quest-of-agravain","title":"Quest of Agravain","platforms":["amiga"],"games":["amiga:quest-of-agravain"]}
+{"id":"amiga:question-of-sport-a","title":"Question of Sport, A","platforms":["amiga"],"games":["amiga:question-of-sport-a"]}
+{"id":"amiga:questron-ii","title":"Questron II","platforms":["amiga"],"games":["amiga:questron-ii"]}
 {"id":"amiga:quete-de-l-oiseau-du-temps-la","title":"Quete de l'Oiseau du Temps, La","platforms":["amiga"],"games":["amiga:quete-de-l-oiseau-du-temps-la"]}
+{"id":"amiga:quik-the-thunder-rabbit","title":"Quik - The Thunder Rabbit","platforms":["amiga"],"games":["amiga:quik-the-thunder-rabbit"]}
 {"id":"amiga:quintette","title":"Quintette","platforms":["amiga"],"games":["amiga:quintette"]}
+{"id":"amiga:qwak","title":"Qwak","platforms":["amiga"],"games":["amiga:qwak"]}
 {"id":"apple-2:quickie-disk-1","title":"Quickie (Disk 1)","platforms":["apple-2"],"games":["apple-2:quickie-disk-1"]}
 {"id":"apple-2:quickie-hand-scanner-disk-1","title":"Quickie Hand Scanner (Disk 1)","platforms":["apple-2"],"games":["apple-2:quickie-hand-scanner-disk-1"]}
+{"id":"apple-2gs:qix","title":"Qix","platforms":["apple-2gs"],"games":["apple-2gs:qix"]}
 {"id":"apple-2gs:questron-ii","title":"Questron II","platforms":["apple-2gs"],"games":["apple-2gs:questron-ii"]}
 {"id":"apricot-pc-xi:quest-the-adventure","title":"Quest - The Adventure","platforms":["apricot-pc-xi"],"games":["apricot-pc-xi:quest-the-adventure"]}
 {"id":"arcade-e-amusement:quiz-magic-academy-6","title":"Quiz Magic Academy 6","platforms":["arcade-e-amusement"],"games":["arcade-e-amusement:quiz-magic-academy-6"]}
@@ -105,7 +63,14 @@
 {"id":"arduboy:quest-for-truth-the","title":"Quest for Truth, The","platforms":["arduboy"],"games":["arduboy:quest-for-truth-the"]}
 {"id":"arduboy:quest-for-truth-the-2","title":"Quest for Truth, The","platforms":["arduboy"],"games":["arduboy:quest-for-truth-the-2"]}
 {"id":"atari-8bit:qix","title":"Qix","platforms":["atari-8bit"],"games":["atari-8bit:qix"]}
+{"id":"atari-2600:q-bert","title":"Q-bert","platforms":["atari-2600"],"games":["atari-2600:q-bert"]}
+{"id":"atari-2600:q-bert-2","title":"Q-bert","platforms":["atari-2600"],"games":["atari-2600:q-bert-2"]}
 {"id":"atari-2600:q-bert-s-qubes","title":"Q-bert's Qubes","platforms":["atari-2600"],"games":["atari-2600:q-bert-s-qubes"]}
+{"id":"atari-2600:quadrun","title":"Quadrun","platforms":["atari-2600"],"games":["atari-2600:quadrun"]}
+{"id":"atari-2600:quadrun-2","title":"Quadrun","platforms":["atari-2600"],"games":["atari-2600:quadrun-2"]}
+{"id":"atari-2600:quest-for-quintana-roo","title":"Quest for Quintana Roo","platforms":["atari-2600"],"games":["atari-2600:quest-for-quintana-roo"]}
+{"id":"atari-2600:quick-step","title":"Quick Step!","platforms":["atari-2600"],"games":["atari-2600:quick-step"]}
+{"id":"atari-2600:quick-step-2","title":"Quick Step","platforms":["atari-2600"],"games":["atari-2600:quick-step-2"]}
 {"id":"atari-5200:quest-for-quintana-roo","title":"Quest for Quintana Roo","platforms":["atari-5200"],"games":["atari-5200:quest-for-quintana-roo"]}
 {"id":"atari-jaguar:quest-the","title":"Quest, The","platforms":["atari-jaguar"],"games":["atari-jaguar:quest-the"]}
 {"id":"atari-lynx:quantum-invasion","title":"Quantum Invasion","platforms":["atari-lynx"],"games":["atari-lynx:quantum-invasion"]}
@@ -122,12 +87,26 @@
 {"id":"audio-cd:quovadis-game-soundtracks","title":"QuoVadis Game Soundtracks","platforms":["audio-cd"],"games":["audio-cd:quovadis-game-soundtracks"]}
 {"id":"audio-cd:quovadis-sound-file","title":"QuoVadis Sound File","platforms":["audio-cd"],"games":["audio-cd:quovadis-sound-file"]}
 {"id":"bd-video:quantum-break","title":"Quantum Break","platforms":["bd-video"],"games":["bd-video:quantum-break"]}
+{"id":"c64:q-bert","title":"Q-bert","platforms":["c64"],"games":["c64:q-bert"]}
+{"id":"c64:q-bert-2","title":"Q-bert","platforms":["c64"],"games":["c64:q-bert-2"]}
+{"id":"c64:q10-tankbuster","title":"Q10 Tankbuster","platforms":["c64"],"games":["c64:q10-tankbuster"]}
+{"id":"c64:qix","title":"QIX","platforms":["c64"],"games":["c64:qix"]}
+{"id":"c64:qix-2","title":"QIX","platforms":["c64"],"games":["c64:qix-2"]}
+{"id":"c64:qix-3","title":"QIX","platforms":["c64"],"games":["c64:qix-3"]}
 {"id":"c64:quantumlink","title":"QuantumLink","platforms":["c64"],"games":["c64:quantumlink"]}
+{"id":"c64:quartet","title":"Quartet","platforms":["c64"],"games":["c64:quartet"]}
+{"id":"c64:quartet-2","title":"Quartet","platforms":["c64"],"games":["c64:quartet-2"]}
 {"id":"c64:quasar","title":"Quasar","platforms":["c64"],"games":["c64:quasar"]}
 {"id":"c64:quasimodo-warriors-of-zypar","title":"Quasimodo + Warriors of Zypar","platforms":["c64"],"games":["c64:quasimodo-warriors-of-zypar"]}
 {"id":"c64:quattro-fun","title":"Quattro Fun","platforms":["c64"],"games":["c64:quattro-fun"]}
+{"id":"c64:quedex","title":"Quedex","platforms":["c64"],"games":["c64:quedex"]}
 {"id":"c64:quest-the","title":"Quest, The","platforms":["c64"],"games":["c64:quest-the"]}
 {"id":"c64:question-of-scruples-a","title":"Question of Scruples, A","platforms":["c64"],"games":["c64:question-of-scruples-a"]}
+{"id":"c64:question-of-sport-a","title":"Question of Sport, A","platforms":["c64"],"games":["c64:question-of-sport-a"]}
+{"id":"c64:questron","title":"Questron","platforms":["c64"],"games":["c64:questron"]}
+{"id":"c64:questron-ii","title":"Questron II","platforms":["c64"],"games":["c64:questron-ii"]}
+{"id":"c64:quick-draw-mcgraw","title":"Quick Draw McGraw","platforms":["c64"],"games":["c64:quick-draw-mcgraw"]}
+{"id":"c64:quintic-warrior","title":"Quintic Warrior","platforms":["c64"],"games":["c64:quintic-warrior"]}
 {"id":"cd-i:quality-the-only-way","title":"Quality the Only Way","platforms":["cd-i"],"games":["cd-i:quality-the-only-way"]}
 {"id":"cd-i:quest-for-m-powerment-a-a-journey-into-the-world-of-space-station-evoluon","title":"Quest for M-Powerment, A - A Journey into the World of Space Station Evoluon","platforms":["cd-i"],"games":["cd-i:quest-for-m-powerment-a-a-journey-into-the-world-of-space-station-evoluon"]}
 {"id":"cd-i:quijote-el","title":"Quijote, El","platforms":["cd-i"],"games":["cd-i:quijote-el"]}
@@ -136,6 +115,7 @@
 {"id":"cd-rom:quicken-deluxe","title":"Quicken Deluxe","platforms":["cd-rom"],"games":["cd-rom:quicken-deluxe"]}
 {"id":"cd-rom:quicken-deluxe-98","title":"Quicken Deluxe 98","platforms":["cd-rom"],"games":["cd-rom:quicken-deluxe-98"]}
 {"id":"dreamcast:q-bert","title":"Q-bert","platforms":["dreamcast"],"games":["dreamcast:q-bert"]}
+{"id":"dreamcast:quake-iii-arena","title":"Quake III - Arena","platforms":["dreamcast"],"games":["dreamcast:quake-iii-arena"]}
 {"id":"dreamcast:quiz-aa-megami-sama-tatakau-tsubasa-to-tomoni","title":"Quiz Aa Megami-sama - Tatakau Tsubasa to Tomoni","platforms":["dreamcast"],"games":["dreamcast:quiz-aa-megami-sama-tatakau-tsubasa-to-tomoni"]}
 {"id":"dsi:qu-pai-pai-xuan-jing-qiao-shi-xiu","title":"Qu Pai Pai Xuan Jing Qiao Shi Xiu","platforms":["dsi"],"games":["dsi:qu-pai-pai-xuan-jing-qiao-shi-xiu"]}
 {"id":"dsi:quick-fill-q","title":"Quick Fill Q","platforms":["dsi"],"games":["dsi:quick-fill-q"]}
@@ -177,9 +157,13 @@
 {"id":"gamate:quizfighter","title":"QuizFighter","platforms":["gamate"],"games":["gamate:quizfighter"]}
 {"id":"game-com:quiz-wiz-cyber-trivia","title":"Quiz Wiz - Cyber Trivia","platforms":["game-com"],"games":["game-com:quiz-wiz-cyber-trivia"]}
 {"id":"game-gear:quest","title":"Quest","platforms":["game-gear"],"games":["game-gear:quest"]}
+{"id":"game-gear:quest-for-the-shaven-yak-starring-ren-hoek-stimpy","title":"Quest for the Shaven Yak Starring Ren Hoek & Stimpy","developers":["Realtime Associates"],"platforms":["game-gear"],"games":["game-gear:quest-for-the-shaven-yak-starring-ren-hoek-stimpy"]}
 {"id":"game-gear:quiz-gear-fight-the","title":"Quiz Gear Fight!!, The","developers":["Sega CS5, Minato Giken"],"platforms":["game-gear"],"games":["game-gear:quiz-gear-fight-the"]}
 {"id":"game-wave:quiz-konnect-volume-1","title":"Quiz Konnect - Volume 1","platforms":["game-wave"],"games":["game-wave:quiz-konnect-volume-1"]}
 {"id":"gb:q-bert-for-game-boy","title":"Q-bert for Game Boy","platforms":["gb"],"games":["gb:q-bert-for-game-boy"]}
+{"id":"gb:q-billion","title":"Q Billion","platforms":["gb"],"games":["gb:q-billion"]}
+{"id":"gb:qix","title":"QIX","platforms":["gb"],"games":["gb:qix"]}
+{"id":"gb:quarth","title":"Quarth","platforms":["gb"],"games":["gb:quarth"]}
 {"id":"gb:quick-draw","title":"Quick Draw","platforms":["gb"],"games":["gb:quick-draw"]}
 {"id":"gb:quiz-nihon-mukashibanashi-athena-no-hatena","title":"Quiz Nihon Mukashibanashi - Athena no Hatena","platforms":["gb"],"games":["gb:quiz-nihon-mukashibanashi-athena-no-hatena"]}
 {"id":"gb:quiz-sekai-wa-show-by-shoubai","title":"Quiz Sekai wa Show by Shoubai!!","platforms":["gb"],"games":["gb:quiz-sekai-wa-show-by-shoubai"]}
@@ -187,40 +171,60 @@
 {"id":"gba:quake","title":"Quake","platforms":["gba"],"games":["gba:quake"]}
 {"id":"gba:quokka-wokka","title":"Quokka Wokka","platforms":["gba"],"games":["gba:quokka-wokka"]}
 {"id":"gba:qwak","title":"Qwak","platforms":["gba"],"games":["gba:qwak"]}
+{"id":"gbc:q-bert","title":"Q-bert","platforms":["gbc"],"games":["gbc:q-bert"]}
 {"id":"gbc:qilongzhu-z3","title":"Qilongzhu Z3","platforms":["gbc"],"games":["gbc:qilongzhu-z3"]}
+{"id":"gbc:qix-adventure","title":"Qix Adventure","platforms":["gbc"],"games":["gbc:qix-adventure"]}
 {"id":"gbc:quan-ba-tianxia","title":"Quan Ba Tianxia","platforms":["gbc"],"games":["gbc:quan-ba-tianxia"]}
 {"id":"gbc:quartet","title":"Quartet","platforms":["gbc"],"games":["gbc:quartet"]}
 {"id":"gbc:quest-arrest","title":"Quest Arrest","platforms":["gbc"],"games":["gbc:quest-arrest"]}
 {"id":"gbc:quest-brian-s-journey","title":"Quest - Brian's Journey","platforms":["gbc"],"games":["gbc:quest-brian-s-journey"]}
+{"id":"gbc:quest-for-camelot","title":"Quest for Camelot","platforms":["gbc"],"games":["gbc:quest-for-camelot"]}
 {"id":"gbc:quest-of-the-mx-129-wizard","title":"Quest of the MX-129 Wizard","platforms":["gbc"],"games":["gbc:quest-of-the-mx-129-wizard"]}
 {"id":"gbc:qui-qui","title":"Qui Qui","platforms":["gbc"],"games":["gbc:qui-qui"]}
 {"id":"intellivision:quarteto-brasileiro","title":"Quarteto Brasileiro","platforms":["intellivision"],"games":["intellivision:quarteto-brasileiro"]}
 {"id":"macintosh:qrom-bringing-teachers-technology-together","title":"QROM - Bringing Teachers & Technology Together","platforms":["macintosh"],"games":["macintosh:qrom-bringing-teachers-technology-together"]}
+{"id":"macintosh:quake","title":"Quake","platforms":["macintosh"],"games":["macintosh:quake"]}
 {"id":"macintosh:quake-4","title":"Quake 4","platforms":["macintosh"],"games":["macintosh:quake-4"]}
+{"id":"macintosh:quake-ii","title":"Quake II","platforms":["macintosh"],"games":["macintosh:quake-ii"]}
+{"id":"macintosh:quake-iii-arena","title":"Quake III - Arena","platforms":["macintosh"],"games":["macintosh:quake-iii-arena"]}
 {"id":"macintosh:quantum-gate-i-akumu-no-joshou","title":"Quantum Gate I - Akumu no Joshou","platforms":["macintosh"],"games":["macintosh:quantum-gate-i-akumu-no-joshou"]}
 {"id":"macintosh:quick-time","title":"Quick Time","platforms":["macintosh"],"games":["macintosh:quick-time"]}
 {"id":"macintosh:quicken","title":"Quicken","platforms":["macintosh"],"games":["macintosh:quicken"]}
 {"id":"macintosh:quicken-2","title":"Quicken","platforms":["macintosh"],"games":["macintosh:quicken-2"]}
 {"id":"macintosh:quicktake-for-power-macintosh-install-disk","title":"QuickTake for Power Macintosh Install Disk","platforms":["macintosh"],"games":["macintosh:quicktake-for-power-macintosh-install-disk"]}
 {"id":"macintosh:quicktime","title":"QuickTime","platforms":["macintosh"],"games":["macintosh:quicktime"]}
+{"id":"master-system:quartet","title":"Quartet","developers":["Sega R&D 2"],"platforms":["master-system"],"games":["master-system:quartet"]}
+{"id":"master-system:quest-for-the-shaven-yak-starring-ren-hoek-stimpy","title":"Quest for the Shaven Yak Starring Ren Hoek & Stimpy","developers":["Tec Toy"],"platforms":["master-system"],"games":["master-system:quest-for-the-shaven-yak-starring-ren-hoek-stimpy"]}
+{"id":"mega-cd:quiz-scramble-special","title":"Quiz Scramble Special","platforms":["mega-cd"],"games":["mega-cd:quiz-scramble-special"]}
+{"id":"mega-cd:quiz-tonosama-no-yabou","title":"Quiz Tonosama no Yabou","platforms":["mega-cd"],"games":["mega-cd:quiz-tonosama-no-yabou"]}
+{"id":"mega-drive:quackshot-starring-donald-duck","title":"QuackShot Starring Donald Duck","developers":["Sega CS2"],"platforms":["mega-drive"],"games":["mega-drive:quackshot-starring-donald-duck"]}
+{"id":"mega-drive:quad-challenge","title":"Quad Challenge","developers":["Now Production"],"platforms":["mega-drive"],"games":["mega-drive:quad-challenge"]}
 {"id":"mega-drive:queen-s-reversi","title":"Queen's Reversi","platforms":["mega-drive"],"games":["mega-drive:queen-s-reversi"]}
 {"id":"mega-drive:question-the","title":"Question, The","platforms":["mega-drive"],"games":["mega-drive:question-the"]}
 {"id":"mega-drive:quickfighter-remix","title":"QuickFighter Remix","platforms":["mega-drive"],"games":["mega-drive:quickfighter-remix"]}
 {"id":"mega-drive:quoridor-md","title":"Quoridor MD","platforms":["mega-drive"],"games":["mega-drive:quoridor-md"]}
 {"id":"msx2:quarth","title":"Quarth","platforms":["msx2"],"games":["msx2:quarth"]}
 {"id":"msx2:quinpl","title":"Quinpl","platforms":["msx2"],"games":["msx2:quinpl"]}
+{"id":"msx:q-bert","title":"Q-bert","platforms":["msx"],"games":["msx:q-bert"]}
 {"id":"msx:queen-s-golf","title":"Queen's Golf","platforms":["msx"],"games":["msx:queen-s-golf"]}
+{"id":"n64:quake","title":"Quake","platforms":["n64"],"games":["n64:quake"]}
+{"id":"n64:quake-ii","title":"Quake II","platforms":["n64"],"games":["n64:quake-ii"]}
 {"id":"naviken:quizmin-3000q-quiz-series-vol-1","title":"Quizmin 3000Q - Quiz Series Vol. 1","platforms":["naviken"],"games":["naviken:quizmin-3000q-quiz-series-vol-1"]}
 {"id":"naviken:quizmin-gold-quiz-series-vol-2","title":"Quizmin Gold - Quiz Series Vol. 2","platforms":["naviken"],"games":["naviken:quizmin-gold-quiz-series-vol-2"]}
 {"id":"nds:quiz-hexagon-ii-taikenban","title":"Quiz! Hexagon II - Taikenban","platforms":["nds"],"games":["nds:quiz-hexagon-ii-taikenban"]}
+{"id":"nes:q-bert","title":"Q-bert","platforms":["nes"],"games":["nes:q-bert"]}
+{"id":"nes:q-boy","title":"Q Boy","platforms":["nes"],"games":["nes:q-boy"]}
 {"id":"nes:qi-guo-dazhan","title":"Qi Guo Dazhan","developers":["Shenzhen Nanjing Technology Co., Ltd."],"platforms":["nes"],"games":["nes:qi-guo-dazhan"]}
 {"id":"nes:qi-wang-chinese-chess","title":"Qi Wang - Chinese Chess","developers":["TXC"],"platforms":["nes"],"games":["nes:qi-wang-chinese-chess"]}
 {"id":"nes:qilongzhu-da-maoxian-dragon-ball","title":"Qilongzhu Da Maoxian - Dragon Ball","platforms":["nes"],"games":["nes:qilongzhu-da-maoxian-dragon-ball"]}
 {"id":"nes:qitian-daheng","title":"Qitian Daheng","platforms":["nes"],"games":["nes:qitian-daheng"]}
+{"id":"nes:qix","title":"QIX","platforms":["nes"],"games":["nes:qix"]}
 {"id":"nes:quanhuang-r-1-zui-qiang-gedou-wang","title":"Quanhuang R-1 - Zui Qiang Gedou Wang","platforms":["nes"],"games":["nes:quanhuang-r-1-zui-qiang-gedou-wang"]}
 {"id":"nes:quanhuang-r-2-dashe-sitianwang","title":"Quanhuang R-2 - Dashe Sitianwang","platforms":["nes"],"games":["nes:quanhuang-r-2-dashe-sitianwang"]}
 {"id":"nes:quarter-back-scramble","title":"Quarter Back Scramble","platforms":["nes"],"games":["nes:quarter-back-scramble"]}
+{"id":"nes:quarth","title":"Quarth","developers":["Hwang Jiun-Ming"],"platforms":["nes"],"games":["nes:quarth"]}
 {"id":"nes:quarti","title":"Quarti","platforms":["nes"],"games":["nes:quarti"]}
+{"id":"nes:quattro-adventure","title":"Quattro Adventure","platforms":["nes"],"games":["nes:quattro-adventure"]}
 {"id":"nes:quattro-arcade","title":"Quattro Arcade","platforms":["nes"],"games":["nes:quattro-arcade"]}
 {"id":"nes:quest-ions","title":"Quest-IONS","platforms":["nes"],"games":["nes:quest-ions"]}
 {"id":"nintendo-kiosk:q4-2009","title":"Q4 2009","platforms":["nintendo-kiosk"],"games":["nintendo-kiosk:q4-2009"]}
@@ -253,6 +257,7 @@
 {"id":"pc:q-zone","title":"Q!Zone","platforms":["pc"],"games":["pc:q-zone"]}
 {"id":"pc:q2","title":"Q2","platforms":["pc"],"games":["pc:q2"]}
 {"id":"pc:q2-files-the","title":"Q2 Files, The","platforms":["pc"],"games":["pc:q2-files-the"]}
+{"id":"pc:qad-quintessential-art-of-destruction","title":"QAD - Quintessential Art of Destruction","platforms":["pc"],"games":["pc:qad-quintessential-art-of-destruction"]}
 {"id":"pc:qasir-al-wasat-a-night-in-between-v1-0-manual-pdf-extra","title":"Qasir Al-Wasat A Night in-Between v1.0 Manual.pdf (Extra)","platforms":["pc"],"games":["pc:qasir-al-wasat-a-night-in-between-v1-0-manual-pdf-extra"]}
 {"id":"pc:qasir-al-wasat-a-night-in-between-vr0-mac","title":"Qasir Al-Wasat A Night in-Between vr0 Mac","platforms":["pc"],"games":["pc:qasir-al-wasat-a-night-in-between-vr0-mac"]}
 {"id":"pc:qasir-al-wasat-a-night-in-between-vr0-windows-exe","title":"Qasir Al-Wasat A Night in-Between vr0 Windows.exe","platforms":["pc"],"games":["pc:qasir-al-wasat-a-night-in-between-vr0-windows-exe"]}
@@ -272,6 +277,7 @@
 {"id":"pc:qiannian-zhanzheng","title":"Qiannian Zhanzheng","platforms":["pc"],"games":["pc:qiannian-zhanzheng"]}
 {"id":"pc:qin-das-grab-im-reich-der-mitte","title":"Qin - Das Grab im Reich der Mitte","platforms":["pc"],"games":["pc:qin-das-grab-im-reich-der-mitte"]}
 {"id":"pc:qin-shihuangling-zhi-mi","title":"Qin - Shihuangling Zhi Mi","platforms":["pc"],"games":["pc:qin-shihuangling-zhi-mi"]}
+{"id":"pc:qin-tomb-of-the-middle-kingdom","title":"Qin - Tomb of the Middle Kingdom","platforms":["pc"],"games":["pc:qin-tomb-of-the-middle-kingdom"]}
 {"id":"pc:qitian-dasheng","title":"Qitian Dasheng","platforms":["pc"],"games":["pc:qitian-dasheng"]}
 {"id":"pc:qiu-hun-365-ri-ii","title":"Qiu Hun 365 Ri II","platforms":["pc"],"games":["pc:qiu-hun-365-ri-ii"]}
 {"id":"pc:qixia-wuyi-zhi-baogong-yiyun","title":"Qixia Wuyi Zhi Baogong Yiyun","platforms":["pc"],"games":["pc:qixia-wuyi-zhi-baogong-yiyun"]}
@@ -288,12 +294,15 @@
 {"id":"pc:quaddle-family-mysteries-1-the-the-case-of-the-scarce-scarab-lobby-kitchen","title":"Quaddle Family Mysteries 1, The - The Case of the Scarce Scarab - Lobby & Kitchen","platforms":["pc"],"games":["pc:quaddle-family-mysteries-1-the-the-case-of-the-scarce-scarab-lobby-kitchen"]}
 {"id":"pc:quaddle-family-mysteries-2-the-the-case-of-the-scarce-scarab-garden","title":"Quaddle Family Mysteries 2, The - The Case of the Scarce Scarab - Garden","platforms":["pc"],"games":["pc:quaddle-family-mysteries-2-the-the-case-of-the-scarce-scarab-garden"]}
 {"id":"pc:quaddle-family-mysteries-3-the-the-case-of-the-scarce-scarab-parlor-family-room","title":"Quaddle Family Mysteries 3, The - The Case of the Scarce Scarab - Parlor & Family Room","platforms":["pc"],"games":["pc:quaddle-family-mysteries-3-the-the-case-of-the-scarce-scarab-parlor-family-room"]}
+{"id":"pc:quake","title":"Quake","platforms":["pc"],"games":["pc:quake"]}
+{"id":"pc:quake-2","title":"Quake","platforms":["pc"],"games":["pc:quake-2"]}
 {"id":"pc:quake-4","title":"Quake 4","platforms":["pc"],"games":["pc:quake-4"]}
 {"id":"pc:quake-4-2","title":"Quake 4","platforms":["pc"],"games":["pc:quake-4-2"]}
 {"id":"pc:quake-4-3","title":"Quake 4","platforms":["pc"],"games":["pc:quake-4-3"]}
 {"id":"pc:quake-4-bonus-dvd","title":"Quake 4 - Bonus DVD","platforms":["pc"],"games":["pc:quake-4-bonus-dvd"]}
 {"id":"pc:quake-busters","title":"Quake Busters","platforms":["pc"],"games":["pc:quake-busters"]}
 {"id":"pc:quake-companion-cd-rom","title":"Quake - Companion CD-ROM","platforms":["pc"],"games":["pc:quake-companion-cd-rom"]}
+{"id":"pc:quake-ii","title":"Quake II","platforms":["pc"],"games":["pc:quake-ii"]}
 {"id":"pc:quake-ii-authorized-strategy-guide","title":"Quake II - Authorized Strategy Guide","platforms":["pc"],"games":["pc:quake-ii-authorized-strategy-guide"]}
 {"id":"pc:quake-ii-mission-pack-ground-zero","title":"Quake II Mission Pack - Ground Zero","platforms":["pc"],"games":["pc:quake-ii-mission-pack-ground-zero"]}
 {"id":"pc:quake-ii-mission-pack-the-reckoning","title":"Quake II Mission Pack - The Reckoning","platforms":["pc"],"games":["pc:quake-ii-mission-pack-the-reckoning"]}
@@ -318,6 +327,7 @@
 {"id":"pc:quantum-gate","title":"Quantum Gate","platforms":["pc"],"games":["pc:quantum-gate"]}
 {"id":"pc:quantum-gate-i-akumu-no-joshou","title":"Quantum Gate I - Akumu no Joshou","platforms":["pc"],"games":["pc:quantum-gate-i-akumu-no-joshou"]}
 {"id":"pc:quantum-gate-the-saga-begins","title":"Quantum Gate - The Saga Begins","platforms":["pc"],"games":["pc:quantum-gate-the-saga-begins"]}
+{"id":"pc:quarantine","title":"Quarantine","platforms":["pc"],"games":["pc:quarantine"]}
 {"id":"pc:quarta-profezia-la","title":"Quarta Profezia, La","platforms":["pc"],"games":["pc:quarta-profezia-la"]}
 {"id":"pc:quarter-mile-math-the-level-1","title":"Quarter Mile Math, The - Level 1","platforms":["pc"],"games":["pc:quarter-mile-math-the-level-1"]}
 {"id":"pc:quarterpole","title":"QuarterPole","platforms":["pc"],"games":["pc:quarterpole"]}
@@ -327,6 +337,7 @@
 {"id":"pc:queen-of-heart-99-the","title":"Queen of Heart '99, The","platforms":["pc"],"games":["pc:queen-of-heart-99-the"]}
 {"id":"pc:queen-of-heart-99-the-second-edition","title":"Queen of Heart '99, The - Second Edition","platforms":["pc"],"games":["pc:queen-of-heart-99-the-second-edition"]}
 {"id":"pc:queen-of-the-nile-cleopatra","title":"Queen of the Nile - Cleopatra","platforms":["pc"],"games":["pc:queen-of-the-nile-cleopatra"]}
+{"id":"pc:queen-the-eye","title":"Queen - The Eye","platforms":["pc"],"games":["pc:queen-the-eye"]}
 {"id":"pc:queensryche-s-big-log","title":"Queensryche's Big Log","platforms":["pc"],"games":["pc:queensryche-s-big-log"]}
 {"id":"pc:queensryche-s-promised-land","title":"Queensryche's Promised Land","platforms":["pc"],"games":["pc:queensryche-s-promised-land"]}
 {"id":"pc:queima-de-arquivo","title":"Queima de Arquivo","platforms":["pc"],"games":["pc:queima-de-arquivo"]}
@@ -335,6 +346,7 @@
 {"id":"pc:quest-for-fame","title":"Quest for Fame","platforms":["pc"],"games":["pc:quest-for-fame"]}
 {"id":"pc:quest-for-glory-anthology","title":"Quest for Glory Anthology","platforms":["pc"],"games":["pc:quest-for-glory-anthology"]}
 {"id":"pc:quest-for-glory-collection-series","title":"Quest for Glory - Collection Series","platforms":["pc"],"games":["pc:quest-for-glory-collection-series"]}
+{"id":"pc:quest-for-glory-shadows-of-darkness","title":"Quest for Glory - Shadows of Darkness","platforms":["pc"],"games":["pc:quest-for-glory-shadows-of-darkness"]}
 {"id":"pc:quest-for-glory-v-drachenfeuer","title":"Quest for Glory V - Drachenfeuer","platforms":["pc"],"games":["pc:quest-for-glory-v-drachenfeuer"]}
 {"id":"pc:quest-for-glory-v-dragon-fire","title":"Quest for Glory V - Dragon Fire","platforms":["pc"],"games":["pc:quest-for-glory-v-dragon-fire"]}
 {"id":"pc:quest-for-infamy","title":"Quest for Infamy","platforms":["pc"],"games":["pc:quest-for-infamy"]}
@@ -362,6 +374,7 @@
 {"id":"pc:quick-slick-deadly-exe","title":"Quick Slick Deadly.exe","platforms":["pc"],"games":["pc:quick-slick-deadly-exe"]}
 {"id":"pc:quick-slick-deadly-in-depth-guide-pdf-extra","title":"Quick Slick Deadly In Depth Guide.pdf (Extra)","platforms":["pc"],"games":["pc:quick-slick-deadly-in-depth-guide-pdf-extra"]}
 {"id":"pc:quiet-weekend-in-capri-a","title":"Quiet Weekend in Capri, A","platforms":["pc"],"games":["pc:quiet-weekend-in-capri-a"]}
+{"id":"pc:quik-the-thunder-rabbit","title":"Quik the Thunder Rabbit","platforms":["pc"],"games":["pc:quik-the-thunder-rabbit"]}
 {"id":"pc:quivering-the","title":"Quivering, The","platforms":["pc"],"games":["pc:quivering-the"]}
 {"id":"pc:quiz-academy","title":"Quiz Academy","platforms":["pc"],"games":["pc:quiz-academy"]}
 {"id":"pc:quiz-life","title":"Quiz Life","platforms":["pc"],"games":["pc:quiz-life"]}
@@ -397,7 +410,9 @@
 {"id":"ps1:quaddle-family-mysteries-the-1-the-case-of-the-scarce-scarab-lobby-kitchen","title":"Quaddle Family Mysteries, The 1 - The Case of the Scarce Scarab - Lobby & Kitchen","platforms":["ps1"],"games":["ps1:quaddle-family-mysteries-the-1-the-case-of-the-scarce-scarab-lobby-kitchen"]}
 {"id":"ps1:quaddle-family-mysteries-the-2-the-case-of-the-scarce-scarab-garden","title":"Quaddle Family Mysteries, The 2 - The Case of the Scarce Scarab - Garden","platforms":["ps1"],"games":["ps1:quaddle-family-mysteries-the-2-the-case-of-the-scarce-scarab-garden"]}
 {"id":"ps1:quaddle-family-mysteries-the-3-the-case-of-the-scarce-scarab-parlor-family-room","title":"Quaddle Family Mysteries, The 3 - The Case of the Scarce Scarab - Parlor & Family Room","platforms":["ps1"],"games":["ps1:quaddle-family-mysteries-the-3-the-case-of-the-scarce-scarab-parlor-family-room"]}
+{"id":"ps1:quake-ii","title":"Quake II","platforms":["ps1"],"games":["ps1:quake-ii"]}
 {"id":"ps1:quantum-gate-i-akumu-no-joshou","title":"Quantum Gate I - Akumu no Joshou","platforms":["ps1"],"games":["ps1:quantum-gate-i-akumu-no-joshou"]}
+{"id":"ps1:queen-s-road","title":"Queen's Road","platforms":["ps1"],"games":["ps1:queen-s-road"]}
 {"id":"ps1:quest-for-fame-be-a-virtual-rock-legend","title":"Quest for Fame - Be a Virtual Rock Legend","platforms":["ps1"],"games":["ps1:quest-for-fame-be-a-virtual-rock-legend"]}
 {"id":"ps1:qui-veut-gagner-des-millions-junior","title":"Qui veut gagner des millions Junior","platforms":["ps1"],"games":["ps1:qui-veut-gagner-des-millions-junior"]}
 {"id":"ps1:qui-veut-gagner-des-millions-seconde-edition","title":"Qui veut gagner des millions Seconde edition","platforms":["ps1"],"games":["ps1:qui-veut-gagner-des-millions-seconde-edition"]}
@@ -405,11 +420,15 @@
 {"id":"ps1:quiz-chara-oke-don-toei-tokusatsu-hero-part-2","title":"Quiz Chara-Oke Don! Toei Tokusatsu Hero Part 2","platforms":["ps1"],"games":["ps1:quiz-chara-oke-don-toei-tokusatsu-hero-part-2"]}
 {"id":"ps1:quiz-darake-no-jinsei-game-un-to-atama-de-daifugou","title":"Quiz Darake no Jinsei Game - Un to Atama de Daifugou!","platforms":["ps1"],"games":["ps1:quiz-darake-no-jinsei-game-un-to-atama-de-daifugou"]}
 {"id":"ps1:quiz-millionaire-waku-waku-party","title":"Quiz$Millionaire - Waku Waku Party","platforms":["ps1"],"games":["ps1:quiz-millionaire-waku-waku-party"]}
+{"id":"ps1:quiz-nanairo-dreams-nijiiro-chou-no-kiseki","title":"Quiz Nanairo Dreams - Nijiiro-chou no Kiseki","platforms":["ps1"],"games":["ps1:quiz-nanairo-dreams-nijiiro-chou-no-kiseki"]}
 {"id":"ps1:quiz-nanairo-dreams-nijiiro-machi-no-kiseki","title":"Quiz Nanairo Dreams - Nijiiro Machi no Kiseki","platforms":["ps1"],"games":["ps1:quiz-nanairo-dreams-nijiiro-machi-no-kiseki"]}
+{"id":"ps1:quiz-show","title":"Quiz Show","platforms":["ps1"],"games":["ps1:quiz-show"]}
 {"id":"ps1:quovadis-iverkurtz-sen-eki","title":"QuoVadis - Iverkurtz Sen'eki","platforms":["ps1"],"games":["ps1:quovadis-iverkurtz-sen-eki"]}
+{"id":"ps2:q-ball-billiards-master","title":"Q-Ball - Billiards Master","platforms":["ps2"],"games":["ps2:q-ball-billiards-master"]}
 {"id":"ps2:qcast-tuner-digital-media-player-software-for-playstation-2","title":"QCast Tuner - Digital Media Player Software for PlayStation 2","platforms":["ps2"],"games":["ps2:qcast-tuner-digital-media-player-software-for-playstation-2"]}
 {"id":"ps2:quartett-the-stage-of-love","title":"Quartett! The Stage of Love","platforms":["ps2"],"games":["ps2:quartett-the-stage-of-love"]}
 {"id":"ps2:quartett-the-stage-of-love-2","title":"Quartett! The Stage of Love","platforms":["ps2"],"games":["ps2:quartett-the-stage-of-love-2"]}
+{"id":"ps2:que-ancient-leaf-no-yousei","title":"Que - Ancient Leaf no Yousei","platforms":["ps2"],"games":["ps2:que-ancient-leaf-no-yousei"]}
 {"id":"ps2:que-pasa-neng-el-videojuego","title":"Que Pasa Neng! El Videojuego","platforms":["ps2"],"games":["ps2:que-pasa-neng-el-videojuego"]}
 {"id":"ps2:quest-for-aladdin-s-treasure-the","title":"Quest for Aladdin's Treasure, The","platforms":["ps2"],"games":["ps2:quest-for-aladdin-s-treasure-the"]}
 {"id":"ps2:quest-for-sleeping-beauty","title":"Quest for Sleeping Beauty","platforms":["ps2"],"games":["ps2:quest-for-sleeping-beauty"]}
@@ -417,6 +436,7 @@
 {"id":"ps2:quilt-anata-to-tsumugu-yume-to-koi-no-dress","title":"Quilt - Anata to Tsumugu Yume to Koi no Dress","platforms":["ps2"],"games":["ps2:quilt-anata-to-tsumugu-yume-to-koi-no-dress"]}
 {"id":"ps2:quiz-variety-suku-suku-inufuku","title":"Quiz & Variety - Suku Suku Inufuku","platforms":["ps2"],"games":["ps2:quiz-variety-suku-suku-inufuku"]}
 {"id":"ps2:quiz-variety-suku-suku-inufuku-2-motto-suku-suku","title":"Quiz & Variety - Suku Suku Inufuku 2 - Motto Suku Suku","platforms":["ps2"],"games":["ps2:quiz-variety-suku-suku-inufuku-2-motto-suku-suku"]}
+{"id":"ps3:quantum-theory","title":"Quantum Theory","platforms":["ps3"],"games":["ps3:quantum-theory"]}
 {"id":"ps3:queen-a-kind-of-magic","title":"Queen - A Kind Of Magic","platforms":["ps3"],"games":["ps3:queen-a-kind-of-magic"]}
 {"id":"ps3:queen-another-one-bites-the-dust","title":"Queen - Another One Bites The Dust","platforms":["ps3"],"games":["ps3:queen-another-one-bites-the-dust"]}
 {"id":"ps3:queen-breakthru","title":"Queen - Breakthru","platforms":["ps3"],"games":["ps3:queen-breakthru"]}
@@ -431,16 +451,26 @@
 {"id":"ps3:queen-we-will-rock-you","title":"Queen - We Will Rock You","platforms":["ps3"],"games":["ps3:queen-we-will-rock-you"]}
 {"id":"ps3:queen-who-wants-to-live-forever","title":"Queen - Who Wants To Live Forever","platforms":["ps3"],"games":["ps3:queen-who-wants-to-live-forever"]}
 {"id":"ps3:quiet-riot-cum-on-feel-the-noize","title":"Quiet Riot - Cum On Feel The Noize","platforms":["ps3"],"games":["ps3:quiet-riot-cum-on-feel-the-noize"]}
+{"id":"ps4:q-u-b-e-10th-anniversary","title":"Q.U.B.E. 10th Anniversary","platforms":["ps4"],"games":["ps4:q-u-b-e-10th-anniversary"]}
+{"id":"ps4:quake","title":"Quake","platforms":["ps4"],"games":["ps4:quake"]}
 {"id":"ps4:quake-ii","title":"Quake II","platforms":["ps4"],"games":["ps4:quake-ii"]}
 {"id":"ps4:quake-ii-2","title":"Quake II","platforms":["ps4"],"games":["ps4:quake-ii-2"]}
 {"id":"ps4:quake-ii-3","title":"Quake II","platforms":["ps4"],"games":["ps4:quake-ii-3"]}
 {"id":"ps4:quanmin-golf-vr","title":"Quanmin Golf VR","platforms":["ps4"],"games":["ps4:quanmin-golf-vr"]}
+{"id":"ps4:quarry-the","title":"Quarry, The","platforms":["ps4"],"games":["ps4:quarry-the"]}
+{"id":"ps4:quarry-the-2","title":"Quarry, The","platforms":["ps4"],"games":["ps4:quarry-the-2"]}
+{"id":"ps4:quarry-the-3","title":"Quarry, The","platforms":["ps4"],"games":["ps4:quarry-the-3"]}
 {"id":"ps4:quarry-the-50s-throwback-character-outfits","title":"Quarry, The - '50s Throwback Character Outfits","platforms":["ps4"],"games":["ps4:quarry-the-50s-throwback-character-outfits"]}
 {"id":"ps4:quarry-the-deluxe-bonus-content-pack","title":"Quarry, The - Deluxe Bonus Content Pack","platforms":["ps4"],"games":["ps4:quarry-the-deluxe-bonus-content-pack"]}
 {"id":"ps4:quarry-the-horror-history-visual-filter-pack","title":"Quarry, The - Horror History Visual Filter Pack","platforms":["ps4"],"games":["ps4:quarry-the-horror-history-visual-filter-pack"]}
+{"id":"ps4:quest-hunter","title":"Quest Hunter","platforms":["ps4"],"games":["ps4:quest-hunter"]}
 {"id":"ps4:quest-hunter-strangewood","title":"Quest Hunter - Strangewood","platforms":["ps4"],"games":["ps4:quest-hunter-strangewood"]}
 {"id":"ps4:quivr","title":"QuiVR","platforms":["ps4"],"games":["ps4:quivr"]}
 {"id":"ps5:quake-ii","title":"Quake II","platforms":["ps5"],"games":["ps5:quake-ii"]}
+{"id":"ps5:quantum-error","title":"Quantum Error","platforms":["ps5"],"games":["ps5:quantum-error"]}
+{"id":"ps5:quiet-place-a-the-road-ahead","title":"Quiet Place, A - The Road Ahead","platforms":["ps5"],"games":["ps5:quiet-place-a-the-road-ahead"]}
+{"id":"psp:qix","title":"Qix++","platforms":["psp"],"games":["psp:qix"]}
+{"id":"psp:qix-2","title":"Qix++","platforms":["psp"],"games":["psp:qix-2"]}
 {"id":"psp:qruton","title":"Qruton","platforms":["psp"],"games":["psp:qruton"]}
 {"id":"psp:qruton-2","title":"Qruton","platforms":["psp"],"games":["psp:qruton-2"]}
 {"id":"psp:qruton-3","title":"Qruton","platforms":["psp"],"games":["psp:qruton-3"]}
@@ -448,6 +478,10 @@
 {"id":"psp:quake-2","title":"Quake 2","platforms":["psp"],"games":["psp:quake-2"]}
 {"id":"psp:quantum-of-solace","title":"Quantum of Solace","platforms":["psp"],"games":["psp:quantum-of-solace"]}
 {"id":"psp:quatrieme-dimension-la","title":"Quatrieme Dimension, La","platforms":["psp"],"games":["psp:quatrieme-dimension-la"]}
+{"id":"psp:queen-s-blade-spiral-chaos","title":"Queen's Blade - Spiral Chaos","platforms":["psp"],"games":["psp:queen-s-blade-spiral-chaos"]}
+{"id":"psp:queen-s-blade-spiral-chaos-2","title":"Queen's Blade - Spiral Chaos","platforms":["psp"],"games":["psp:queen-s-blade-spiral-chaos-2"]}
+{"id":"psp:queen-s-gate-spiral-chaos","title":"Queen's Gate - Spiral Chaos","platforms":["psp"],"games":["psp:queen-s-gate-spiral-chaos"]}
+{"id":"psp:queen-s-gate-spiral-chaos-2","title":"Queen's Gate - Spiral Chaos","platforms":["psp"],"games":["psp:queen-s-gate-spiral-chaos-2"]}
 {"id":"psp:queen-s-gate-spiral-chaos-additional-costume-cute","title":"Queen's Gate - Spiral Chaos - Additional Costume - Cute","platforms":["psp"],"games":["psp:queen-s-gate-spiral-chaos-additional-costume-cute"]}
 {"id":"psp:queen-s-gate-spiral-chaos-additional-costume-nanael","title":"Queen's Gate - Spiral Chaos - Additional Costume - Nanael","platforms":["psp"],"games":["psp:queen-s-gate-spiral-chaos-additional-costume-nanael"]}
 {"id":"psp:queen-s-gate-spiral-chaos-additional-costume-reina","title":"Queen's Gate - Spiral Chaos - Additional Costume - Reina","platforms":["psp"],"games":["psp:queen-s-gate-spiral-chaos-additional-costume-reina"]}
@@ -458,9 +492,13 @@
 {"id":"psp:quiz-animania-3","title":"Quiz Animania","platforms":["psp"],"games":["psp:quiz-animania-3"]}
 {"id":"psp:quiz-kidou-senshi-gundam-toi-senshi-deluxe","title":"Quiz Kidou Senshi Gundam Toi Senshi Deluxe","platforms":["psp"],"games":["psp:quiz-kidou-senshi-gundam-toi-senshi-deluxe"]}
 {"id":"psp:quiz-kidou-senshi-gundam-toisenshi-dx","title":"Quiz Kidou Senshi Gundam - Toisenshi DX","platforms":["psp"],"games":["psp:quiz-kidou-senshi-gundam-toisenshi-dx"]}
+{"id":"saturn:quake","title":"Quake","platforms":["saturn"],"games":["saturn:quake"]}
 {"id":"saturn:quantum-gate-i-akumu-no-joshou","title":"Quantum Gate I - Akumu no Joshou","platforms":["saturn"],"games":["saturn:quantum-gate-i-akumu-no-joshou"]}
 {"id":"saturn:quarterback-attack","title":"Quarterback Attack","platforms":["saturn"],"games":["saturn:quarterback-attack"]}
+{"id":"saturn:quiz-nanairo-dreams-nijiiro-chou-no-kiseki","title":"Quiz Nanairo Dreams - Nijiiro-chou no Kiseki","platforms":["saturn"],"games":["saturn:quiz-nanairo-dreams-nijiiro-chou-no-kiseki"]}
+{"id":"saturn:quovadis","title":"QuoVadis","platforms":["saturn"],"games":["saturn:quovadis"]}
 {"id":"saturn:quovadis-2-wakusei-kyoushuu-ovan-rei","title":"QuoVadis 2 - Wakusei Kyoushuu Ovan Rei","platforms":["saturn"],"games":["saturn:quovadis-2-wakusei-kyoushuu-ovan-rei"]}
+{"id":"snes:q-bert-3","title":"Q-bert 3","developers":["Realtime Associates"],"platforms":["snes"],"games":["snes:q-bert-3"]}
 {"id":"snes:quik-the-thunder-rabbit","title":"Quik the Thunder Rabbit","developers":["Stywox"],"platforms":["snes"],"games":["snes:quik-the-thunder-rabbit"]}
 {"id":"snes:qwak","title":"Qwak","platforms":["snes"],"games":["snes:qwak"]}
 {"id":"sourcecode-various:q-cubed","title":"Q-Cubed","platforms":["sourcecode-various"],"games":["sourcecode-various:q-cubed"]}
@@ -475,6 +513,7 @@
 {"id":"video-cd:quigley-down-under","title":"Quigley Down Under","platforms":["video-cd"],"games":["video-cd:quigley-down-under"]}
 {"id":"video-cd:quijote-el","title":"Quijote, El","platforms":["video-cd"],"games":["video-cd:quijote-el"]}
 {"id":"wii:questions-pour-un-champion-le-jeu-officiel","title":"Questions pour un Champion - Le Jeu Officiel","platforms":["wii"],"games":["wii:questions-pour-un-champion-le-jeu-officiel"]}
+{"id":"wii:quiz-party","title":"Quiz Party","platforms":["wii"],"games":["wii:quiz-party"]}
 {"id":"xbox-360:qbtron-3d","title":"QbTron 3D","platforms":["xbox-360"],"games":["xbox-360:qbtron-3d"]}
 {"id":"xbox-360:qiuzhi-huiyi-7-da-gougou-de-jiyi","title":"Qiuzhi Huiyi 7 - Da Gougou de Jiyi","platforms":["xbox-360"],"games":["xbox-360:qiuzhi-huiyi-7-da-gougou-de-jiyi"]}
 {"id":"xbox-360:qix","title":"Qix++","platforms":["xbox-360"],"games":["xbox-360:qix"]}
@@ -486,18 +525,24 @@
 {"id":"xbox-360:quad-force","title":"Quad Force","platforms":["xbox-360"],"games":["xbox-360:quad-force"]}
 {"id":"xbox-360:quadsmash","title":"QuadSmash","platforms":["xbox-360"],"games":["xbox-360:quadsmash"]}
 {"id":"xbox-360:quadtrix","title":"QuadTrix","platforms":["xbox-360"],"games":["xbox-360:quadtrix"]}
+{"id":"xbox-360:quake-4","title":"Quake 4","platforms":["xbox-360"],"games":["xbox-360:quake-4"]}
 {"id":"xbox-360:quake-4-bonus-disc","title":"Quake 4 - Bonus Disc","platforms":["xbox-360"],"games":["xbox-360:quake-4-bonus-disc"]}
+{"id":"xbox-360:quake-arena-arcade","title":"Quake Arena Arcade","platforms":["xbox-360"],"games":["xbox-360:quake-arena-arcade"]}
+{"id":"xbox-360:quantum-conundrum","title":"Quantum Conundrum","platforms":["xbox-360"],"games":["xbox-360:quantum-conundrum"]}
+{"id":"xbox-360:quantum-conundrum-2","title":"Quantum Conundrum","platforms":["xbox-360"],"games":["xbox-360:quantum-conundrum-2"]}
 {"id":"xbox-360:quantum-conundrum-ike-aramba","title":"Quantum Conundrum - IKE-Aramba!","platforms":["xbox-360"],"games":["xbox-360:quantum-conundrum-ike-aramba"]}
 {"id":"xbox-360:quantum-conundrum-the-desmond-debacle","title":"Quantum Conundrum - The Desmond Debacle","platforms":["xbox-360"],"games":["xbox-360:quantum-conundrum-the-desmond-debacle"]}
 {"id":"xbox-360:quantum-ninja","title":"Quantum Ninja","platforms":["xbox-360"],"games":["xbox-360:quantum-ninja"]}
 {"id":"xbox-360:quantum-of-solace-the-game","title":"Quantum of Solace - The Game","platforms":["xbox-360"],"games":["xbox-360:quantum-of-solace-the-game"]}
 {"id":"xbox-360:quantum-of-solace-the-game-2","title":"Quantum of Solace - The Game","platforms":["xbox-360"],"games":["xbox-360:quantum-of-solace-the-game-2"]}
 {"id":"xbox-360:quantum-of-solace-the-game-3","title":"Quantum of Solace - The Game","platforms":["xbox-360"],"games":["xbox-360:quantum-of-solace-the-game-3"]}
+{"id":"xbox-360:quantum-theory","title":"Quantum Theory","platforms":["xbox-360"],"games":["xbox-360:quantum-theory"]}
 {"id":"xbox-360:quarantine","title":"Quarantine","platforms":["xbox-360"],"games":["xbox-360:quarantine"]}
 {"id":"xbox-360:quarantined","title":"Quarantined","platforms":["xbox-360"],"games":["xbox-360:quarantined"]}
 {"id":"xbox-360:quarrel","title":"Quarrel!","platforms":["xbox-360"],"games":["xbox-360:quarrel"]}
 {"id":"xbox-360:quarry","title":"Quarry","platforms":["xbox-360"],"games":["xbox-360:quarry"]}
 {"id":"xbox-360:quarx","title":"Quarx","platforms":["xbox-360"],"games":["xbox-360:quarx"]}
+{"id":"xbox-360:qubed","title":"Qubed","platforms":["xbox-360"],"games":["xbox-360:qubed"]}
 {"id":"xbox-360:quest-for-freshness-the","title":"Quest for Freshness, The","platforms":["xbox-360"],"games":["xbox-360:quest-for-freshness-the"]}
 {"id":"xbox-360:quick-pirate","title":"Quick Pirate","platforms":["xbox-360"],"games":["xbox-360:quick-pirate"]}
 {"id":"xbox-360:quickball","title":"Quickball","platforms":["xbox-360"],"games":["xbox-360:quickball"]}
@@ -511,12 +556,14 @@
 {"id":"xbox-one:quackquackgames-cd-run-1-8-2-0-neutral-3rp0s6khv2x5e","title":"QuackQuackGames.CD-RUN_1.8.2.0_neutral__3rp0s6khv2x5e","platforms":["xbox-one"],"games":["xbox-one:quackquackgames-cd-run-1-8-2-0-neutral-3rp0s6khv2x5e"]}
 {"id":"xbox-one:quadrodelta-pixelpiracy-1-0-0-8-neutral-s63dw82q10vf4","title":"QuadroDelta.PixelPiracy_1.0.0.8_neutral__s63dw82q10vf4","platforms":["xbox-one"],"games":["xbox-one:quadrodelta-pixelpiracy-1-0-0-8-neutral-s63dw82q10vf4"]}
 {"id":"xbox-one:quanticpinball-1-0-0-4-x64-ccwzgd8grvnwc","title":"QuanticPinball_1.0.0.4_x64__ccwzgd8grvnwc","platforms":["xbox-one"],"games":["xbox-one:quanticpinball-1-0-0-4-x64-ccwzgd8grvnwc"]}
+{"id":"xbox-one:quantum-break","title":"Quantum Break","platforms":["xbox-one"],"games":["xbox-one:quantum-break"]}
 {"id":"xbox-one:quantumbreak-1-0-0-29-x64-n8p1nce9y4t28","title":"QuantumBreak_1.0.0.29_x64__n8p1nce9y4t28","platforms":["xbox-one"],"games":["xbox-one:quantumbreak-1-0-0-29-x64-n8p1nce9y4t28"]}
 {"id":"xbox-one:quantumbreak-1-0-0-34-x64-n8p1nce9y4t28","title":"QuantumBreak_1.0.0.34_x64__n8p1nce9y4t28","platforms":["xbox-one"],"games":["xbox-one:quantumbreak-1-0-0-34-x64-n8p1nce9y4t28"]}
 {"id":"xbox-one:quantumbreak-1-0-0-44-x64-n8p1nce9y4t28","title":"QuantumBreak_1.0.0.44_x64__n8p1nce9y4t28","platforms":["xbox-one"],"games":["xbox-one:quantumbreak-1-0-0-44-x64-n8p1nce9y4t28"]}
 {"id":"xbox-one:quantumbreak-1-0-0-46-x64-n8p1nce9y4t28","title":"QuantumBreak_1.0.0.46_x64__n8p1nce9y4t28","platforms":["xbox-one"],"games":["xbox-one:quantumbreak-1-0-0-46-x64-n8p1nce9y4t28"]}
 {"id":"xbox-one:quantumbreak-dlc-1-0-0-0-neutral-n8p1nce9y4t28","title":"QuantumBreak.DLC_1.0.0.0_neutral__n8p1nce9y4t28","platforms":["xbox-one"],"games":["xbox-one:quantumbreak-dlc-1-0-0-0-neutral-n8p1nce9y4t28"]}
 {"id":"xbox-one:quantumbreak-dlc-1-0-0-1-neutral-n8p1nce9y4t28","title":"QuantumBreak.DLC_1.0.0.1_neutral__n8p1nce9y4t28","platforms":["xbox-one"],"games":["xbox-one:quantumbreak-dlc-1-0-0-1-neutral-n8p1nce9y4t28"]}
+{"id":"xbox-one:quarry-the","title":"Quarry, The","platforms":["xbox-one"],"games":["xbox-one:quarry-the"]}
 {"id":"xbox-one:qubegame-1-0-0-5-neutral-4kmja8trdgc86","title":"QUBEGame_1.0.0.5_neutral__4kmja8trdgc86","platforms":["xbox-one"],"games":["xbox-one:qubegame-1-0-0-5-neutral-4kmja8trdgc86"]}
 {"id":"xbox-one:qubitsquest-na-pdp-1-0-0-4-neutral-749v4whvpf35w","title":"QubitsQuest.NA.PDP_1.0.0.4_neutral__749v4whvpf35w","platforms":["xbox-one"],"games":["xbox-one:qubitsquest-na-pdp-1-0-0-4-neutral-749v4whvpf35w"]}
 {"id":"xbox-one:qubyteinteractive-99vidas-1-0-0-5-neutral-vybm8aftex9wy","title":"QUByteInteractive.99Vidas_1.0.0.5_neutral__vybm8aftex9wy","platforms":["xbox-one"],"games":["xbox-one:qubyteinteractive-99vidas-1-0-0-5-neutral-vybm8aftex9wy"]}
@@ -527,6 +574,9 @@
 {"id":"xbox-one:quiplash-1-0-0-4-x64-game-0rapx9tb0njd4","title":"Quiplash_1.0.0.4_x64_Game_0rapx9tb0njd4","platforms":["xbox-one"],"games":["xbox-one:quiplash-1-0-0-4-x64-game-0rapx9tb0njd4"]}
 {"id":"xbox-one:quiplash2international-1-1-0-1-x64-game-0rapx9tb0njd4","title":"Quiplash2International_1.1.0.1_x64_Game_0rapx9tb0njd4","platforms":["xbox-one"],"games":["xbox-one:quiplash2international-1-1-0-1-x64-game-0rapx9tb0njd4"]}
 {"id":"xbox-one:quotioriwiththepo534e07dc-dlc6-18-1128-1515-1810-neutral-7cn57wbjj1ka0","title":"quotIoriwiththePo534E07DC-DLC6_18.1128.1515.1810_neutral__7cn57wbjj1ka0","platforms":["xbox-one"],"games":["xbox-one:quotioriwiththepo534e07dc-dlc6-18-1128-1515-1810-neutral-7cn57wbjj1ka0"]}
+{"id":"xbox-series:quarry-the","title":"Quarry, The","platforms":["xbox-series"],"games":["xbox-series:quarry-the"]}
+{"id":"xbox:quantum-redshift","title":"Quantum Redshift","platforms":["xbox"],"games":["xbox:quantum-redshift"]}
 {"id":"zeebo:quake","title":"Quake","platforms":["zeebo"],"games":["zeebo:quake"]}
 {"id":"zeebo:quake-ii","title":"Quake II","platforms":["zeebo"],"games":["zeebo:quake-ii"]}
 {"id":"zx-spectrum:question-of-scruples-a-the-computer-edition","title":"Question of Scruples, A - The Computer Edition","platforms":["zx-spectrum"],"games":["zx-spectrum:question-of-scruples-a-the-computer-edition"]}
+{"id":"zx-spectrum:question-of-sport-a","title":"Question of Sport, A","platforms":["zx-spectrum"],"games":["zx-spectrum:question-of-sport-a"]}

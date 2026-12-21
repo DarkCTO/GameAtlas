@@ -1,3 +1,4 @@
+{"id":"3do:zhadnost-the-people-s-party","title":"Zhadnost - The People's Party","platforms":["3do"],"games":["3do:zhadnost-the-people-s-party"]}
 {"id":"3ds:z4d72slrf5gx0cer","title":"z4d72slRF5GX0cEr","platforms":["3ds"],"games":["3ds:z4d72slrf5gx0cer"]}
 {"id":"3ds:zbljpj2pxcfejyji","title":"zBlJpj2pXcFeJYJI","platforms":["3ds"],"games":["3ds:zbljpj2pxcfejyji"]}
 {"id":"3ds:zelda-ii-the-adventure-of-link","title":"Zelda II - The Adventure of Link","platforms":["3ds"],"games":["3ds:zelda-ii-the-adventure-of-link"]}
@@ -21,173 +22,62 @@
 {"id":"3ds:zelda-no-densetsu-triforce-3-juushi-4","title":"Zelda no Densetsu - Triforce 3-Juushi","platforms":["3ds"],"games":["3ds:zelda-no-densetsu-triforce-3-juushi-4"]}
 {"id":"3ds:zen-pinball-3d","title":"Zen Pinball 3D","platforms":["3ds"],"games":["3ds:zen-pinball-3d"]}
 {"id":"3ds:zen-pinball-3d-2","title":"Zen Pinball 3D","platforms":["3ds"],"games":["3ds:zen-pinball-3d-2"]}
+{"id":"3ds:zero-escape-virtue-s-last-reward","title":"Zero Escape - Virtue's Last Reward","platforms":["3ds"],"games":["3ds:zero-escape-virtue-s-last-reward"]}
+{"id":"3ds:zero-escape-virtue-s-last-reward-2","title":"Zero Escape - Virtue's Last Reward","platforms":["3ds"],"games":["3ds:zero-escape-virtue-s-last-reward-2"]}
+{"id":"3ds:zero-escape-zero-time-dilemma","title":"Zero Escape - Zero Time Dilemma","platforms":["3ds"],"games":["3ds:zero-escape-zero-time-dilemma"]}
 {"id":"3ds:zombie-incident","title":"Zombie Incident","platforms":["3ds"],"games":["3ds:zombie-incident"]}
 {"id":"3ds:zombie-panic-in-wonderland-dx","title":"Zombie Panic in Wonderland DX","platforms":["3ds"],"games":["3ds:zombie-panic-in-wonderland-dx"]}
 {"id":"3ds:zombie-slayer-diox","title":"Zombie Slayer Diox","platforms":["3ds"],"games":["3ds:zombie-slayer-diox"]}
 {"id":"3ds:zoo-keeper-3d","title":"Zoo Keeper 3D","platforms":["3ds"],"games":["3ds:zoo-keeper-3d"]}
+{"id":"3ds:zoo-resort-3d","title":"Zoo Resort 3D","platforms":["3ds"],"games":["3ds:zoo-resort-3d"]}
 {"id":"3ds:ztwtvqjkmge2llod","title":"ZtwtVqJkmGE2LloD","platforms":["3ds"],"games":["3ds:ztwtvqjkmge2llod"]}
 {"id":"3ds:zvgsm4korxpkknpt","title":"zvGSM4kOrXpkKnpT","platforms":["3ds"],"games":["3ds:zvgsm4korxpkknpt"]}
 {"id":"3ds:zyuden-sentai-kyouryuger-game-de-gaburincho","title":"Zyuden Sentai Kyouryuger - Game de Gaburincho!!","platforms":["3ds"],"games":["3ds:zyuden-sentai-kyouryuger-game-de-gaburincho"]}
 {"id":"3ds:zyxdcw9jgdi9rjaz","title":"zyXdCW9jGdi9rjaz","platforms":["3ds"],"games":["3ds:zyxdcw9jgdi9rjaz"]}
-{"id":"Q90999","wikidata":"Q90999","title":"Zombi","title_ja":"ゾンビ","date":"1986-01-01","developers":["Ubisoft"],"publishers":["Ubisoft"],"genres":["action-adventure game","survival horror","zombie video game"],"igdb":"zombi","mobygames":"23238","wikidata_platforms":["Q100047","Q170434","Q23882","Q478829","Q627302","Q99775"],"platforms":["amiga","pc"],"games":["amiga:zombi","pc:zombi"]}
-{"id":"Q91247","wikidata":"Q91247","title":"Zaxxon","title_ja":"ザクソン","date":"1982-01-01","developers":["Ikegami Tsushinki","Sega"],"publishers":["Sega"],"genres":["shoot 'em up"],"series":["Zaxxon"],"igdb":"zaxxon","mobygames":"411","wikidata_platforms":["Q100047","Q1046862","Q1061441","Q1136956","Q1411846","Q170434","Q192851","Q206261","Q23882","Q3017175","Q743222","Q853547","Q99775"],"platforms":["atari-2600","atari-5200","c64","colecovision","intellivision","msx","sg-1000"],"games":["atari-2600:zaxxon","atari-5200:zaxxon","c64:zaxxon","c64:zaxxon-2","c64:zaxxon-3","c64:zaxxon-4","colecovision:zaxxon","intellivision:zaxxon","msx:zaxxon","sg-1000:zaxxon"]}
-{"id":"Q136597","wikidata":"Q136597","title":"Z","date":"1996-07-31","developers":["The Bitmap Brothers"],"publishers":["Virgin Interactive"],"genres":["real-time strategy"],"igdb":"z","mobygames":"346","wikidata_platforms":["Q10677","Q1406","Q14116","Q170434","Q200912","Q48493","Q94"],"platforms":["pc","ps1","saturn"],"games":["pc:z","ps1:z","ps1:z-2","saturn:z"]}
-{"id":"Q144559","wikidata":"Q144559","title":"Zak McKracken and the Alien Mindbenders","title_ja":"ザックマックラッケン","date":"1988-10-01","developers":["Lucasfilm Games"],"publishers":["Lucasfilm Games"],"genres":["adventure video game","science fiction video game"],"igdb":"zak-mckracken-and-the-alien-mindbenders","mobygames":"305","wikidata_platforms":["Q100047","Q1406","Q14116","Q170434","Q627302","Q99775"],"platforms":["amiga","c64"],"games":["amiga:zak-mckracken-and-the-alien-mindbenders","amiga:zak-mckracken-and-the-alien-mindbenders-2","amiga:zak-mckracken-and-the-alien-mindbenders-3","c64:zak-mckracken-and-the-alien-mindbenders"]}
-{"id":"Q187339","wikidata":"Q187339","title":"Zelda II: The Adventure of Link","title_ja":"ゼルダII リンクの冒険","date":"1987-01-14","developers":["Nintendo Entertainment Analysis & Development"],"publishers":["Nintendo"],"genres":["action role-playing game","role-playing video game"],"series":["The Legend of Zelda"],"igdb":"zelda-ii-the-adventure-of-link","mobygames":"7296","retroachievements":"1453","wikidata_platforms":["Q135321","Q172742","Q188642","Q56942"],"platforms":["nes","wii-u"],"games":["nes:zelda-ii-the-adventure-of-link","wii-u:zelda-ii-the-adventure-of-link"]}
-{"id":"Q191404","wikidata":"Q191404","title":"Zeppelin: Giants of the Sky","date":"1994-01-01","publishers":["Ikarion"],"genres":["business simulation game"],"igdb":"zeppelin-giants-of-the-sky","mobygames":"4612","wikidata_platforms":["Q100047","Q170434"],"platforms":["pc"],"games":["pc:zeppelin"]}
-{"id":"Q191965","wikidata":"Q191965","title":"Zero Wing","title_ja":"ゼロウィング","date":"1989-07-01","developers":["Toaplan"],"publishers":["Kaga Create","Sega","Taito","Toaplan"],"genres":["horizontally scrolling shooter","shoot 'em up"],"igdb":"zero-wing","mobygames":"6605","retroachievements":"587","wikidata_platforms":["Q1057377","Q10676","Q1406","Q14116","Q192851","Q388"],"platforms":["mega-drive"],"games":["mega-drive:zero-wing"]}
-{"id":"Q219119","wikidata":"Q219119","title":"ZombiU","title_ja":"ゾンビU","date":"2012-11-18","developers":["Ubisoft Montpellier"],"publishers":["Ubisoft"],"genres":["first-person shooter","post-apocalyptic video game","zombie video game"],"igdb":"zombiu","mobygames":"59015","wikidata_platforms":["Q13361286","Q1406","Q5014725","Q56942"],"platforms":["ps4","wii-u"],"games":["ps4:zombi","wii-u:zombiu"]}
-{"id":"Q219804","wikidata":"Q219804","title":"Zombies Ate My Neighbors","date":"1993-09-01","developers":["Lucasfilm Games"],"publishers":["Konami"],"genres":["shoot 'em up"],"igdb":"zombies-ate-my-neighbors","mobygames":"6966","wikidata_platforms":["Q10676","Q183259"],"platforms":["mega-drive","snes"],"games":["mega-drive:zombies","snes:zombies"]}
-{"id":"Q220174","wikidata":"Q220174","title":"Zool","title_ja":"ズール","date":"1992-07-01","developers":["Gremlin Interactive"],"publishers":["Amiga, Inc.","GameTek","Gremlin Interactive","Nissho Iwai Infocom Systems Co., Ltd."],"genres":["action game","platform game"],"igdb":"zool-ninja-of-the-nth-dimension","mobygames":"5776","wikidata_platforms":["Q100047","Q10676","Q170434","Q171819","Q183259","Q209868","Q41357","Q627302","Q695161","Q751719"],"platforms":["acorn-archimedes","mega-drive","pc","snes"],"games":["acorn-archimedes:zool","acorn-archimedes:zool-2","mega-drive:zool-ninja-of-the-nth-dimension","pc:zool","snes:zool-ninja-of-the-nth-dimension"]}
-{"id":"Q226815","wikidata":"Q226815","title":"Zorro","date":"1985-01-01","publishers":["Datasoft"],"genres":["action-adventure game"],"igdb":"zorro","mobygames":"30778","wikidata_platforms":["Q23882","Q478829","Q99775"],"platforms":["c64"],"games":["c64:zorro"]}
-{"id":"Q245754","wikidata":"Q245754","title":"Zynaps","date":"1987-01-01","developers":["Dominic Robinson"],"publishers":["Hewson Consultants"],"genres":["shoot 'em up"],"igdb":"zynaps","mobygames":"15156","wikidata_platforms":["Q100047","Q23882","Q478829","Q627302","Q99775"],"platforms":["amiga","c64"],"games":["amiga:zynaps","c64:zynaps","c64:zynaps-2"]}
-{"id":"Q429658","wikidata":"Q429658","title":"Zatch Bell! Mamodo Fury","title_ja":"金色のガッシュベル!! 激闘!最強の魔物達","date":"2005-12-15","developers":["Mechanic Arms"],"publishers":["Bandai"],"genres":["fighting game","role-playing video game"],"series":["Zatch Bell!"],"igdb":"zatch-bell-mamodo-fury","mobygames":"40647","wikidata_platforms":["Q10680","Q182172"],"platforms":["gamecube","ps2"],"games":["gamecube:zatch-bell-mamodo-fury","ps2:konjiki-no-gashbell-gekitou-saikyou-no-mamonotachi","ps2:zatch-bell-mamodo-fury"]}
-{"id":"Q495115","wikidata":"Q495115","title":"Zenonia","title_ja":"ゼノーニア","date":"2008-08-28","developers":["Gamevil"],"publishers":["Gamevil"],"genres":["action role-playing game"],"igdb":"zenonia","mobygames":"41283","wikidata_platforms":["Q10683","Q1406","Q170325","Q184372","Q188808","Q21207","Q48493","Q637178","Q94"],"platforms":["dsi","psp","zeebo"],"games":["dsi:zenonia","dsi:zenonia-2","psp:zenonia","psp:zenonia-2","psp:zenonia-3","psp:zenonia-4","zeebo:zenonia"]}
-{"id":"Q510308","wikidata":"Q510308","title":"Zone 66","date":"1993-01-01","developers":["Renaissance"],"publishers":["Epic Games"],"genres":["multidirectional shooter"],"igdb":"zone-66","mobygames":"918","wikidata_platforms":["Q170434"],"platforms":["pc"],"games":["pc:zone-66"]}
-{"id":"Q511974","wikidata":"Q511974","title":"Zork II","date":"1981-01-01","developers":["Infocom"],"publishers":["Infocom"],"genres":["interactive fiction"],"series":["Zork"],"igdb":"zork-ii-the-wizard-of-frobozz","mobygames":"52","wikidata_platforms":["Q100047","Q1406","Q170434","Q627302","Q853547","Q99775"],"platforms":["amiga","c64"],"games":["amiga:zork-ii-the-wizard-of-frobozz","c64:zork-ii-the-wizard-of-frobozz"]}
-{"id":"Q605842","wikidata":"Q605842","title":"Zuma","title_ja":"Zuma","date":"2003-12-12","developers":["Oberon Media","PopCap Games"],"publishers":["Electronic Arts","PopCap Games"],"genres":["Puzz Loop clone","puzzle video game","tile-matching video game"],"series":["Zuma"],"igdb":"zuma-deluxe","mobygames":"11509","wikidata_platforms":["Q10680","Q10683","Q1406","Q14116","Q48263","Q48493"],"platforms":["ps3","xbox-360"],"games":["ps3:zuma","xbox-360:zuma","xbox-360:zuma-2","xbox-360:zuma-3"]}
-{"id":"Q618100","wikidata":"Q618100","title":"Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta","title_ja":"絶体絶命都市3 -壊れゆく街と彼女の歌-","date":"2009-04-23","developers":["Irem"],"genres":["action-adventure game"],"series":["Disaster Report"],"igdb":"zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta","mobygames":"144333","wikidata_platforms":["Q170325"],"platforms":["psp"],"games":["psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta","psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta-2","psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta-3"]}
-{"id":"Q846388","wikidata":"Q846388","title":"Zwei: The Arges Adventure","title_ja":"ツヴァイ!!","date":"2001-12-30","developers":["Nihon Falcom"],"publishers":["Nihon Falcom","Suntendy Interactive Multimedia Co.,Ltd."],"genres":["action role-playing game"],"series":["Zwei"],"igdb":"zwei-the-arges-adventure","mobygames":"41686","wikidata_platforms":["Q10680","Q1406"],"platforms":["ps2"],"games":["ps2:zwei"]}
-{"id":"Q1058692","wikidata":"Q1058692","title":"Zone of the Enders: The 2nd Runner","title_ja":"ANUBIS ZONE OF THE ENDERS","date":"2003-02-13","developers":["Cygames","Konami"],"publishers":["Konami"],"genres":["hack and slash","mecha video game","third-person shooter"],"series":["Zone of the Enders"],"igdb":"zone-of-the-enders-the-2nd-runner","mobygames":"9221","wikidata_platforms":["Q10680","Q10683","Q1406","Q48263","Q5014725"],"platforms":["ps2"],"games":["ps2:anubis-zone-of-the-enders-special-edition","ps2:zone-of-the-enders-the-2nd-runner"]}
-{"id":"Q1328243","wikidata":"Q1328243","title":"Zack & Wiki: Quest for Barbaros' Treasure","title_ja":"宝島Z バルバロスの秘宝","date":"2007-10-23","developers":["Capcom"],"publishers":["Capcom"],"genres":["puzzle video game"],"igdb":"zack-and-wiki-quest-for-barbaros-treasure--1","mobygames":"30835","wikidata_platforms":["Q56942","Q8079"],"platforms":["wii"],"games":["wii:zack-wiki-quest-for-barbaros-treasure"]}
-{"id":"Q1965664","wikidata":"Q1965664","title":"Zero the Kamikaze Squirrel","title_ja":"ゼロ ハイフライング スクワール","date":"1994-11-01","developers":["Acclaim Studios Austin"],"publishers":["Sunsoft"],"genres":["platform game"],"series":["Aero the Acro-Bat"],"igdb":"zero-the-kamikaze-squirrel","mobygames":"6673","retroachievements":"332","wikidata_platforms":["Q10676","Q183259"],"platforms":["mega-drive","snes"],"games":["mega-drive:zero-the-kamikaze-squirrel","snes:zero-the-kamikaze-squirrel"]}
-{"id":"Q1974823","wikidata":"Q1974823","title":"Zoop","title_ja":"ズープ","date":"1995-10-31","publishers":["Viacom"],"genres":["puzzle video game"],"igdb":"zoop","mobygames":"8817","wikidata_platforms":["Q10676","Q10677","Q13522376","Q1406","Q170434","Q183259","Q751719"],"platforms":["game-gear","mega-drive","pc","ps1","snes"],"games":["game-gear:zoop","mega-drive:zoop","pc:zoop","ps1:zoop-america-s-largest-killer-of-time","snes:zoop"]}
-{"id":"Q2034608","wikidata":"Q2034608","title":"Zero Tolerance","date":"1994-01-01","developers":["Technopop"],"publishers":["Accolade"],"genres":["action game","first-person shooter"],"igdb":"zero-tolerance","mobygames":"10115","retroachievements":"4","wikidata_platforms":["Q10676","Q1406"],"platforms":["mega-drive"],"games":["mega-drive:zero-tolerance"]}
-{"id":"Q2061903","wikidata":"Q2061903","title":"Zumba Fitness","date":"2010-11-18","developers":["Pipeworks Software"],"publishers":["Majesco Entertainment"],"genres":["music video game"],"igdb":"zumba-fitness","wikidata_platforms":["Q10683","Q48263","Q8079"],"platforms":["ps3","wii","xbox-360"],"games":["ps3:zumba-fitness","wii:zumba-fitness","xbox-360:zumba-fitness","xbox-360:zumba-fitness-2"]}
-{"id":"Q2080517","wikidata":"Q2080517","title":"Zeno Clash II","date":"2013-04-30","developers":["ACE Team"],"publishers":["Atlus"],"genres":["fighting game","first-person shooter"],"series":["Zeno Clash"],"igdb":"zeno-clash-ii","mobygames":"66202","wikidata_platforms":["Q10683","Q1406","Q48263"],"platforms":["xbox-360"],"games":["xbox-360:zeno-clash-ii","xbox-360:zeno-clash-ii-2"]}
-{"id":"Q2217550","wikidata":"Q2217550","title":"Zolyx","date":"1987-01-01","genres":["action game"],"igdb":"zolyx","mobygames":"53104","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:zolyx"]}
-{"id":"Q2358082","wikidata":"Q2358082","title":"Zany Golf","date":"1988-01-01","publishers":["Electronic Arts"],"genres":["simulation video game","sports video game","strategy video game"],"igdb":"zany-golf","mobygames":"1250","wikidata_platforms":["Q100047","Q10676","Q1282269","Q1406","Q170434","Q627302"],"platforms":["amiga","mega-drive"],"games":["amiga:zany-golf","mega-drive:zany-golf"]}
-{"id":"Q2364135","wikidata":"Q2364135","title":"Zoda's Revenge: StarTropics II","title_ja":"Zoda's Revenge: StarTropics II","date":"1994-03-01","developers":["Nintendo development teams"],"publishers":["Nintendo"],"genres":["action-adventure game"],"series":["StarTropics"],"igdb":"zodas-revenge-startropics-ii","mobygames":"12109","retroachievements":"1984","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:zoda-s-revenge-startropics-ii"]}
-{"id":"Q2379922","wikidata":"Q2379922","title":"Zanac","title_ja":"ザナック","date":"1986-11-28","developers":["Compile"],"publishers":["Pony Canyon"],"genres":["science fiction video game","shoot 'em up"],"igdb":"zanac","mobygames":"158006","retroachievements":"2103","wikidata_platforms":["Q135321","Q172742","Q853547"],"platforms":["msx","nes"],"games":["msx:zanac","nes:zanac"]}
+{"id":"Q91247","wikidata":"Q91247","title":"Zaxxon","title_ja":"ザクソン","date":"1982-01-01","developers":["Ikegami Tsushinki","Sega"],"publishers":["Sega"],"genres":["shoot 'em up"],"series":["Zaxxon"],"igdb":"zaxxon","mobygames":"411","wikidata_platforms":["Q100047","Q1046862","Q1061441","Q1136956","Q1411846","Q170434","Q192851","Q206261","Q23882","Q3017175","Q743222","Q853547","Q99775"],"platforms":["atari-5200","colecovision","intellivision","sg-1000"],"games":["atari-5200:zaxxon","colecovision:zaxxon","intellivision:zaxxon","sg-1000:zaxxon"]}
+{"id":"Q220174","wikidata":"Q220174","title":"Zool","title_ja":"ズール","date":"1992-07-01","developers":["Gremlin Interactive"],"publishers":["Amiga, Inc.","GameTek","Gremlin Interactive","Nissho Iwai Infocom Systems Co., Ltd."],"genres":["action game","platform game"],"igdb":"zool-ninja-of-the-nth-dimension","mobygames":"5776","wikidata_platforms":["Q100047","Q10676","Q170434","Q171819","Q183259","Q209868","Q41357","Q627302","Q695161","Q751719"],"platforms":["acorn-archimedes"],"games":["acorn-archimedes:zool","acorn-archimedes:zool-2"]}
+{"id":"Q495115","wikidata":"Q495115","title":"Zenonia","title_ja":"ゼノーニア","date":"2008-08-28","developers":["Gamevil"],"publishers":["Gamevil"],"genres":["action role-playing game"],"igdb":"zenonia","mobygames":"41283","wikidata_platforms":["Q10683","Q1406","Q170325","Q184372","Q188808","Q21207","Q48493","Q637178","Q94"],"platforms":["dsi","zeebo"],"games":["dsi:zenonia","dsi:zenonia-2","zeebo:zenonia"]}
 {"id":"Q2521652","wikidata":"Q2521652","title":"Zelda's Adventure","title_ja":"ゼルダの冒険","date":"1994-06-05","developers":["Category:Viridis Corporation games"],"publishers":["Koninklijke Philips NV","Philips Interactive Media, Inc."],"genres":["action-adventure game"],"series":["The Legend of Zelda"],"igdb":"zeldas-adventure","mobygames":"21133","wikidata_platforms":["Q1023103"],"platforms":["cd-i"],"games":["cd-i:zelda-s-adventure","cd-i:zelda-s-adventure-2"]}
-{"id":"Q2711870","wikidata":"Q2711870","title":"Zone of the Enders","title_ja":"ZONE OF THE ENDERS Z.O.E","date":"2001-03-01","developers":["Konami"],"publishers":["Konami"],"genres":["hack and slash","mecha video game","third-person shooter"],"series":["Zone of the Enders"],"igdb":"zone-of-the-enders","mobygames":"3615","wikidata_platforms":["Q10680","Q10683","Q48263"],"platforms":["ps2"],"games":["ps2:zone-of-the-enders","ps2:zone-of-the-enders-2"]}
-{"id":"Q2741890","wikidata":"Q2741890","title":"Zoom!","title_ja":"ズーム!","date":"1990-01-13","publishers":["Sega"],"genres":["puzzle video game"],"igdb":"zoom","mobygames":"26479","wikidata_platforms":["Q100047","Q10676","Q170434","Q99775"],"platforms":["amiga","c64","mega-drive"],"games":["amiga:zoom","c64:zoom","mega-drive:zoom"]}
-{"id":"Q2782563","wikidata":"Q2782563","title":"Zone Ranger","date":"1984-01-01","developers":["Activision"],"publishers":["Activision"],"genres":["shoot 'em up"],"igdb":"zone-ranger","mobygames":"11396","wikidata_platforms":["Q743222","Q99775"],"platforms":["atari-5200","c64"],"games":["atari-5200:zone-ranger","c64:zone-ranger","c64:zone-ranger-2"]}
-{"id":"Q2794030","wikidata":"Q2794030","title":"Zenji","title_ja":"ゼンジー","date":"1984-01-01","developers":["Activision"],"genres":["puzzle video game"],"igdb":"zenji","mobygames":"9175","wikidata_platforms":["Q1046862","Q23882","Q249075","Q743222","Q853547","Q99775"],"platforms":["atari-5200","c64","colecovision","msx"],"games":["atari-5200:zenji","c64:zenji","c64:zenji-2","colecovision:zenji","msx:zenji"]}
-{"id":"Q2934092","wikidata":"Q2934092","title":"Zeppelin","date":"1983-01-01","publishers":["Synapse Software"],"genres":["scrolling shooter","shoot 'em up"],"igdb":"zeppelin","mobygames":"45626","wikidata_platforms":["Q249075","Q99775"],"platforms":["c64"],"games":["c64:zeppelin"]}
-{"id":"Q3041981","wikidata":"Q3041981","title":"Zangeki no Reginleiv","title_ja":"斬撃のREGINLEIV","date":"2010-02-11","developers":["Sandlot"],"publishers":["Nintendo"],"genres":["action game"],"igdb":"zangeki-no-reginleiv","mobygames":"71873","wikidata_platforms":["Q8079"],"platforms":["wii"],"games":["wii:zangeki-no-reginleiv"]}
-{"id":"Q3089311","wikidata":"Q3089311","title":"Zoo Keeper","title_ja":"ZOO KEEPER","date":"2002-01-01","developers":["KITERETSU","Robot Communications","Success"],"publishers":["505 Games","KITERETSU","Robot Communications","Success","Taito","UTV Ignition Games"],"genres":["puzzle video game"],"igdb":"zoo-keeper--2","mobygames":"16463","wikidata_platforms":["Q10680","Q170323","Q188642","Q192851","Q203597","Q48493","Q94"],"platforms":["ps2"],"games":["ps2:zoo-puzzle"]}
-{"id":"Q3282885","wikidata":"Q3282885","title":"Zombie Nation","title_ja":"暴れん坊天狗","date":"1990-12-14","developers":["Empty Clip Studios","KAZe"],"publishers":["City Connection","Meldac"],"genres":["shoot 'em up"],"igdb":"zombie-nation","mobygames":"11903","wikidata_platforms":["Q1406","Q172742","Q19610114"],"platforms":["nes"],"games":["nes:zombie-nation"]}
-{"id":"Q3282959","wikidata":"Q3282959","title":"Zillion","date":"2010-03-02","developers":["Tatsunoko Production"],"publishers":["Sega"],"genres":["Metroidvania","science fiction video game"],"igdb":"zillion","mobygames":"8247","wikidata_platforms":["Q209868"],"platforms":["master-system"],"games":["master-system:zillion"]}
-{"id":"Q3544293","wikidata":"Q3544293","title":"Zatch Bell! Mamodo Battles","date":"2005-03-24","developers":["Eighting"],"publishers":["Bandai"],"genres":["fighting game"],"series":["Zatch Bell!"],"igdb":"zatch-bell-mamodo-battles","mobygames":"61177","wikidata_platforms":["Q10680","Q182172"],"platforms":["gamecube","ps2"],"games":["gamecube:zatch-bell-mamodo-battles","ps2:zatch-bell-mamodo-battles"]}
-{"id":"Q3574828","wikidata":"Q3574828","title":"Zapper: One Wicked Cricket","date":"2002-10-09","developers":["Blitz Games"],"publishers":["Infogrames"],"genres":["action game","action-adventure game","adventure video game","platform game"],"igdb":"zapper-one-wicked-cricket--1","mobygames":"7714","wikidata_platforms":["Q10680","Q132020","Q1406","Q182172","Q188642"],"platforms":["gamecube","gba","ps2","xbox"],"games":["gamecube:zapper","gamecube:zapper-2","gba:zapper","ps2:zapper","xbox:zapper"]}
+{"id":"Q2782563","wikidata":"Q2782563","title":"Zone Ranger","date":"1984-01-01","developers":["Activision"],"publishers":["Activision"],"genres":["shoot 'em up"],"igdb":"zone-ranger","mobygames":"11396","wikidata_platforms":["Q743222","Q99775"],"platforms":["atari-5200"],"games":["atari-5200:zone-ranger"]}
+{"id":"Q2794030","wikidata":"Q2794030","title":"Zenji","title_ja":"ゼンジー","date":"1984-01-01","developers":["Activision"],"genres":["puzzle video game"],"igdb":"zenji","mobygames":"9175","wikidata_platforms":["Q1046862","Q23882","Q249075","Q743222","Q853547","Q99775"],"platforms":["atari-5200","colecovision"],"games":["atari-5200:zenji","colecovision:zenji"]}
 {"id":"Q3574942","wikidata":"Q3574942","title":"Zaxxon's Motherbase 2000","title_ja":"パラスコード","date":"1995-06-01","developers":["CRI Middleware","Sega"],"publishers":["Sega"],"genres":["action game","shoot 'em up"],"series":["Zaxxon"],"igdb":"zaxxons-motherbase-2000","mobygames":"7814","wikidata_platforms":["Q1063978","Q10676"],"platforms":["32x"],"games":["32x:motherbase"]}
 {"id":"Q3575206","wikidata":"Q3575206","title":"Zenith","date":"1982-01-01","developers":["Gebelli Software, Inc.","Radarsoft"],"publishers":["Gebelli Software, Inc."],"genres":["action game","first-person shooter"],"igdb":"zenith","mobygames":"17996","wikidata_platforms":["Q1023103","Q3017175"],"platforms":["cd-i"],"games":["cd-i:zenith"]}
-{"id":"Q3575277","wikidata":"Q3575277","title":"Zero Gunner 2","title_ja":"ゼロガンナー2","date":"2001-09-06","developers":["City Connection","Psikyo","Zerodiv"],"publishers":["City Connection","Psikyo"],"genres":["action game","shoot 'em up"],"igdb":"zero-gunner-2","mobygames":"8048","wikidata_platforms":["Q13361286","Q1406","Q184198","Q192851","Q19610114","Q5014725","Q98973368"],"platforms":["dreamcast"],"games":["dreamcast:zero-gunner-2"]}
-{"id":"Q3576040","wikidata":"Q3576040","title":"Zool 2","date":"1993-01-01","developers":["Gremlin Interactive"],"publishers":["Gremlin Interactive"],"genres":["platform game"],"igdb":"zool-2","mobygames":"5945","wikidata_platforms":["Q1406","Q170434","Q471094","Q650601","Q695161"],"platforms":["amiga-cd32","atari-jaguar","pc"],"games":["amiga-cd32:zool-2","atari-jaguar:zool-2","pc:zool-2","pc:zool-2-2"]}
-{"id":"Q3576112","wikidata":"Q3576112","title":"Zork Nemesis","date":"1996-02-29","developers":["Zombie Studios"],"publishers":["Activision"],"genres":["adventure video game"],"igdb":"zork-nemesis-the-forbidden-lands","mobygames":"560","wikidata_platforms":["Q13522376","Q1406","Q170434","Q43627"],"platforms":["macintosh","pc"],"games":["macintosh:zork-nemesis-disc-1","macintosh:zork-nemesis-disc-2","macintosh:zork-nemesis-disc-3","pc:zork-nemesis-the-forbidden-lands"]}
-{"id":"Q3916168","wikidata":"Q3916168","title":"Zamzara","date":"1989-01-01","developers":["Jukka Tapanimäki"],"genres":["action game","platform game"],"igdb":"zamzara","mobygames":"31774","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:zamzara"]}
-{"id":"Q4023338","wikidata":"Q4023338","title":"Z-Out","date":"1990-01-01","developers":["Rainbow Arts"],"genres":["shoot 'em up"],"igdb":"z-out","mobygames":"23429","wikidata_platforms":["Q100047","Q627302"],"platforms":["amiga"],"games":["amiga:z-out"]}
-{"id":"Q4024263","wikidata":"Q4024263","title":"Zero no Tsukaima: Koakuma to Harukaze no Concerto","title_ja":"ゼロの使い魔 小悪魔と春風の協奏曲","date":"2007-01-01","genres":["visual novel"],"wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zero-no-tsukaima-koakuma-to-harukaze-no-concerto"]}
-{"id":"Q4024988","wikidata":"Q4024988","title":"Zumba Fitness 2","date":"2011-11-15","developers":["Zoë Mode"],"publishers":["Majesco Entertainment"],"genres":["music video game"],"igdb":"zumba-fitness-2","wikidata_platforms":["Q48263","Q8079"],"platforms":["wii"],"games":["wii:zumba-fitness-2"]}
-{"id":"Q4345827","wikidata":"Q4345827","title":"Zombie Apocalypse","date":"2009-09-23","developers":["nStigate Games"],"publishers":["Konami"],"genres":["shoot 'em up","zombie apocalyptic video game"],"igdb":"zombie-apocalypse","wikidata_platforms":["Q10683","Q1406"],"platforms":["ps3"],"games":["ps3:zombie-apocalypse"]}
-{"id":"Q5227936","wikidata":"Q5227936","title":"Zombie Revenge","title_ja":"ゾンビリベンジ","date":"1999-01-01","developers":["Sega"],"publishers":["Sega"],"genres":["beat 'em up","shooter game"],"series":["The House of the Dead"],"igdb":"zombie-revenge","mobygames":"4412","wikidata_platforms":["Q184198","Q192851"],"platforms":["dreamcast"],"games":["dreamcast:zombie-revenge","dreamcast:zombie-revenge-2","dreamcast:zombie-revenge-3"]}
-{"id":"Q5931905","wikidata":"Q5931905","title":"Zero Escape: Virtue's Last Reward","title_ja":"極限脱出ADV 善人シボウデス","date":"2012-02-16","developers":["Chunsoft"],"publishers":["Aksys Games","Chunsoft","Rising Star Games"],"genres":["adventure video game","post-apocalyptic video game","visual novel"],"series":["Zero Escape"],"igdb":"zero-escape-virtue-s-last-reward","mobygames":"59163","wikidata_platforms":["Q13361286","Q1406","Q188808","Q203597","Q5014725"],"platforms":["3ds"],"games":["3ds:zero-escape-virtue-s-last-reward","3ds:zero-escape-virtue-s-last-reward-2"]}
+{"id":"Q3576040","wikidata":"Q3576040","title":"Zool 2","date":"1993-01-01","developers":["Gremlin Interactive"],"publishers":["Gremlin Interactive"],"genres":["platform game"],"igdb":"zool-2","mobygames":"5945","wikidata_platforms":["Q1406","Q170434","Q471094","Q650601","Q695161"],"platforms":["amiga-cd32","atari-jaguar","pc"],"games":["amiga-cd32:zool-2","atari-jaguar:zool-2","pc:zool-2-2"]}
 {"id":"Q7780684","wikidata":"Q7780684","title":"Zelda: The Wand of Gamelon","title_ja":"ゼルダ: ギャメロンの杖","date":"1993-10-10","developers":["Animation Magic"],"publishers":["Koninklijke Philips NV"],"genres":["action game","action-adventure game"],"series":["The Legend of Zelda"],"igdb":"zelda-the-wand-of-gamelon","mobygames":"21134","wikidata_platforms":["Q1023103"],"platforms":["cd-i"],"games":["cd-i:zelda-the-wand-of-gamelon"]}
-{"id":"Q7888526","wikidata":"Q7888526","title":"Zone of the Enders: The Fist of Mars","title_ja":"Z.O.E 2173 TESTAMENT","date":"2001-09-27","developers":["Sunrise Interactive"],"publishers":["Konami"],"genres":["mecha video game","tactical role-playing game"],"series":["Zone of the Enders"],"igdb":"zone-of-the-enders-the-fist-of-mars","mobygames":"30231","wikidata_platforms":["Q188642"],"platforms":["gba"],"games":["gba:zone-of-the-enders-the-fist-of-mars"]}
-{"id":"Q8062854","wikidata":"Q8062854","title":"Z.H.P. Unlosing Ranger VS Darkdeath Evilman","title_ja":"絶対ヒーロー改造計画","date":"2010-03-11","developers":["Nippon Ichi Software"],"publishers":["NIS America"],"genres":["tactical role-playing game"],"igdb":"zhp-unlosing-ranger-vs-darkdeath-evilman","mobygames":"60198","wikidata_platforms":["Q1406","Q170325"],"platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman","psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-2","psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-3","psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-4","psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-5","psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-6","psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-7","psp:zettai-hero-kaizou-keikaku-3"]}
 {"id":"Q8065253","wikidata":"Q8065253","title":"Zaku","date":"2009-10-24","genres":["science fiction video game","shoot 'em up"],"igdb":"zaku","mobygames":"43179","wikidata_platforms":["Q753657"],"platforms":["atari-lynx"],"games":["atari-lynx:zaku"]}
-{"id":"Q8065990","wikidata":"Q8065990","title":"Zan: Yasha Enbukyoku","date":"1990-09-04","developers":["Namco Tales Studio"],"publishers":["Namco Tales Studio"],"genres":["strategy video game"],"igdb":"zan-yasha-enbukyoku","mobygames":"47229","wikidata_platforms":["Q10676","Q1338888"],"platforms":["mega-drive"],"games":["mega-drive:zan-yasha-enbukyoku"]}
-{"id":"Q8065994","wikidata":"Q8065994","title":"Zan II: Spirits","date":"1992-03-25","developers":["Namco Tales Studio"],"publishers":["Telenet Japan"],"genres":["simulation video game"],"igdb":"zan-ii-spirits","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zan-ii-spirits"]}
 {"id":"Q8066831","wikidata":"Q8066831","title":"Zarlor Mercenary","date":"1990-01-01","developers":["Epyx"],"publishers":["Epyx"],"genres":["action game"],"igdb":"zarlor-mercenary","mobygames":"54414","wikidata_platforms":["Q1406","Q753657"],"platforms":["atari-lynx"],"games":["atari-lynx:zarlor-mercenary"]}
 {"id":"Q8068425","wikidata":"Q8068425","title":"Zeebo Sports Vôlei","date":"2009-12-14","developers":["Tectoy"],"publishers":["Tectoy"],"genres":["sports video game"],"igdb":"zeebo-sports-volei","mobygames":"44104","wikidata_platforms":["Q184372"],"platforms":["zeebo"],"games":["zeebo:zeebo-sports-volei"]}
 {"id":"Q8068426","wikidata":"Q8068426","title":"Zeebo Extreme Rolimã","date":"2009-08-15","developers":["Tectoy"],"publishers":["Tectoy"],"genres":["racing video game"],"series":["Zeebo Extreme"],"igdb":"zeebo-extreme-rolima","mobygames":"42798","wikidata_platforms":["Q184372"],"platforms":["zeebo"],"games":["zeebo:zeebo-extreme-rolima"]}
 {"id":"Q8068428","wikidata":"Q8068428","title":"Zeebo F.C. Foot Camp","date":"2010-06-02","developers":["Zeebo Interactive Studios"],"publishers":["Zeebo Inc."],"genres":["association football video game"],"igdb":"zeebo-fc-foot-camp","mobygames":"46709","wikidata_platforms":["Q184372"],"platforms":["zeebo"],"games":["zeebo:zeebo-f-c-foot-camp"]}
 {"id":"Q8068432","wikidata":"Q8068432","title":"Zeebo Sports Tênis","date":"2009-10-15","developers":["Tectoy"],"publishers":["Tectoy"],"genres":["sports video game"],"igdb":"zeebo-sports-tenis","mobygames":"42984","wikidata_platforms":["Q184372"],"platforms":["zeebo"],"games":["zeebo:zeebo-sports-tenis"]}
-{"id":"Q8068938","wikidata":"Q8068938","title":"Zen-Nippon Pro Wrestling","title_ja":"全日本プロレス","date":"1993-07-16","genres":["fighting game"],"igdb":"zen-nippon-pro-wrestling","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zen-nihon-pro-wres"]}
-{"id":"Q8068965","wikidata":"Q8068965","title":"Zen Pinball 2","date":"2012-09-04","developers":["Zen Studios"],"publishers":["Sony Interactive Entertainment"],"genres":["pinball machine game"],"igdb":"zen-pinball-2","wikidata_platforms":["Q10683","Q1406","Q188808","Q5014725","Q56942"],"platforms":["ps3","ps4"],"games":["ps3:zen-pinball-2","ps4:zen-pinball-2","ps4:zen-pinball-2-2"]}
-{"id":"Q8069493","wikidata":"Q8069493","title":"Zero4 Champ: RR","date":"1994-07-22","developers":["Media Rings"],"publishers":["Media Rings"],"genres":["racing video game"],"series":["Zero4 Champ"],"igdb":"zero-4-champ-rr","mobygames":"55056","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zero4-champ-rr"]}
-{"id":"Q8069495","wikidata":"Q8069495","title":"Zero4 Champ: RR-Z","date":"1995-11-25","developers":["Media Rings"],"publishers":["Media Rings"],"genres":["racing video game"],"series":["Zero4 Champ"],"igdb":"zero-4-champ-rr-z","mobygames":"55057","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zero4-champ-rr-z"]}
-{"id":"Q8069513","wikidata":"Q8069513","title":"Zero Divide","title_ja":"ゼロ・ディバイド","date":"1995-08-25","developers":["Zoom"],"publishers":["Atari Games"],"genres":["cyberpunk video game","fighting game"],"series":["Zero Divide"],"igdb":"zero-divide","mobygames":"19778","wikidata_platforms":["Q10677","Q1406"],"platforms":["ps1"],"games":["ps1:zero-divide","ps1:zero-divide-3"]}
-{"id":"Q8071476","wikidata":"Q8071476","title":"Zico Soccer","title_ja":"ジーコサッカー","date":"1994-03-04","publishers":["Electronic Arts Victor"],"genres":["association football video game","simulation video game"],"igdb":"zico-soccer","mobygames":"65231","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zico-soccer"]}
-{"id":"Q8071896","wikidata":"Q8071896","title":"Zill O'll Infinite","date":"2005-06-23","developers":["Koei Tecmo Holdings"],"publishers":["Koei Tecmo Holdings"],"genres":["role-playing video game"],"series":["Zill O'll"],"igdb":"zill-oll-infinite","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zill-o-ll-infinite"]}
-{"id":"Q8073731","wikidata":"Q8073731","title":"Zombie Apocalypse: Never Die Alone","date":"2011-10-25","developers":["Backbone Entertainment"],"publishers":["Konami"],"genres":["action game"],"igdb":"zombie-apocalypse-never-die-alone","wikidata_platforms":["Q10683"],"platforms":["ps3"],"games":["ps3:zombie-apocalypse-never-die-alone"]}
-{"id":"Q8073772","wikidata":"Q8073772","title":"Zombie Wranglers","date":"2009-05-06","developers":["Frozen Codebase"],"publishers":["Sierra Entertainment"],"genres":["action game"],"igdb":"zombie-wranglers","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:zombie-wranglers"]}
-{"id":"Q8074030","wikidata":"Q8074030","title":"ZooCube","date":"2002-05-05","developers":["PuzzleKings LLP"],"publishers":["Acclaim Entertainment"],"genres":["puzzle video game"],"igdb":"zoocube","mobygames":"8274","wikidata_platforms":["Q10680","Q182172","Q188642"],"platforms":["gamecube","gba","ps2"],"games":["gamecube:zoocube","gba:zoocube","ps2:zoocube"]}
-{"id":"Q8074904","wikidata":"Q8074904","title":"Zub","date":"1986-01-01","publishers":["Mastertronic"],"genres":["platform game"],"igdb":"zub","mobygames":"45454","wikidata_platforms":["Q23882","Q478829","Q99775"],"platforms":["c64"],"games":["c64:zub"]}
-{"id":"Q8075215","wikidata":"Q8075215","title":"Zuma's Revenge!","date":"2009-09-15","developers":["PopCap Games"],"publishers":["PopCap Games"],"genres":["puzzle video game","tile-matching video game"],"series":["Zuma"],"igdb":"zumas-revenge","mobygames":"42509","wikidata_platforms":["Q10683","Q13361286","Q1406","Q14116","Q170323","Q184372","Q193828","Q48263","Q48493","Q4885200","Q637178","Q94"],"platforms":["dsi","xbox-360","zeebo"],"games":["dsi:zuma-s-revenge","dsi:zuma-s-revenge-2","xbox-360:zuma-s-revenge","xbox-360:zuma-s-revenge-2","xbox-360:zuma-s-revenge-3","zeebo:zuma-s-revenge"]}
-{"id":"Q8075238","wikidata":"Q8075238","title":"Zumba Fitness Core","date":"2012-10-16","developers":["Zoë Mode"],"publishers":["Majesco Entertainment"],"genres":["music video game"],"igdb":"zumba-fitness-core","wikidata_platforms":["Q48263","Q8079"],"platforms":["wii","xbox-360"],"games":["wii:zumba-fitness-core","xbox-360:zumba-fitness-core","xbox-360:zumba-fitness-core-2"]}
-{"id":"Q8075425","wikidata":"Q8075425","title":"Zusar Vasar","date":"2000-07-27","genres":["racing video game"],"igdb":"zusar-vasar","wikidata_platforms":["Q184198"],"platforms":["dreamcast"],"games":["dreamcast:zusar-vasar"]}
-{"id":"Q10394927","wikidata":"Q10394927","title":"Zatch Bell: Electric Arena","title_ja":"金色のガッシュベル!! うなれ!友情の電撃","date":"2003-12-12","developers":["Eighting"],"publishers":["Banpresto"],"igdb":"zatch-bell-electric-arena","wikidata_platforms":["Q188642"],"platforms":["gba"],"games":["gba:zatchbell-electric-arena"]}
+{"id":"Q8075215","wikidata":"Q8075215","title":"Zuma's Revenge!","date":"2009-09-15","developers":["PopCap Games"],"publishers":["PopCap Games"],"genres":["puzzle video game","tile-matching video game"],"series":["Zuma"],"igdb":"zumas-revenge","mobygames":"42509","wikidata_platforms":["Q10683","Q13361286","Q1406","Q14116","Q170323","Q184372","Q193828","Q48263","Q48493","Q4885200","Q637178","Q94"],"platforms":["dsi","zeebo"],"games":["dsi:zuma-s-revenge","dsi:zuma-s-revenge-2","zeebo:zuma-s-revenge"]}
 {"id":"Q10394967","wikidata":"Q10394967","title":"Zeebo Family Pack","date":"2011-04-26","developers":["Jadestone Group"],"publishers":["Jadestone Group"],"genres":["party video game"],"igdb":"zeebo-family-pack","mobygames":"42797","wikidata_platforms":["Q184372","Q48493","Q94"],"platforms":["zeebo"],"games":["zeebo:zeebo-family-pack"]}
 {"id":"Q10394969","wikidata":"Q10394969","title":"Zeebo Extreme Jetboard","date":"2009-12-21","developers":["Tectoy"],"publishers":["Tectoy"],"genres":["sports video game"],"series":["Zeebo Extreme"],"igdb":"zeebo-extreme-jetboard","mobygames":"44240","wikidata_platforms":["Q184372"],"platforms":["zeebo"],"games":["zeebo:zeebo-extreme-jetboard"]}
-{"id":"Q11249196","wikidata":"Q11249196","title":"Zombie Virus","title_ja":"THE ゾンビV.S.救急車","date":"2006-02-09","publishers":["D3 Publisher"],"genres":["action game"],"series":["Simple 2000 Series"],"igdb":"zombie-virus","mobygames":"32356","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zombie-virus"]}
-{"id":"Q11255822","wikidata":"Q11255822","title":"Zoids Struggle","title_ja":"ZOIDS STRUGGLE","date":"2004-11-18","publishers":["Tomy"],"genres":["fighting game"],"igdb":"zoids-struggle","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zoids-struggle"]}
-{"id":"Q11255834","wikidata":"Q11255834","title":"Zoids mokushiroku","title_ja":"ZOIDS黙示録","date":"1990-12-21","developers":["Tomy"],"publishers":["Tomy"],"igdb":"zoids-mokushiroku","mobygames":"65541","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:zoids-mokushiroku"]}
-{"id":"Q11268624","wikidata":"Q11268624","title":"Zakuro no Aji","title_ja":"ざくろの味","date":"1995-12-22","publishers":["Imagineer"],"genres":["sound novel"],"wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zakuro-no-aji"]}
-{"id":"Q11269969","wikidata":"Q11269969","title":"Zutto Issho (With me everytime)","title_ja":"ずっといっしょ","genres":["dating sim"],"wikidata_platforms":["Q10677","Q1406"],"platforms":["ps1"],"games":["ps1:zutto-issho-with-me-everytime","ps1:zutto-issho-with-me-everytime-2"]}
-{"id":"Q11270700","wikidata":"Q11270700","title":"Zok Zok Heroes","title_ja":"ぞくぞくヒーローズ","date":"2000-08-04","developers":["KAZe"],"publishers":["Media Factory"],"genres":["role-playing video game"],"igdb":"zok-zok-heroes","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:zok-zok-heroes"]}
 {"id":"Q11315022","wikidata":"Q11315022","title":"Zero4 Champ II","title_ja":"ゼロヨンチャンプ2","date":"1993-01-01","genres":["racing video game"],"series":["Zero4 Champ"],"igdb":"zero4-champ-ii","mobygames":"55055","wikidata_platforms":["Q10854461"],"platforms":["pc-engine-cd"],"games":["pc-engine-cd:zero-4-champ-ii"]}
-{"id":"Q11315567","wikidata":"Q11315567","title":"Zoids: Jashin fukkatsu! Geno Breaker-hen","title_ja":"ゾイド -ZOIDS- 邪神復活!〜ジェノブレイカー編〜","mobygames":"257627","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:zoids-jashin-fukkatsu-genobreaker-hen"]}
-{"id":"Q11315573","wikidata":"Q11315573","title":"ZOIDS TACTICS","title_ja":"ゾイドタクティクス","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zoids-tactics"]}
-{"id":"Q11389988","wikidata":"Q11389988","title":"Zen-Nippon Pro Wrestling 2: 3-4 Budokan","title_ja":"全日本プロレス2 3・4武道館","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zen-nihon-pro-wres-2-3-4-budoukan"]}
-{"id":"Q15491584","wikidata":"Q15491584","title":"Zoo Tycoon","date":"2013-11-22","developers":["Frontier Developments"],"publishers":["Xbox Game Studios"],"genres":["business simulation game"],"series":["Zoo Tycoon"],"igdb":"zoo-tycoon--1","mobygames":"68521","wikidata_platforms":["Q13361286","Q48263"],"platforms":["pc","xbox-360","xbox-one"],"games":["pc:zoo-tycoon","xbox-360:zoo-tycoon","xbox-360:zoo-tycoon-2","xbox-one:zoo-tycoon"]}
-{"id":"Q15845307","wikidata":"Q15845307","title":"Zero Time Dilemma","title_ja":"Zero Escape 刻のジレンマ","date":"2016-06-28","developers":["Spike Chunsoft"],"publishers":["Aksys Games","Spike Chunsoft"],"genres":["adventure video game"],"series":["Zero Escape"],"igdb":"zero-escape-zero-time-dilemma","mobygames":"83114","wikidata_platforms":["Q13361286","Q1406","Q188808","Q203597","Q5014725","Q98973368"],"platforms":["3ds","ps4"],"games":["3ds:zero-escape-zero-time-dilemma","ps4:zero-time-dilemma"]}
-{"id":"Q16266989","wikidata":"Q16266989","title":"Zeewolf","date":"1994-01-01","genres":["shoot 'em up"],"igdb":"zeewolf","mobygames":"21099","wikidata_platforms":["Q100047"],"platforms":["amiga"],"games":["amiga:zeewolf"]}
-{"id":"Q16267629","wikidata":"Q16267629","title":"Zumba Fitness: World Party","date":"2013-11-05","developers":["Zoë Mode"],"publishers":["Majesco Entertainment"],"genres":["fitness video game"],"igdb":"zumba-fitness-world-party","mobygames":"84964","wikidata_platforms":["Q13361286","Q48263","Q8079"],"platforms":["wii","xbox-360","xbox-one"],"games":["wii:zumba-fitness-world-party","xbox-360:zumba-fitness-world-party","xbox-360:zumba-fitness-world-party-2","xbox-one:zumba-fitness-world-party"]}
-{"id":"Q16267759","wikidata":"Q16267759","title":"Zumba Kids","date":"2013-11-19","developers":["Zoë Mode"],"publishers":["Majesco Entertainment"],"genres":["fitness video game"],"igdb":"zumba-kids","wikidata_platforms":["Q48263","Q8079"],"platforms":["wii","xbox-360"],"games":["wii:zumba-kids","xbox-360:zumba-kids"]}
-{"id":"Q16267800","wikidata":"Q16267800","title":"Zero4 Champ: DooZy-J","date":"1994-01-01","developers":["Media Rings"],"publishers":["Media Rings"],"genres":["racing video game"],"series":["Zero4 Champ"],"igdb":"zero4-champ-doozy-j","mobygames":"100888","wikidata_platforms":["Q10677","Q200912"],"platforms":["ps1","saturn"],"games":["ps1:zero4-champ-doozy-j","saturn:zero4-champ-doozy-j-type-r"]}
-{"id":"Q16267870","wikidata":"Q16267870","title":"Zone Raiders","date":"1995-11-30","developers":["Image Space Incorporated"],"publishers":["Virgin Interactive"],"genres":["racing video game"],"igdb":"zone-raiders","mobygames":"1040","wikidata_platforms":["Q13522376","Q170434"],"platforms":["pc"],"games":["pc:zone-raiders"]}
-{"id":"Q17050901","wikidata":"Q17050901","title":"Zarathrusta","date":"1991-01-01","developers":["The Whiz Kidz"],"publishers":["Hewson Consultants"],"genres":["shoot 'em up"],"igdb":"zarathrusta","mobygames":"26621","wikidata_platforms":["Q100047"],"platforms":["amiga"],"games":["amiga:zarathrusta"]}
-{"id":"Q17222824","wikidata":"Q17222824","title":"Zoids densetsu","title_ja":"ゾイド伝説","date":"1990-06-15","genres":["horizontally scrolling shooter"],"igdb":"zoids-densetsu","mobygames":"64145","wikidata_platforms":["Q186437","Q203597"],"platforms":["gb"],"games":["gb:zoids-densetsu"]}
-{"id":"Q17633120","wikidata":"Q17633120","title":"Zaxxon 3-D","title_ja":"ザクソン3D","date":"1987-11-01","developers":["Sega"],"publishers":["Sega","Tectoy"],"genres":["action game","shoot 'em up"],"series":["Zaxxon"],"igdb":"zaxxon-3-d","mobygames":"15881","wikidata_platforms":["Q209868"],"platforms":["master-system"],"games":["master-system:zaxxon-3-d"]}
-{"id":"Q17633139","wikidata":"Q17633139","title":"Zombie Hunters 2","title_ja":"SIMPLE2000シリーズ Vol.101 THE お姉チャンポン THE姉チャン2特別編","date":"2006-06-29","developers":["Tamsoft"],"publishers":["D3 Publisher"],"genres":["hack and slash"],"series":["OneeChanbara","Simple 2000 Series"],"igdb":"zombie-hunters-2","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zombie-hunters-2"]}
-{"id":"Q17633141","wikidata":"Q17633141","title":"Zombie Zone","title_ja":"SIMPLE2000シリーズ Vol.61 THE お姉チャンバラ","date":"2004-08-26","publishers":["505 Games"],"genres":["action-adventure game"],"series":["OneeChanbara","Simple 2000 Series"],"igdb":"zombie-zone","mobygames":"30215","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zombie-zone"]}
 {"id":"Q17651552","wikidata":"Q17651552","title":"ZinTrick","title_ja":"押し出しジントリック","date":"1996-01-01","genres":["puzzle video game"],"mobygames":"208144","wikidata_platforms":["Q2703883"],"platforms":["neo-geo-cd"],"games":["neo-geo-cd:oshidashi-zintrick-zintrick"]}
-{"id":"Q18729809","wikidata":"Q18729809","title":"Zathura","date":"2005-01-01","developers":["High Voltage Software"],"publishers":["2K"],"genres":["action game"],"igdb":"zathura","mobygames":"56942","wikidata_platforms":["Q10680","Q132020"],"platforms":["ps2","xbox"],"games":["ps2:zathura","xbox:zathura"]}
-{"id":"Q20040476","wikidata":"Q20040476","title":"Zig Zag Cat: Dachō Club mo Oosawagi da","title_ja":"ジグザグキャット ダチョウ倶楽部も大騒ぎダ","date":"1994-06-24","genres":["puzzle video game"],"igdb":"zig-zag-cat","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:zig-zag-cat-dachou-club-mo-oosawagi-da"]}
-{"id":"Q29838430","wikidata":"Q29838430","title":"Zidane Football Generation 2002","date":"2001-01-01","genres":["association football video game"],"igdb":"zidane-football-generation-2002","wikidata_platforms":["Q10680","Q10683","Q188642","Q203992","Q751046"],"platforms":["gba"],"games":["gba:zidane-football-generation-2002"]}
-{"id":"Q39045510","wikidata":"Q39045510","title":"Zanki Zero","title_ja":"ザンキゼロ","date":"2018-01-01","developers":["Spike Chunsoft"],"publishers":["Spike Chunsoft"],"genres":["post-apocalyptic video game","survival game"],"igdb":"zanki-zero-last-beginning","mobygames":"108059","wikidata_platforms":["Q1406","Q5014725"],"platforms":["ps4"],"games":["ps4:zanki-zero"]}
-{"id":"Q42328578","wikidata":"Q42328578","title":"Zyconix","date":"1992-01-01","developers":["Accolade"],"publishers":["Ziggurat Interactive"],"genres":["puzzle video game"],"igdb":"zyconix","mobygames":"14702","wikidata_platforms":["Q100047","Q1406","Q170434"],"platforms":["amiga"],"games":["amiga:zyconix"]}
-{"id":"Q54957329","wikidata":"Q54957329","title":"Zeewolf 2: Wild Justice","date":"1995-01-01","igdb":"zeewolf-2-wild-justice","mobygames":"15609","wikidata_platforms":["Q100047"],"platforms":["amiga"],"games":["amiga:zeewolf-2-wild-justice"]}
-{"id":"Q55638225","wikidata":"Q55638225","title":"Zephyr","date":"1994-01-01","developers":["New World Computing"],"publishers":["New World Computing"],"genres":["action game","racing video game","shoot 'em up","sports video game"],"igdb":"zephyr","mobygames":"4673","wikidata_platforms":["Q1406","Q14116","Q170434"],"platforms":["pc"],"games":["pc:zephyr"]}
-{"id":"Q56063837","wikidata":"Q56063837","title":"Zhadnost: The People's Party","date":"1995-01-01","developers":["Studio 3DO"],"publishers":["Studio 3DO"],"genres":["puzzle video game"],"igdb":"zhadnost-the-people-s-party","wikidata_platforms":["Q229429"],"platforms":["3do"],"games":["3do:zhadnost-the-people-s-party"]}
-{"id":"Q56688284","wikidata":"Q56688284","title":"Zoids: Full Metal Crash","date":"2005-10-27","developers":["Tomy"],"publishers":["Tomy"],"genres":["3D fighting game"],"igdb":"zoids-full-metal-crash","wikidata_platforms":["Q182172"],"platforms":["gamecube"],"games":["gamecube:zoids-full-metal-crash"]}
-{"id":"Q56688285","wikidata":"Q56688285","title":"Zoids Vs.","date":"2002-09-06","developers":["Shoeisha"],"publishers":["Tomy"],"genres":["action game"],"igdb":"zoids-vs","wikidata_platforms":["Q182172"],"platforms":["gamecube"],"games":["gamecube:zoids-vs"]}
-{"id":"Q56688287","wikidata":"Q56688287","title":"Zoids: Battle Legends","date":"2003-09-05","developers":["Shoeisha"],"publishers":["Atari, Inc.","Tomy"],"genres":["fighting game"],"igdb":"zoids-battle-legends","mobygames":"27222","wikidata_platforms":["Q182172"],"platforms":["gamecube"],"games":["gamecube:zoids-battle-legends"]}
-{"id":"Q56688291","wikidata":"Q56688291","title":"Zoids Vs. III","date":"2004-09-30","developers":["Shoeisha"],"publishers":["Tomy"],"genres":["action game"],"igdb":"zoids-vs-iii","wikidata_platforms":["Q182172"],"platforms":["gamecube"],"games":["gamecube:zoids-vs-iii"]}
-{"id":"Q57019598","wikidata":"Q57019598","title":"Zero Divide 2: The Secret Wish","title_ja":"ゼロ ディバイド 2 ザ シークレット ウィッシュ","date":"1997-06-27","series":["Zero Divide"],"igdb":"zero-divide-2","mobygames":"45150","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:zero-divide-2-the-secret-wish"]}
-{"id":"Q57019625","wikidata":"Q57019625","title":"Zero Divide: The Final Conflict","series":["Zero Divide"],"igdb":"zero-divide-the-final-conflict","wikidata_platforms":["Q200912"],"platforms":["saturn"],"games":["saturn:zero-divide-the-final-conflict"]}
-{"id":"Q57641621","wikidata":"Q57641621","title":"Zoo Resort 3D","date":"2011-01-01","developers":["AQ Interactive"],"publishers":["Ubisoft"],"genres":["business simulation game"],"igdb":"zoo-resort-3d","mobygames":"99284","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:zoo-resort-3d"]}
-{"id":"Q60673807","wikidata":"Q60673807","title":"Zone of the Enders: The 2nd Runner MARS","date":"2018-09-04","developers":["Cygames"],"publishers":["Konami"],"genres":["action game","shooter game"],"igdb":"zone-of-the-enders-the-2nd-runner-mars","mobygames":"110261","wikidata_platforms":["Q1406","Q5014725"],"platforms":["ps4"],"games":["ps4:zone-of-the-enders-the-2nd-runner-mars"]}
 {"id":"Q61748656","wikidata":"Q61748656","title":"Zeebo F.C. Super League","date":"2010-12-22","developers":["Zeebo Interactive Studios"],"publishers":["Zeebo Brasil"],"genres":["sports video game"],"igdb":"zeebo-fc-super-league","mobygames":"49642","wikidata_platforms":["Q184372"],"platforms":["zeebo"],"games":["zeebo:zeebo-f-c-super-league"]}
 {"id":"Q63228643","wikidata":"Q63228643","title":"Zombie Dinos from Planet Zeltoid","date":"1992-01-01","genres":["adventure video game","casual game"],"igdb":"zombie-dinos-from-planet-zeltoid","wikidata_platforms":["Q1023103","Q1406","Q170434"],"platforms":["cd-i"],"games":["cd-i:zombie-dinos-from-planet-zeltoid"]}
-{"id":"Q64590169","wikidata":"Q64590169","title":"Zombie Army 4: Dead War","date":"2020-02-04","developers":["Rebellion Developments"],"publishers":["Rebellion Developments"],"genres":["survival horror","third-person shooter"],"series":["Sniper Elite"],"igdb":"zombie-army-4-dead-war","mobygames":"185555","wikidata_platforms":["Q13361286","Q1406","Q19610114","Q5014725"],"platforms":["xbox-one"],"games":["xbox-one:zombie-army-4-dead-war"]}
-{"id":"Q65073747","wikidata":"Q65073747","title":"Zap! Snowboarding Trix","date":"1997-02-21","developers":["Atelier Double"],"publishers":["Pony Canyon","TV Tokyo"],"genres":["sports video game"],"igdb":"zap-snowboarding-trix","wikidata_platforms":["Q200912"],"platforms":["saturn"],"games":["saturn:zap-snowboarding-trix"]}
 {"id":"Q65117492","wikidata":"Q65117492","title":"Zero 5","date":"1997-01-01","genres":["science fiction video game"],"igdb":"zero-5","wikidata_platforms":["Q650601"],"platforms":["atari-jaguar"],"games":["atari-jaguar:zero-5"]}
 {"id":"Q65233468","wikidata":"Q65233468","title":"Zelda","title_ja":"ZELDA","date":"1989-08-26","developers":["Nintendo"],"publishers":["Nintendo"],"genres":["action-adventure game"],"series":["LCD games from The Legend of Zelda series","The Legend of Zelda"],"igdb":"zelda--1","mobygames":"90781","wikidata_platforms":["Q215034"],"platforms":["game-and-watch"],"games":["game-and-watch:zelda"]}
-{"id":"Q74114820","wikidata":"Q74114820","title":"Z-Tack","date":"1983-01-01","igdb":"z-tack","mobygames":"24039","wikidata_platforms":["Q206261"],"platforms":["atari-2600"],"games":["atari-2600:z-tack"]}
-{"id":"Q88299015","wikidata":"Q88299015","title":"Zeus: Carnage Heart Second","title_ja":"ZEUS CARNAGE HEART SECOND","developers":["Artdink"],"publishers":["Artdink"],"igdb":"zeus-carnage-heart-second","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:zeus-carnage-heart-second","ps1:zeus-carnage-heart-second-2"]}
-{"id":"Q88460222","wikidata":"Q88460222","title":"Zoo Hospital","date":"2008-09-22","developers":["Torus Games"],"publishers":["Eidos Interactive","Majesco Entertainment"],"igdb":"zoo-hospital","mobygames":"36664","wikidata_platforms":["Q170323","Q8079"],"platforms":["wii"],"games":["wii:zoo-hospital"]}
-{"id":"Q94760213","wikidata":"Q94760213","title":"Zero4 Champ","genres":["racing video game"],"series":["Zero4 Champ"],"igdb":"zero-4-champ","mobygames":"55054","wikidata_platforms":["Q1057377"],"platforms":["pc-engine"],"games":["pc-engine:zero4-champ"]}
-{"id":"Q96416085","wikidata":"Q96416085","title":"Zombieland: Double Tap – Road Trip","date":"2019-10-15","developers":["High Voltage Software"],"genres":["post-apocalyptic video game"],"igdb":"zombieland-double-tap-road-trip","mobygames":"136004","wikidata_platforms":["Q1406","Q19610114","Q5014725"],"platforms":["ps4"],"games":["ps4:zombieland-double-tap-roadtrip"]}
-{"id":"Q99669322","wikidata":"Q99669322","title":"Zulu","mobygames":"64336","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:zulu"]}
-{"id":"Q99944731","wikidata":"Q99944731","title":"Zodiac","title_ja":"ゾディアック","date":"1987-01-01","publishers":["Incentive Software"],"mobygames":"57833","wikidata_platforms":["Q99775"],"platforms":["c64"],"games":["c64:zodiac"]}
-{"id":"Q105061491","wikidata":"Q105061491","title":"Zero4 Champ Series: Drift Champ","date":"2002-11-21","publishers":["Hudson Soft"],"genres":["racing video game"],"series":["Zero4 Champ"],"igdb":"zero4-champ-series-drift-champ","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zero-4-champ-series-drift-champ"]}
-{"id":"Q105063833","wikidata":"Q105063833","title":"Zegapain XOR","title_ja":"ゼーガペイン XOR","date":"2006-07-27","developers":["Cavia"],"publishers":["Bandai Namco Entertainment"],"series":["Zegapain"],"igdb":"zegapain-xor","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:zegapain-xor"]}
-{"id":"Q105063870","wikidata":"Q105063870","title":"Zegapain NOT","title_ja":"ゼーガペイン NOT","date":"2006-12-07","developers":["Cavia"],"publishers":["Bandai Namco Entertainment"],"series":["Zegapain"],"igdb":"zegapain-not","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:zegapain-not"]}
-{"id":"Q106548367","wikidata":"Q106548367","title":"Zebco Fishing","date":"1999-10-15","developers":["Blizzard Albany"],"publishers":["Vatical Entertainment"],"genres":["fishing video game"],"igdb":"zebco-fishing","mobygames":"38645","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:zebco-fishing"]}
-{"id":"Q109655792","wikidata":"Q109655792","title":"Zaccaria Pinball","date":"2016-06-16","genres":["action game","casual game","simulation video game","sports video game"],"igdb":"zaccaria-pinball","wikidata_platforms":["Q13361286","Q1406","Q14116","Q19610114","Q388","Q48493","Q5014725","Q94","Q98973368"],"platforms":["ps4"],"games":["ps4:zaccaria-pinball"]}
-{"id":"Q113652647","wikidata":"Q113652647","title":"Zorro The Chronicles","date":"2022-06-16","developers":["BKOM Studios"],"publishers":["Nacon"],"genres":["action game"],"igdb":"zorro-the-chronicles","mobygames":"186392","wikidata_platforms":["Q13361286","Q1406","Q5014725","Q98973368"],"platforms":["ps4"],"games":["ps4:zorro-the-chronicles"]}
-{"id":"Q115514682","wikidata":"Q115514682","title":"ZillerNet","date":"2005-01-01","wikidata_platforms":["Q132020"],"platforms":["xbox"],"games":["xbox:zillernet"]}
-{"id":"Q118176885","wikidata":"Q118176885","title":"Ziriax","date":"1990-01-01","developers":["The Whiz Kidz"],"publishers":["The Software Business"],"genres":["science fiction video game","shoot 'em up"],"igdb":"ziriax","mobygames":"11942","wikidata_platforms":["Q100047"],"platforms":["amiga"],"games":["amiga:ziriax"]}
-{"id":"Q122168922","wikidata":"Q122168922","title":"Zabu","genres":["beat 'em up"],"wikidata_platforms":["Q10676"],"platforms":["mega-drive"],"games":["mega-drive:zabu"]}
-{"id":"Q123944301","wikidata":"Q123944301","title":"Zipang","title_ja":"ZIPANG","date":"1990-12-14","developers":["Pack-In-Video"],"genres":["platform game","puzzle video game"],"igdb":"zipang","wikidata_platforms":["Q1057377"],"platforms":["pc-engine"],"games":["pc-engine:zipang"]}
-{"id":"Q123944319","wikidata":"Q123944319","title":"Zipang","title_ja":"ジパング","date":"2005-05-26","developers":["Artdink"],"publishers":["Bandai"],"genres":["strategy video game"],"igdb":"zipang--1","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:zipang"]}
-{"id":"Q124075909","wikidata":"Q124075909","title":"Zombie Defense","date":"2016-09-30","genres":["action game","casual game","strategy video game"],"igdb":"zombie-defense","mobygames":"85366","wikidata_platforms":["Q1406","Q14116","Q388","Q56942"],"platforms":["wii-u"],"games":["wii-u:zombie-defense"]}
 {"id":"Q125953114","wikidata":"Q125953114","title":"Zombie Skape","date":"2012-12-13","publishers":["EnjoyUp"],"igdb":"zombie-skape","mobygames":"90553","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:zombie-skape","dsi:zombie-skape-2"]}
-{"id":"Q126186779","wikidata":"Q126186779","title":"Zork Trilogy","mobygames":"8593","wikidata_platforms":["Q100047","Q1406"],"platforms":["amiga"],"games":["amiga:zork-trilogy"]}
-{"id":"Q126531993","wikidata":"Q126531993","title":"Zoboomafoo: Playtime in Zobooland","date":"2001-10-01","developers":["Blizzard Albany"],"publishers":["Encore, Inc."],"genres":["2D platform game"],"igdb":"zoboomafoo-playtime-in-zobooland","mobygames":"173899","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:zoboomafoo-playtime-in-zobooland"]}
 {"id":"Q127685047","wikidata":"Q127685047","title":"Zelda no Densetsu: Kamigami no Triforce","date":"1997-03-02","developers":["Nintendo Research & Development 2"],"publishers":["St.GIGA"],"series":["BS The Legend of Zelda","The Legend of Zelda"],"wikidata_platforms":["Q1193565"],"platforms":["satellaview"],"games":["satellaview:zelda-no-densetsu-kamigami-no-triforce","satellaview:zelda-no-densetsu-kamigami-no-triforce-2","satellaview:zelda-no-densetsu-kamigami-no-triforce-3","satellaview:zelda-no-densetsu-kamigami-no-triforce-4","satellaview:zelda-no-densetsu-kamigami-no-triforce-5","satellaview:zelda-no-densetsu-kamigami-no-triforce-6","satellaview:zelda-no-densetsu-kamigami-no-triforce-7","satellaview:zelda-no-densetsu-kamigami-no-triforce-8","satellaview:zelda-no-densetsu-kamigami-no-triforce-9"]}
-{"id":"Q135058151","wikidata":"Q135058151","title":"ZPF","date":"2025-11-20","developers":["Mega Cat Studios"],"publishers":["Mega Cat Studios"],"genres":["horizontally scrolling shooter"],"igdb":"zpf","mobygames":"259394","wikidata_platforms":["Q10676","Q13361286","Q1406","Q19610114","Q98973368"],"platforms":["mega-drive"],"games":["mega-drive:zpf"]}
-{"id":"Q137636940","wikidata":"Q137636940","title":"Zoku Mikagura Shōjo Tanteidan: Kanketsuhen","title_ja":"続・御神楽少女探偵団 〜完結編〜","date":"1999-10-07","genres":["murder mystery game","visual novel"],"series":["Mikagura Shōjo Tanteidan"],"wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:zoku-mikagura-shoujo-tanteidan-kanketsuhen","ps1:zoku-mikagura-shoujo-tanteidan-kanketsuhen-2"]}
 {"id":"acorn-archimedes:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","platforms":["acorn-archimedes"],"games":["acorn-archimedes:zool-ninja-of-the-nth-dimension"]}
 {"id":"acorn-atom:zodiac","title":"Zodiac","platforms":["acorn-atom"],"games":["acorn-atom:zodiac"]}
 {"id":"amiga-cd32:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the Nth Dimension","platforms":["amiga-cd32"],"games":["amiga-cd32:zool-ninja-of-the-nth-dimension"]}
 {"id":"amiga-cd:zgr3d","title":"ZGR3D","platforms":["amiga-cd"],"games":["amiga-cd:zgr3d"]}
 {"id":"amiga-cd:zombie-massacre","title":"Zombie Massacre","platforms":["amiga-cd"],"games":["amiga-cd:zombie-massacre"]}
 {"id":"amiga-cd:zoom-release-2","title":"Zoom - Release 2","platforms":["amiga-cd"],"games":["amiga-cd:zoom-release-2"]}
+{"id":"amiga:z-out","title":"Z-Out","platforms":["amiga"],"games":["amiga:z-out"]}
+{"id":"amiga:zak-mckracken-and-the-alien-mindbenders","title":"Zak McKracken and the Alien Mindbenders","platforms":["amiga"],"games":["amiga:zak-mckracken-and-the-alien-mindbenders"]}
+{"id":"amiga:zak-mckracken-and-the-alien-mindbenders-2","title":"Zak McKracken and the Alien Mindbenders","platforms":["amiga"],"games":["amiga:zak-mckracken-and-the-alien-mindbenders-2"]}
+{"id":"amiga:zak-mckracken-and-the-alien-mindbenders-3","title":"Zak McKracken and the Alien Mindbenders","platforms":["amiga"],"games":["amiga:zak-mckracken-and-the-alien-mindbenders-3"]}
+{"id":"amiga:zany-golf","title":"Zany Golf","platforms":["amiga"],"games":["amiga:zany-golf"]}
+{"id":"amiga:zarathrusta","title":"Zarathrusta","platforms":["amiga"],"games":["amiga:zarathrusta"]}
 {"id":"amiga:zargon","title":"Zargon","platforms":["amiga"],"games":["amiga:zargon"]}
+{"id":"amiga:zeewolf","title":"Zeewolf","platforms":["amiga"],"games":["amiga:zeewolf"]}
+{"id":"amiga:zeewolf-2-wild-justice","title":"Zeewolf 2 - Wild Justice","platforms":["amiga"],"games":["amiga:zeewolf-2-wild-justice"]}
+{"id":"amiga:ziriax","title":"Ziriax","platforms":["amiga"],"games":["amiga:ziriax"]}
+{"id":"amiga:zombi","title":"Zombi","platforms":["amiga"],"games":["amiga:zombi"]}
 {"id":"amiga:zone-warrior","title":"Zone Warrior","platforms":["amiga"],"games":["amiga:zone-warrior"]}
 {"id":"amiga:zool-2","title":"Zool 2","platforms":["amiga"],"games":["amiga:zool-2"]}
 {"id":"amiga:zool-2-2","title":"Zool 2","platforms":["amiga"],"games":["amiga:zool-2-2"]}
@@ -195,8 +85,13 @@
 {"id":"amiga:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","platforms":["amiga"],"games":["amiga:zool-ninja-of-the-nth-dimension"]}
 {"id":"amiga:zool-ninja-of-the-nth-dimension-2","title":"Zool - Ninja of the 'Nth' Dimension","platforms":["amiga"],"games":["amiga:zool-ninja-of-the-nth-dimension-2"]}
 {"id":"amiga:zool-ninja-of-the-nth-dimension-3","title":"Zool - Ninja of the 'Nth' Dimension","platforms":["amiga"],"games":["amiga:zool-ninja-of-the-nth-dimension-3"]}
+{"id":"amiga:zoom","title":"Zoom!","platforms":["amiga"],"games":["amiga:zoom"]}
 {"id":"amiga:zork-i-the-great-underground-empire","title":"Zork I - The Great Underground Empire","platforms":["amiga"],"games":["amiga:zork-i-the-great-underground-empire"]}
+{"id":"amiga:zork-ii-the-wizard-of-frobozz","title":"Zork II - The Wizard of Frobozz","platforms":["amiga"],"games":["amiga:zork-ii-the-wizard-of-frobozz"]}
+{"id":"amiga:zork-trilogy","title":"Zork Trilogy","platforms":["amiga"],"games":["amiga:zork-trilogy"]}
 {"id":"amiga:zork-zero-the-revenge-of-megaboz","title":"Zork Zero - The Revenge of Megaboz","platforms":["amiga"],"games":["amiga:zork-zero-the-revenge-of-megaboz"]}
+{"id":"amiga:zyconix","title":"Zyconix","platforms":["amiga"],"games":["amiga:zyconix"]}
+{"id":"amiga:zynaps","title":"Zynaps","platforms":["amiga"],"games":["amiga:zynaps"]}
 {"id":"amiga:zynaps-nebulus","title":"Zynaps + Nebulus","platforms":["amiga"],"games":["amiga:zynaps-nebulus"]}
 {"id":"apf-imagination-machine:zap","title":"Zap","platforms":["apf-imagination-machine"],"games":["apf-imagination-machine:zap"]}
 {"id":"apple-2:zaxxon-disk-1","title":"Zaxxon (Disk 1)","platforms":["apple-2"],"games":["apple-2:zaxxon-disk-1"]}
@@ -204,6 +99,8 @@
 {"id":"arduboy:zoo","title":"Zoo","platforms":["arduboy"],"games":["arduboy:zoo"]}
 {"id":"arduboy:zoo-at-midnight","title":"Zoo at Midnight","platforms":["arduboy"],"games":["arduboy:zoo-at-midnight"]}
 {"id":"arduboy:zooescape","title":"ZooEscape","platforms":["arduboy"],"games":["arduboy:zooescape"]}
+{"id":"atari-2600:z-tack","title":"Z-Tack","platforms":["atari-2600"],"games":["atari-2600:z-tack"]}
+{"id":"atari-2600:zaxxon","title":"Zaxxon","platforms":["atari-2600"],"games":["atari-2600:zaxxon"]}
 {"id":"atari-2600:zippy-the-porcupine","title":"Zippy the Porcupine","platforms":["atari-2600"],"games":["atari-2600:zippy-the-porcupine"]}
 {"id":"atari-2600:zippy-the-porcupine-2","title":"Zippy the Porcupine","platforms":["atari-2600"],"games":["atari-2600:zippy-the-porcupine-2"]}
 {"id":"atari-2600:zoo-fun","title":"Zoo Fun","platforms":["atari-2600"],"games":["atari-2600:zoo-fun"]}
@@ -262,15 +159,35 @@
 {"id":"bd-video:zookeeper-djurens-hjalte","title":"Zookeeper - Djurens Hjalte","platforms":["bd-video"],"games":["bd-video:zookeeper-djurens-hjalte"]}
 {"id":"c64:z-pilot","title":"Z-Pilot","platforms":["c64"],"games":["c64:z-pilot"]}
 {"id":"c64:z-pilot-2","title":"Z-Pilot","platforms":["c64"],"games":["c64:z-pilot-2"]}
+{"id":"c64:zak-mckracken-and-the-alien-mindbenders","title":"Zak McKracken and the Alien Mindbenders","platforms":["c64"],"games":["c64:zak-mckracken-and-the-alien-mindbenders"]}
+{"id":"c64:zamzara","title":"Zamzara","platforms":["c64"],"games":["c64:zamzara"]}
 {"id":"c64:zarcon","title":"Zarcon","platforms":["c64"],"games":["c64:zarcon"]}
+{"id":"c64:zaxxon","title":"Zaxxon","platforms":["c64"],"games":["c64:zaxxon"]}
+{"id":"c64:zaxxon-2","title":"Zaxxon","platforms":["c64"],"games":["c64:zaxxon-2"]}
+{"id":"c64:zaxxon-3","title":"Zaxxon","platforms":["c64"],"games":["c64:zaxxon-3"]}
+{"id":"c64:zaxxon-4","title":"Zaxxon","platforms":["c64"],"games":["c64:zaxxon-4"]}
+{"id":"c64:zenji","title":"Zenji","platforms":["c64"],"games":["c64:zenji"]}
+{"id":"c64:zenji-2","title":"Zenji","platforms":["c64"],"games":["c64:zenji-2"]}
+{"id":"c64:zeppelin","title":"Zeppelin","platforms":["c64"],"games":["c64:zeppelin"]}
 {"id":"c64:zeppelin-rescue","title":"Zeppelin Rescue","platforms":["c64"],"games":["c64:zeppelin-rescue"]}
 {"id":"c64:zig-zag","title":"Zig Zag","platforms":["c64"],"games":["c64:zig-zag"]}
 {"id":"c64:zig-zag-2","title":"Zig Zag","platforms":["c64"],"games":["c64:zig-zag-2"]}
 {"id":"c64:zim-sala-bim","title":"Zim Sala Bim","platforms":["c64"],"games":["c64:zim-sala-bim"]}
+{"id":"c64:zodiac","title":"Zodiac","platforms":["c64"],"games":["c64:zodiac"]}
 {"id":"c64:zoid","title":"Zoid","platforms":["c64"],"games":["c64:zoid"]}
 {"id":"c64:zoids","title":"Zoids","platforms":["c64"],"games":["c64:zoids"]}
+{"id":"c64:zolyx","title":"Zolyx","platforms":["c64"],"games":["c64:zolyx"]}
+{"id":"c64:zone-ranger","title":"Zone Ranger","platforms":["c64"],"games":["c64:zone-ranger"]}
+{"id":"c64:zone-ranger-2","title":"Zone Ranger","platforms":["c64"],"games":["c64:zone-ranger-2"]}
+{"id":"c64:zoom","title":"Zoom!","platforms":["c64"],"games":["c64:zoom"]}
 {"id":"c64:zoomerang","title":"Zoomerang","platforms":["c64"],"games":["c64:zoomerang"]}
 {"id":"c64:zork-i-the-great-underground-empire","title":"Zork I - The Great Underground Empire","platforms":["c64"],"games":["c64:zork-i-the-great-underground-empire"]}
+{"id":"c64:zork-ii-the-wizard-of-frobozz","title":"Zork II - The Wizard of Frobozz","platforms":["c64"],"games":["c64:zork-ii-the-wizard-of-frobozz"]}
+{"id":"c64:zorro","title":"Zorro","platforms":["c64"],"games":["c64:zorro"]}
+{"id":"c64:zub","title":"Zub","platforms":["c64"],"games":["c64:zub"]}
+{"id":"c64:zulu","title":"Zulu","platforms":["c64"],"games":["c64:zulu"]}
+{"id":"c64:zynaps","title":"Zynaps","platforms":["c64"],"games":["c64:zynaps"]}
+{"id":"c64:zynaps-2","title":"Zynaps","platforms":["c64"],"games":["c64:zynaps-2"]}
 {"id":"c64:zyron","title":"Zyron","platforms":["c64"],"games":["c64:zyron"]}
 {"id":"c64:zyto","title":"Zyto","platforms":["c64"],"games":["c64:zyto"]}
 {"id":"c64:zzz","title":"Zzz","platforms":["c64"],"games":["c64:zzz"]}
@@ -290,6 +207,11 @@
 {"id":"cd-rom:zillion-sounds-a","title":"Zillion Sounds, A","platforms":["cd-rom"],"games":["cd-rom:zillion-sounds-a"]}
 {"id":"cd-rom:zonealarm-security-suite","title":"ZoneAlarm - Security Suite","platforms":["cd-rom"],"games":["cd-rom:zonealarm-security-suite"]}
 {"id":"cd-rom:zoo-guides-the-rainforest","title":"Zoo Guides - The Rainforest","platforms":["cd-rom"],"games":["cd-rom:zoo-guides-the-rainforest"]}
+{"id":"dreamcast:zero-gunner-2","title":"Zero Gunner 2","platforms":["dreamcast"],"games":["dreamcast:zero-gunner-2"]}
+{"id":"dreamcast:zombie-revenge","title":"Zombie Revenge","platforms":["dreamcast"],"games":["dreamcast:zombie-revenge"]}
+{"id":"dreamcast:zombie-revenge-2","title":"Zombie Revenge","platforms":["dreamcast"],"games":["dreamcast:zombie-revenge-2"]}
+{"id":"dreamcast:zombie-revenge-3","title":"Zombie Revenge","platforms":["dreamcast"],"games":["dreamcast:zombie-revenge-3"]}
+{"id":"dreamcast:zusar-vasar","title":"Zusar Vasar","platforms":["dreamcast"],"games":["dreamcast:zusar-vasar"]}
 {"id":"dsi:zacross","title":"Zacross","platforms":["dsi"],"games":["dsi:zacross"]}
 {"id":"dsi:zaojiao-lewan-wo-di-tonghua-huiben-xiaohai-tu-di-gushi","title":"Zaojiao Lewan Wo Di Tonghua Huiben - Xiaohai Tu Di Gushi","platforms":["dsi"],"games":["dsi:zaojiao-lewan-wo-di-tonghua-huiben-xiaohai-tu-di-gushi"]}
 {"id":"dsi:zaojiao-leyuan-wo-de-tonghua-huiben-xiaohai-tu-de-gushi","title":"Zaojiao Leyuan wo de Tonghua Huiben - Xiaohai tu de Gushi","platforms":["dsi"],"games":["dsi:zaojiao-leyuan-wo-de-tonghua-huiben-xiaohai-tu-de-gushi"]}
@@ -326,8 +248,18 @@
 {"id":"fm-towns:zoku-youjuu-senki-suna-no-mokushiroku","title":"Zoku Youjuu Senki - Suna no Mokushiroku","platforms":["fm-towns"],"games":["fm-towns:zoku-youjuu-senki-suna-no-mokushiroku"]}
 {"id":"game-gear:zan-gear","title":"Zan Gear","developers":["Wolf Team"],"platforms":["game-gear"],"games":["game-gear:zan-gear"]}
 {"id":"game-gear:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","developers":["Gremlin Graphics Software"],"platforms":["game-gear"],"games":["game-gear:zool-ninja-of-the-nth-dimension"]}
+{"id":"game-gear:zoop","title":"Zoop","developers":["Hookstone"],"platforms":["game-gear"],"games":["game-gear:zoop"]}
 {"id":"game-gear:zoop-em-up","title":"Zoop'em Up","platforms":["game-gear"],"games":["game-gear:zoop-em-up"]}
 {"id":"game-wave:zap-21","title":"Zap 21","platforms":["game-wave"],"games":["game-wave:zap-21"]}
+{"id":"gamecube:zapper","title":"Zapper","platforms":["gamecube"],"games":["gamecube:zapper"]}
+{"id":"gamecube:zapper-2","title":"Zapper","platforms":["gamecube"],"games":["gamecube:zapper-2"]}
+{"id":"gamecube:zatch-bell-mamodo-battles","title":"Zatch Bell! Mamodo Battles","platforms":["gamecube"],"games":["gamecube:zatch-bell-mamodo-battles"]}
+{"id":"gamecube:zatch-bell-mamodo-fury","title":"Zatch Bell! Mamodo Fury","platforms":["gamecube"],"games":["gamecube:zatch-bell-mamodo-fury"]}
+{"id":"gamecube:zoids-battle-legends","title":"Zoids - Battle Legends","platforms":["gamecube"],"games":["gamecube:zoids-battle-legends"]}
+{"id":"gamecube:zoids-full-metal-crash","title":"Zoids - Full Metal Crash","platforms":["gamecube"],"games":["gamecube:zoids-full-metal-crash"]}
+{"id":"gamecube:zoids-vs","title":"Zoids Vs.","platforms":["gamecube"],"games":["gamecube:zoids-vs"]}
+{"id":"gamecube:zoids-vs-iii","title":"Zoids Vs. III","platforms":["gamecube"],"games":["gamecube:zoids-vs-iii"]}
+{"id":"gamecube:zoocube","title":"ZooCube","platforms":["gamecube"],"games":["gamecube:zoocube"]}
 {"id":"gb:zagan-warrior","title":"Zagan Warrior","platforms":["gb"],"games":["gb:zagan-warrior"]}
 {"id":"gb:zelda-majora-s-mask","title":"Zelda - Majora's Mask","platforms":["gb"],"games":["gb:zelda-majora-s-mask"]}
 {"id":"gb:zelda-s-adventure","title":"Zelda's Adventure","platforms":["gb"],"games":["gb:zelda-s-adventure"]}
@@ -336,26 +268,34 @@
 {"id":"gb:zerd-no-densetsu","title":"Zerd no Densetsu","platforms":["gb"],"games":["gb:zerd-no-densetsu"]}
 {"id":"gb:zerd-no-densetsu-2-xerd-gishin-no-ryouiki","title":"Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki","platforms":["gb"],"games":["gb:zerd-no-densetsu-2-xerd-gishin-no-ryouiki"]}
 {"id":"gb:zettai-muteki-raijin-oh","title":"Zettai Muteki Raijin-Oh","platforms":["gb"],"games":["gb:zettai-muteki-raijin-oh"]}
+{"id":"gb:zoids-densetsu","title":"Zoids Densetsu","platforms":["gb"],"games":["gb:zoids-densetsu"]}
 {"id":"gb:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","platforms":["gb"],"games":["gb:zool-ninja-of-the-nth-dimension"]}
 {"id":"gb:zoop","title":"Zoop","platforms":["gb"],"games":["gb:zoop"]}
 {"id":"gb:zuigao-jimi-top-secret","title":"Zuigao Jimi (Top Secret)","platforms":["gb"],"games":["gb:zuigao-jimi-top-secret"]}
+{"id":"gba:zapper","title":"Zapper","platforms":["gba"],"games":["gba:zapper"]}
+{"id":"gba:zatchbell-electric-arena","title":"Zatchbell! - Electric Arena","platforms":["gba"],"games":["gba:zatchbell-electric-arena"]}
 {"id":"gba:zen-nihon-shounen-soccer-taikai-2-mezase-nihon-ichi","title":"Zen-Nihon Shounen Soccer Taikai 2 - Mezase Nihon-ichi!","platforms":["gba"],"games":["gba:zen-nihon-shounen-soccer-taikai-2-mezase-nihon-ichi"]}
 {"id":"gba:zenf","title":"ZenF","platforms":["gba"],"games":["gba:zenf"]}
 {"id":"gba:zero-one","title":"Zero One","platforms":["gba"],"games":["gba:zero-one"]}
+{"id":"gba:zero-one-sp","title":"Zero One SP","platforms":["gba"],"games":["gba:zero-one-sp"]}
 {"id":"gba:zero-tours","title":"Zero-Tours","platforms":["gba"],"games":["gba:zero-tours"]}
 {"id":"gba:zettaizetsumei-dangerous-jiisan-3-hateshinaki-mamonogatari","title":"Zettaizetsumei Dangerous Jiisan 3 - Hateshinaki Mamonogatari","platforms":["gba"],"games":["gba:zettaizetsumei-dangerous-jiisan-3-hateshinaki-mamonogatari"]}
 {"id":"gba:zettaizetsumei-dangerous-jiisan-naki-no-1-kai-zettaifukujuu-violence-kouchou-wagahai-ga-1-ban-erainjai","title":"Zettaizetsumei Dangerous Jiisan - Naki no 1-kai - Zettaifukujuu Violence Kouchou - Wagahai ga 1-ban Erainjai!!","platforms":["gba"],"games":["gba:zettaizetsumei-dangerous-jiisan-naki-no-1-kai-zettaifukujuu-violence-kouchou-wagahai-ga-1-ban-erainjai"]}
 {"id":"gba:zettaizetsumei-dangerous-jiisan-shijou-saikyou-no-dogeza","title":"Zettaizetsumei Dangerous Jiisan - Shijou Saikyou no Dogeza","platforms":["gba"],"games":["gba:zettaizetsumei-dangerous-jiisan-shijou-saikyou-no-dogeza"]}
 {"id":"gba:zettaizetsumei-dangerous-jiisan-tsuu-ikari-no-oshioki-blues","title":"Zettaizetsumei Dangerous Jiisan Tsuu - Ikari no Oshioki Blues","platforms":["gba"],"games":["gba:zettaizetsumei-dangerous-jiisan-tsuu-ikari-no-oshioki-blues"]}
+{"id":"gba:zidane-football-generation-2002","title":"Zidane - Football Generation 2002","platforms":["gba"],"games":["gba:zidane-football-generation-2002"]}
 {"id":"gba:zipline-zapper","title":"Zipline Zapper","platforms":["gba"],"games":["gba:zipline-zapper"]}
 {"id":"gba:zoey-101","title":"Zoey 101","platforms":["gba"],"games":["gba:zoey-101"]}
 {"id":"gba:zoids-legacy","title":"Zoids - Legacy","platforms":["gba"],"games":["gba:zoids-legacy"]}
 {"id":"gba:zoids-saga","title":"Zoids Saga","platforms":["gba"],"games":["gba:zoids-saga"]}
 {"id":"gba:zoids-saga-fuzors","title":"Zoids Saga - Fuzors","platforms":["gba"],"games":["gba:zoids-saga-fuzors"]}
 {"id":"gba:zombie-nest","title":"Zombie Nest","platforms":["gba"],"games":["gba:zombie-nest"]}
+{"id":"gba:zone-of-the-enders-the-fist-of-mars","title":"Zone of the Enders - The Fist of Mars","platforms":["gba"],"games":["gba:zone-of-the-enders-the-fist-of-mars"]}
+{"id":"gba:zoocube","title":"ZooCube","platforms":["gba"],"games":["gba:zoocube"]}
 {"id":"gba:zooo-action-puzzle-game","title":"Zooo - Action Puzzle Game","platforms":["gba"],"games":["gba:zooo-action-puzzle-game"]}
 {"id":"gbc:zagan-warrior","title":"Zagan Warrior","platforms":["gbc"],"games":["gbc:zagan-warrior"]}
 {"id":"gbc:zap-em","title":"Zap'em","platforms":["gbc"],"games":["gbc:zap-em"]}
+{"id":"gbc:zebco-fishing","title":"Zebco Fishing!","platforms":["gbc"],"games":["gbc:zebco-fishing"]}
 {"id":"gbc:zelda-s-adventure","title":"Zelda's Adventure","platforms":["gbc"],"games":["gbc:zelda-s-adventure"]}
 {"id":"gbc:zen-nihon-shounen-soccer-taikai-mezase-nihon-ichi","title":"Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!","platforms":["gbc"],"games":["gbc:zen-nihon-shounen-soccer-taikai-mezase-nihon-ichi"]}
 {"id":"gbc:zephyr-s-pass","title":"Zephyr's Pass","platforms":["gbc"],"games":["gbc:zephyr-s-pass"]}
@@ -363,8 +303,11 @@
 {"id":"gbc:zhong-zhuang-ji-bing","title":"Zhong Zhuang Ji Bing","platforms":["gbc"],"games":["gbc:zhong-zhuang-ji-bing"]}
 {"id":"gbc:zidane-football-generation","title":"Zidane - Football Generation","platforms":["gbc"],"games":["gbc:zidane-football-generation"]}
 {"id":"gbc:zippy-the-pinecone","title":"Zippy The Pinecone","platforms":["gbc"],"games":["gbc:zippy-the-pinecone"]}
+{"id":"gbc:zoboomafoo-playtime-in-zobooland","title":"Zoboomafoo - Playtime in Zobooland","platforms":["gbc"],"games":["gbc:zoboomafoo-playtime-in-zobooland"]}
 {"id":"gbc:zodiac","title":"Zodiac","platforms":["gbc"],"games":["gbc:zodiac"]}
+{"id":"gbc:zoids-jashin-fukkatsu-genobreaker-hen","title":"Zoids - Jashin Fukkatsu! Genobreaker Hen","platforms":["gbc"],"games":["gbc:zoids-jashin-fukkatsu-genobreaker-hen"]}
 {"id":"gbc:zoids-shirogane-no-juukishin-liger-zero","title":"Zoids - Shirogane no Juukishin Liger Zero","platforms":["gbc"],"games":["gbc:zoids-shirogane-no-juukishin-liger-zero"]}
+{"id":"gbc:zok-zok-heroes","title":"Zok Zok Heroes","platforms":["gbc"],"games":["gbc:zok-zok-heroes"]}
 {"id":"gbc:zone-control","title":"Zone Control","platforms":["gbc"],"games":["gbc:zone-control"]}
 {"id":"gbc:zook-z","title":"Zook Z","platforms":["gbc"],"games":["gbc:zook-z"]}
 {"id":"gbc:zork-harris","title":"Zork + Harris","platforms":["gbc"],"games":["gbc:zork-harris"]}
@@ -379,30 +322,49 @@
 {"id":"macintosh:zork-ii","title":"Zork II","platforms":["macintosh"],"games":["macintosh:zork-ii"]}
 {"id":"macintosh:zork-ii-alt","title":"Zork II (Alt)","platforms":["macintosh"],"games":["macintosh:zork-ii-alt"]}
 {"id":"macintosh:zork-iii","title":"Zork III","platforms":["macintosh"],"games":["macintosh:zork-iii"]}
+{"id":"macintosh:zork-nemesis-disc-1","title":"Zork Nemesis (Disc 1)","platforms":["macintosh"],"games":["macintosh:zork-nemesis-disc-1"]}
+{"id":"macintosh:zork-nemesis-disc-2","title":"Zork Nemesis (Disc 2)","platforms":["macintosh"],"games":["macintosh:zork-nemesis-disc-2"]}
+{"id":"macintosh:zork-nemesis-disc-3","title":"Zork Nemesis (Disc 3)","platforms":["macintosh"],"games":["macintosh:zork-nemesis-disc-3"]}
+{"id":"master-system:zaxxon-3-d","title":"Zaxxon 3-D","developers":["Sega"],"platforms":["master-system"],"games":["master-system:zaxxon-3-d"]}
 {"id":"master-system:zemina-best-25","title":"Zemina Best 25","platforms":["master-system"],"games":["master-system:zemina-best-25"]}
 {"id":"master-system:zemina-best-39","title":"Zemina Best 39","platforms":["master-system"],"games":["master-system:zemina-best-39"]}
 {"id":"master-system:zemina-best-88","title":"Zemina Best 88","platforms":["master-system"],"games":["master-system:zemina-best-88"]}
 {"id":"master-system:zemina-rompack-q-bert-sports-3-gulkave-pooyan","title":"Zemina Rompack - Q-Bert + Sports 3 + Gulkave + Pooyan","platforms":["master-system"],"games":["master-system:zemina-rompack-q-bert-sports-3-gulkave-pooyan"]}
 {"id":"master-system:ziggurat-3d","title":"Ziggurat 3D","platforms":["master-system"],"games":["master-system:ziggurat-3d"]}
+{"id":"master-system:zillion","title":"Zillion","developers":["Sega R&D 2"],"platforms":["master-system"],"games":["master-system:zillion"]}
 {"id":"master-system:zillion-ii-the-tri-formation","title":"Zillion II - The Tri Formation","developers":["Sega R&D 2"],"platforms":["master-system"],"games":["master-system:zillion-ii-the-tri-formation"]}
 {"id":"master-system:zombi-terror","title":"Zombi Terror","platforms":["master-system"],"games":["master-system:zombi-terror"]}
 {"id":"master-system:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","developers":["Gremlin Graphics Software"],"platforms":["master-system"],"games":["master-system:zool-ninja-of-the-nth-dimension"]}
+{"id":"mega-drive:zabu","title":"Zabu","platforms":["mega-drive"],"games":["mega-drive:zabu"]}
+{"id":"mega-drive:zan-yasha-enbukyoku","title":"Zan - Yasha Enbukyoku","developers":["Wolf Team"],"platforms":["mega-drive"],"games":["mega-drive:zan-yasha-enbukyoku"]}
+{"id":"mega-drive:zany-golf","title":"Zany Golf","developers":["Electronic Arts"],"platforms":["mega-drive"],"games":["mega-drive:zany-golf"]}
 {"id":"mega-drive:zaverox","title":"Zaverox","platforms":["mega-drive"],"games":["mega-drive:zaverox"]}
+{"id":"mega-drive:zero-the-kamikaze-squirrel","title":"Zero the Kamikaze Squirrel","developers":["Iguana Entertainment"],"platforms":["mega-drive"],"games":["mega-drive:zero-the-kamikaze-squirrel"]}
+{"id":"mega-drive:zero-tolerance","title":"Zero Tolerance","developers":["Technopop, Accolade"],"platforms":["mega-drive"],"games":["mega-drive:zero-tolerance"]}
 {"id":"mega-drive:zero-tolerance-underground","title":"Zero Tolerance Underground","platforms":["mega-drive"],"games":["mega-drive:zero-tolerance-underground"]}
+{"id":"mega-drive:zero-wing","title":"Zero Wing","developers":["Toaplan"],"platforms":["mega-drive"],"games":["mega-drive:zero-wing"]}
 {"id":"mega-drive:zhanqi-chinese-battle-chess","title":"Zhanqi - Chinese Battle Chess","developers":["Unknown"],"platforms":["mega-drive"],"games":["mega-drive:zhanqi-chinese-battle-chess"]}
 {"id":"mega-drive:zhen-shihun-samurai-spirits-ii","title":"Zhen Shihun - Samurai Spirits II","developers":["Unknown"],"platforms":["mega-drive"],"games":["mega-drive:zhen-shihun-samurai-spirits-ii"]}
 {"id":"mega-drive:zhongguo-xiangqi","title":"Zhongguo Xiangqi","developers":["Dragons Team"],"platforms":["mega-drive"],"games":["mega-drive:zhongguo-xiangqi"]}
 {"id":"mega-drive:zhua-gui-dashi-ghost-hunter","title":"Zhua Gui Dashi - Ghost Hunter","developers":["Chuanpu Technology (Jumbo)"],"platforms":["mega-drive"],"games":["mega-drive:zhua-gui-dashi-ghost-hunter"]}
 {"id":"mega-drive:zombi-terror","title":"Zombi Terror","platforms":["mega-drive"],"games":["mega-drive:zombi-terror"]}
 {"id":"mega-drive:zombie-high","title":"Zombie High","developers":["Electronic Arts"],"platforms":["mega-drive"],"games":["mega-drive:zombie-high"]}
+{"id":"mega-drive:zombies","title":"Zombies","developers":["LucasArts"],"platforms":["mega-drive"],"games":["mega-drive:zombies"]}
+{"id":"mega-drive:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","developers":["Gremlin Graphics Software"],"platforms":["mega-drive"],"games":["mega-drive:zool-ninja-of-the-nth-dimension"]}
+{"id":"mega-drive:zoom","title":"Zoom!","developers":["Sigma Pro-Tech"],"platforms":["mega-drive"],"games":["mega-drive:zoom"]}
 {"id":"mega-drive:zooming-secretary-going-panic","title":"Zooming Secretary - Going Panic","platforms":["mega-drive"],"games":["mega-drive:zooming-secretary-going-panic"]}
+{"id":"mega-drive:zoop","title":"Zoop","developers":["Hookstone, PanelComp"],"platforms":["mega-drive"],"games":["mega-drive:zoop"]}
+{"id":"mega-drive:zpf","title":"ZPF","platforms":["mega-drive"],"games":["mega-drive:zpf"]}
 {"id":"mega-duck:zipball","title":"Zipball","platforms":["mega-duck"],"games":["mega-duck:zipball"]}
 {"id":"msx2:zanac-ex","title":"Zanac Ex","platforms":["msx2"],"games":["msx2:zanac-ex"]}
 {"id":"msx2:zoids-chuuou-tairiku-no-tatakai","title":"Zoids - Chuuou Tairiku no Tatakai","platforms":["msx2"],"games":["msx2:zoids-chuuou-tairiku-no-tatakai"]}
 {"id":"msx2:zombie-hunter","title":"Zombie Hunter","platforms":["msx2"],"games":["msx2:zombie-hunter"]}
 {"id":"msx2:zukkoke-yajikita-onmitsu-douchuu","title":"Zukkoke Yajikita Onmitsu Douchuu","platforms":["msx2"],"games":["msx2:zukkoke-yajikita-onmitsu-douchuu"]}
 {"id":"msx:zaider-battle-of-peguss","title":"Zaider - Battle of Peguss","platforms":["msx"],"games":["msx:zaider-battle-of-peguss"]}
+{"id":"msx:zanac","title":"Zanac","platforms":["msx"],"games":["msx:zanac"]}
+{"id":"msx:zaxxon","title":"Zaxxon","platforms":["msx"],"games":["msx:zaxxon"]}
 {"id":"msx:zen","title":"Zen","platforms":["msx"],"games":["msx:zen"]}
+{"id":"msx:zenji","title":"Zenji","platforms":["msx"],"games":["msx:zenji"]}
 {"id":"msx:zexas-limited","title":"Zexas Limited","platforms":["msx"],"games":["msx:zexas-limited"]}
 {"id":"msx:zoom-909","title":"Zoom 909","platforms":["msx"],"games":["msx:zoom-909"]}
 {"id":"n64:zool-majuu-tsukai-densetsu","title":"Zool - Majuu Tsukai Densetsu","platforms":["n64"],"games":["n64:zool-majuu-tsukai-densetsu"]}
@@ -414,12 +376,14 @@
 {"id":"nds:zoids-dash-taikenban","title":"Zoids Dash Taikenban","platforms":["nds"],"games":["nds:zoids-dash-taikenban"]}
 {"id":"nds:zombie-daisuki-taikenban","title":"Zombie Daisuki - Taikenban","platforms":["nds"],"games":["nds:zombie-daisuki-taikenban"]}
 {"id":"nes:zack-in-time","title":"Zack in Time","platforms":["nes"],"games":["nes:zack-in-time"]}
+{"id":"nes:zanac","title":"Zanac","platforms":["nes"],"games":["nes:zanac"]}
 {"id":"nes:zap-ruder","title":"Zap Ruder","platforms":["nes"],"games":["nes:zap-ruder"]}
 {"id":"nes:zapp","title":"Zapp","platforms":["nes"],"games":["nes:zapp"]}
 {"id":"nes:zdey-the-game","title":"Zdey The Game","platforms":["nes"],"games":["nes:zdey-the-game"]}
 {"id":"nes:zdey-the-game-2","title":"Zdey The Game","platforms":["nes"],"games":["nes:zdey-the-game-2"]}
 {"id":"nes:zelda-chuanshuo-san-shen-zhili","title":"Zelda Chuanshuo - San Shen Zhili","platforms":["nes"],"games":["nes:zelda-chuanshuo-san-shen-zhili"]}
 {"id":"nes:zelda-chuanshuo-shenqi-de-maozi","title":"Zelda Chuanshuo - Shenqi de Maozi","developers":["Shenzhen Nanjing Technology Co., Ltd."],"platforms":["nes"],"games":["nes:zelda-chuanshuo-shenqi-de-maozi"]}
+{"id":"nes:zelda-ii-the-adventure-of-link","title":"Zelda II - The Adventure of Link","platforms":["nes"],"games":["nes:zelda-ii-the-adventure-of-link"]}
 {"id":"nes:zen-intergalactic-ninja","title":"Zen - Intergalactic Ninja","platforms":["nes"],"games":["nes:zen-intergalactic-ninja"]}
 {"id":"nes:zhanguo-qunxiong-zhuan","title":"Zhanguo Qunxiong Zhuan","developers":["Fuzhou Waixing Computer Science & Technology Co. Ltd."],"platforms":["nes"],"games":["nes:zhanguo-qunxiong-zhuan"]}
 {"id":"nes:zhen-ben-xiyou-ji","title":"Zhen Ben Xiyou Ji","developers":["Asder"],"platforms":["nes"],"games":["nes:zhen-ben-xiyou-ji"]}
@@ -430,12 +394,16 @@
 {"id":"nes:zhongguo-daheng-maixiang-da-fuweng-zhi-lu","title":"Zhongguo Daheng - Maixiang Da Fuweng Zhi Lu","developers":["Thin Chen"],"platforms":["nes"],"games":["nes:zhongguo-daheng-maixiang-da-fuweng-zhi-lu"]}
 {"id":"nes:zhuangqiu-chuanshuo-hua-zhuang-ii-ball-story","title":"Zhuangqiu Chuanshuo Hua Zhuang II - Ball Story","developers":["Sun Team"],"platforms":["nes"],"games":["nes:zhuangqiu-chuanshuo-hua-zhuang-ii-ball-story"]}
 {"id":"nes:zhuoyue-zhi-jian","title":"Zhuoyue Zhi Jian","platforms":["nes"],"games":["nes:zhuoyue-zhi-jian"]}
+{"id":"nes:zippy-race","title":"Zippy Race","platforms":["nes"],"games":["nes:zippy-race"]}
+{"id":"nes:zoda-s-revenge-startropics-ii","title":"Zoda's Revenge - StarTropics II","platforms":["nes"],"games":["nes:zoda-s-revenge-startropics-ii"]}
 {"id":"nes:zoids-2-zenebas-no-gyakushuu","title":"Zoids 2 - Zenebas no Gyakushuu","platforms":["nes"],"games":["nes:zoids-2-zenebas-no-gyakushuu"]}
 {"id":"nes:zoids-chuuou-tairiku-no-tatakai","title":"Zoids - Chuuou Tairiku no Tatakai","platforms":["nes"],"games":["nes:zoids-chuuou-tairiku-no-tatakai"]}
+{"id":"nes:zoids-mokushiroku","title":"Zoids Mokushiroku","platforms":["nes"],"games":["nes:zoids-mokushiroku"]}
 {"id":"nes:zombie-apocalypse-right-now","title":"Zombie Apocalypse Right Now!","platforms":["nes"],"games":["nes:zombie-apocalypse-right-now"]}
 {"id":"nes:zombie-calavera-prologue","title":"Zombie Calavera Prologue","platforms":["nes"],"games":["nes:zombie-calavera-prologue"]}
 {"id":"nes:zombie-hunter","title":"Zombie Hunter","platforms":["nes"],"games":["nes:zombie-hunter"]}
 {"id":"nes:zombie-legacy","title":"Zombie Legacy","platforms":["nes"],"games":["nes:zombie-legacy"]}
+{"id":"nes:zombie-nation","title":"Zombie Nation","platforms":["nes"],"games":["nes:zombie-nation"]}
 {"id":"nes:zombie-night","title":"Zombie Night","platforms":["nes"],"games":["nes:zombie-night"]}
 {"id":"nes:zombie-zap","title":"Zombie Zap","platforms":["nes"],"games":["nes:zombie-zap"]}
 {"id":"nes:zombiehunter-bob","title":"Zombiehunter Bob","platforms":["nes"],"games":["nes:zombiehunter-bob"]}
@@ -481,8 +449,11 @@
 {"id":"pc-98:zest-to-fantasy-4","title":"Zest to Fantasy","platforms":["pc-98"],"games":["pc-98:zest-to-fantasy-4"]}
 {"id":"pc-engine-cd:zan-kagerou-no-toki","title":"Zan - Kagerou no Toki","platforms":["pc-engine-cd"],"games":["pc-engine-cd:zan-kagerou-no-toki"]}
 {"id":"pc-engine-cd:zero-wing","title":"Zero Wing","platforms":["pc-engine-cd"],"games":["pc-engine-cd:zero-wing"]}
+{"id":"pc-engine:zero4-champ","title":"Zero4 Champ","developers":["Media Rings"],"platforms":["pc-engine"],"games":["pc-engine:zero4-champ"]}
+{"id":"pc-engine:zipang","title":"Zipang","developers":["Arc"],"platforms":["pc-engine"],"games":["pc-engine:zipang"]}
 {"id":"pc-fx:zen-nihon-joshi-pro-wres-queen-of-queens","title":"Zen Nihon Joshi Pro Wres - Queen of Queens","platforms":["pc-fx"],"games":["pc-fx:zen-nihon-joshi-pro-wres-queen-of-queens"]}
 {"id":"pc-fx:zoku-hatsukoi-monogatari-shuugaku-ryokou","title":"Zoku Hatsukoi Monogatari - Shuugaku Ryokou","platforms":["pc-fx"],"games":["pc-fx:zoku-hatsukoi-monogatari-shuugaku-ryokou"]}
+{"id":"pc:z","title":"Z","platforms":["pc"],"games":["pc:z"]}
 {"id":"pc:z-a-r","title":"Z.A.R.","platforms":["pc"],"games":["pc:z-a-r"]}
 {"id":"pc:z-and-z-expansion-kit","title":"Z and Z Expansion Kit","platforms":["pc"],"games":["pc:z-and-z-expansion-kit"]}
 {"id":"pc:z-e-r-o-c-u-p-proleague","title":"Z.E.R.O.C.U.P Proleague","platforms":["pc"],"games":["pc:z-e-r-o-c-u-p-proleague"]}
@@ -553,6 +524,7 @@
 {"id":"pc:zecchou-soku-iki-tanetsuke-netori-ryokan-e-youkoso-toukan-wa-okyakusama-no-ninshin-o-100-hoshou-shimasu","title":"Zecchou! Soku Iki! Tanetsuke Netori Ryokan e Youkoso! Toukan wa Okyakusama no Ninshin o 100% Hoshou Shimasu","platforms":["pc"],"games":["pc:zecchou-soku-iki-tanetsuke-netori-ryokan-e-youkoso-toukan-wa-okyakusama-no-ninshin-o-100-hoshou-shimasu"]}
 {"id":"pc:zecchou-spiral-geshukunin-wa-wagamama-ecchi-na-onna-no-ko-bakari","title":"Zecchou Spiral!! Geshukunin wa Wagamama Ecchi na Onna no Ko Bakari","platforms":["pc"],"games":["pc:zecchou-spiral-geshukunin-wa-wagamama-ecchi-na-onna-no-ko-bakari"]}
 {"id":"pc:zeddas-servant-of-sheol","title":"Zeddas - Servant of Sheol","platforms":["pc"],"games":["pc:zeddas-servant-of-sheol"]}
+{"id":"pc:zehn-adventures-die-adventure-spielesammlung","title":"Zehn Adventures - Die Adventure Spielesammlung","platforms":["pc"],"games":["pc:zehn-adventures-die-adventure-spielesammlung"]}
 {"id":"pc:zeit-die-handelsblatt-sudoku","title":"Zeit, Die-Handelsblatt Sudoku","platforms":["pc"],"games":["pc:zeit-die-handelsblatt-sudoku"]}
 {"id":"pc:zeitgeist","title":"Zeitgeist","platforms":["pc"],"games":["pc:zeitgeist"]}
 {"id":"pc:zeitgeist-the-puzzle-game-v1-0-exe","title":"Zeitgeist - The Puzzle Game v1.0.exe","platforms":["pc"],"games":["pc:zeitgeist-the-puzzle-game-v1-0-exe"]}
@@ -573,6 +545,8 @@
 {"id":"pc:zenfar","title":"Zenfar","platforms":["pc"],"games":["pc:zenfar"]}
 {"id":"pc:zengems","title":"ZenGems","platforms":["pc"],"games":["pc:zengems"]}
 {"id":"pc:zeno-clash","title":"Zeno Clash","platforms":["pc"],"games":["pc:zeno-clash"]}
+{"id":"pc:zephyr","title":"Zephyr","platforms":["pc"],"games":["pc:zephyr"]}
+{"id":"pc:zeppelin","title":"Zeppelin!","platforms":["pc"],"games":["pc:zeppelin"]}
 {"id":"pc:zero-ballistics-v2-0-linux-tar-bz2","title":"Zero Ballistics v2.0 Linux.tar.bz2","platforms":["pc"],"games":["pc:zero-ballistics-v2-0-linux-tar-bz2"]}
 {"id":"pc:zero-ballistics-v2-0-windows","title":"Zero Ballistics v2.0 Windows","platforms":["pc"],"games":["pc:zero-ballistics-v2-0-windows"]}
 {"id":"pc:zero-ballistics-v2-0-windows-exe","title":"Zero Ballistics v2.0 Windows.exe","platforms":["pc"],"games":["pc:zero-ballistics-v2-0-windows-exe"]}
@@ -683,6 +657,7 @@
 {"id":"pc:zolotaya-orda","title":"Zolotaya orda","platforms":["pc"],"games":["pc:zolotaya-orda"]}
 {"id":"pc:zolotoj-kompas","title":"Zolotoj Kompas","platforms":["pc"],"games":["pc:zolotoj-kompas"]}
 {"id":"pc:zolushka-neporochnyj-son","title":"Zolushka - Neporochnyj son","platforms":["pc"],"games":["pc:zolushka-neporochnyj-son"]}
+{"id":"pc:zombi","title":"Zombi","platforms":["pc"],"games":["pc:zombi"]}
 {"id":"pc:zombie-bowl-o-rama","title":"Zombie Bowl-o-Rama","platforms":["pc"],"games":["pc:zombie-bowl-o-rama"]}
 {"id":"pc:zombie-death-rage","title":"Zombie! Death Rage","platforms":["pc"],"games":["pc:zombie-death-rage"]}
 {"id":"pc:zombie-driver","title":"Zombie Driver","platforms":["pc"],"games":["pc:zombie-driver"]}
@@ -710,7 +685,10 @@
 {"id":"pc:zombile-nd","title":"Zombile'nd","platforms":["pc"],"games":["pc:zombile-nd"]}
 {"id":"pc:zombusters","title":"Zombusters","platforms":["pc"],"games":["pc:zombusters"]}
 {"id":"pc:zombusters-2","title":"Zombusters","platforms":["pc"],"games":["pc:zombusters-2"]}
+{"id":"pc:zone-66","title":"Zone 66","platforms":["pc"],"games":["pc:zone-66"]}
+{"id":"pc:zone-raiders","title":"Zone Raiders","platforms":["pc"],"games":["pc:zone-raiders"]}
 {"id":"pc:zoo-empire","title":"Zoo Empire","platforms":["pc"],"games":["pc:zoo-empire"]}
+{"id":"pc:zoo-tycoon","title":"Zoo Tycoon","platforms":["pc"],"games":["pc:zoo-tycoon"]}
 {"id":"pc:zoo-tycoon-2","title":"Zoo Tycoon 2","platforms":["pc"],"games":["pc:zoo-tycoon-2"]}
 {"id":"pc:zoo-tycoon-2-african-adventure","title":"Zoo Tycoon 2 - African Adventure","platforms":["pc"],"games":["pc:zoo-tycoon-2-african-adventure"]}
 {"id":"pc:zoo-tycoon-2-endangered-species","title":"Zoo Tycoon 2 - Endangered Species","platforms":["pc"],"games":["pc:zoo-tycoon-2-endangered-species"]}
@@ -729,6 +707,8 @@
 {"id":"pc:zoog-genius-language-arts-history-geography","title":"ZooG Genius - Language Arts, History & Geography","platforms":["pc"],"games":["pc:zoog-genius-language-arts-history-geography"]}
 {"id":"pc:zoog-genius-math-science-technology","title":"ZooG Genius - Math, Science & Technology","platforms":["pc"],"games":["pc:zoog-genius-math-science-technology"]}
 {"id":"pc:zook-discovers-the-seasons","title":"Zook Discovers the Seasons","platforms":["pc"],"games":["pc:zook-discovers-the-seasons"]}
+{"id":"pc:zool","title":"Zool","platforms":["pc"],"games":["pc:zool"]}
+{"id":"pc:zool-2","title":"Zool 2","platforms":["pc"],"games":["pc:zool-2"]}
 {"id":"pc:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the Nth Dimension","platforms":["pc"],"games":["pc:zool-ninja-of-the-nth-dimension"]}
 {"id":"pc:zool-ninja-of-the-nth-dimension-zool-2","title":"Zool - Ninja of the Nth Dimension & Zool 2","platforms":["pc"],"games":["pc:zool-ninja-of-the-nth-dimension-zool-2"]}
 {"id":"pc:zoologic","title":"Zoologic","platforms":["pc"],"games":["pc:zoologic"]}
@@ -737,8 +717,10 @@
 {"id":"pc:zoombinis-archipel-en-danger","title":"Zoombinis - Archipel en Danger","platforms":["pc"],"games":["pc:zoombinis-archipel-en-danger"]}
 {"id":"pc:zoombinis-expedition-fjarilson","title":"Zoombinis - Expedition fjarilson","platforms":["pc"],"games":["pc:zoombinis-expedition-fjarilson"]}
 {"id":"pc:zoombinis-island-odyssey","title":"Zoombinis - Island Odyssey","platforms":["pc"],"games":["pc:zoombinis-island-odyssey"]}
+{"id":"pc:zoombinis-logical-journey","title":"Zoombinis - Logical Journey","platforms":["pc"],"games":["pc:zoombinis-logical-journey"]}
 {"id":"pc:zoombinis-mountain-rescue","title":"Zoombinis - Mountain Rescue","platforms":["pc"],"games":["pc:zoombinis-mountain-rescue"]}
 {"id":"pc:zoombinis-mysteriet-i-grottan","title":"Zoombinis - Mysteriet i grottan","platforms":["pc"],"games":["pc:zoombinis-mysteriet-i-grottan"]}
+{"id":"pc:zoop","title":"Zoop","platforms":["pc"],"games":["pc:zoop"]}
 {"id":"pc:zoop-you-don-t-know-jack-sports-volume-2-lite-versions","title":"Zoop & You Don't Know Jack Sports & Volume 2 Lite Versions","platforms":["pc"],"games":["pc:zoop-you-don-t-know-jack-sports-volume-2-lite-versions"]}
 {"id":"pc:zootopia","title":"Zootopia","platforms":["pc"],"games":["pc:zootopia"]}
 {"id":"pc:zootrix","title":"Zootrix","platforms":["pc"],"games":["pc:zootrix"]}
@@ -748,6 +730,7 @@
 {"id":"pc:zork-grand-inquisitor","title":"Zork - Grand Inquisitor","platforms":["pc"],"games":["pc:zork-grand-inquisitor"]}
 {"id":"pc:zork-nemesis-das-verbotene-land","title":"Zork Nemesis - Das verbotene Land","platforms":["pc"],"games":["pc:zork-nemesis-das-verbotene-land"]}
 {"id":"pc:zork-nemesis-le-terre-proibite","title":"Zork Nemesis - Le Terre Proibite","platforms":["pc"],"games":["pc:zork-nemesis-le-terre-proibite"]}
+{"id":"pc:zork-nemesis-the-forbidden-lands","title":"Zork Nemesis - The Forbidden Lands","platforms":["pc"],"games":["pc:zork-nemesis-the-forbidden-lands"]}
 {"id":"pc:zorro-a-cinematic-action-adventure","title":"Zorro - A Cinematic Action Adventure","platforms":["pc"],"games":["pc:zorro-a-cinematic-action-adventure"]}
 {"id":"pc:zorro-der-schatten","title":"Zorro - Der Schatten","platforms":["pc"],"games":["pc:zorro-der-schatten"]}
 {"id":"pc:zostan-malym-picasso","title":"Zostan Malym Picasso","platforms":["pc"],"games":["pc:zostan-malym-picasso"]}
@@ -813,6 +796,8 @@
 {"id":"ps-mobile:zombies-unleashed-the","title":"Zombies Unleashed, The","platforms":["ps-mobile"],"games":["ps-mobile:zombies-unleashed-the"]}
 {"id":"ps-mobile:zoozoogo","title":"ZooZooGo!","platforms":["ps-mobile"],"games":["ps-mobile:zoozoogo"]}
 {"id":"ps-vita:zettai-meikyuu-himitsu-no-oya-yubi-hime","title":"Zettai Meikyuu - Himitsu no Oya Yubi Hime","platforms":["ps-vita"],"games":["ps-vita:zettai-meikyuu-himitsu-no-oya-yubi-hime"]}
+{"id":"ps1:z","title":"Z","platforms":["ps1"],"games":["ps1:z"]}
+{"id":"ps1:z-2","title":"Z","platforms":["ps1"],"games":["ps1:z-2"]}
 {"id":"ps1:zanac-x-zanac","title":"Zanac x Zanac","platforms":["ps1"],"games":["ps1:zanac-x-zanac"]}
 {"id":"ps1:zanac-x-zanac-2","title":"Zanac x Zanac","platforms":["ps1"],"games":["ps1:zanac-x-zanac-2"]}
 {"id":"ps1:zeiramzone","title":"Zeiramzone","platforms":["ps1"],"games":["ps1:zeiramzone"]}
@@ -824,9 +809,15 @@
 {"id":"ps1:zen-yasai-kouyasai-special-preview-disc","title":"Zen'yasai - Kouyasai Special Preview Disc","platforms":["ps1"],"games":["ps1:zen-yasai-kouyasai-special-preview-disc"]}
 {"id":"ps1:zera-chan-puzzle-pitatto-pair","title":"Zera-chan Puzzle - Pitatto Pair","platforms":["ps1"],"games":["ps1:zera-chan-puzzle-pitatto-pair"]}
 {"id":"ps1:zera-chan-puzzle-pitatto-pair-2","title":"Zera-chan Puzzle - Pitatto Pair","platforms":["ps1"],"games":["ps1:zera-chan-puzzle-pitatto-pair-2"]}
+{"id":"ps1:zero-divide","title":"Zero Divide","platforms":["ps1"],"games":["ps1:zero-divide"]}
 {"id":"ps1:zero-divide-2","title":"Zero Divide 2","platforms":["ps1"],"games":["ps1:zero-divide-2"]}
+{"id":"ps1:zero-divide-2-the-secret-wish","title":"Zero Divide 2 - The Secret Wish","platforms":["ps1"],"games":["ps1:zero-divide-2-the-secret-wish"]}
+{"id":"ps1:zero-divide-3","title":"Zero Divide","platforms":["ps1"],"games":["ps1:zero-divide-3"]}
 {"id":"ps1:zero-kara-no-shogi-shogi-youchien-ayumi-kumi","title":"Zero Kara no Shogi - Shogi Youchien Ayumi Kumi","platforms":["ps1"],"games":["ps1:zero-kara-no-shogi-shogi-youchien-ayumi-kumi"]}
 {"id":"ps1:zero-pilot-gin-yoku-no-senshi","title":"Zero Pilot - Gin'yoku no Senshi","platforms":["ps1"],"games":["ps1:zero-pilot-gin-yoku-no-senshi"]}
+{"id":"ps1:zero4-champ-doozy-j","title":"Zero4 Champ DooZy-J","platforms":["ps1"],"games":["ps1:zero4-champ-doozy-j"]}
+{"id":"ps1:zeus-carnage-heart-second","title":"Zeus - Carnage Heart Second","platforms":["ps1"],"games":["ps1:zeus-carnage-heart-second"]}
+{"id":"ps1:zeus-carnage-heart-second-2","title":"Zeus - Carnage Heart Second","platforms":["ps1"],"games":["ps1:zeus-carnage-heart-second-2"]}
 {"id":"ps1:zeus-ii-carnage-heart","title":"Zeus II - Carnage Heart","platforms":["ps1"],"games":["ps1:zeus-ii-carnage-heart"]}
 {"id":"ps1:zeus-ii-carnage-heart-2","title":"Zeus II - Carnage Heart","platforms":["ps1"],"games":["ps1:zeus-ii-carnage-heart-2"]}
 {"id":"ps1:zhongguo-anqi-zhi-zongheng-tianxia","title":"Zhongguo Anqi Zhi Zongheng Tianxia","platforms":["ps1"],"games":["ps1:zhongguo-anqi-zhi-zongheng-tianxia"]}
@@ -841,24 +832,51 @@
 {"id":"ps1:zoids-teikoku-vs-kyouwakoku-meka-seitai-no-idenshi","title":"Zoids - Teikoku vs. Kyouwakoku - Meka Seitai no Idenshi","platforms":["ps1"],"games":["ps1:zoids-teikoku-vs-kyouwakoku-meka-seitai-no-idenshi"]}
 {"id":"ps1:zoku-gussun-oyoyo","title":"Zoku Gussun Oyoyo","platforms":["ps1"],"games":["ps1:zoku-gussun-oyoyo"]}
 {"id":"ps1:zoku-hatsukoi-monogatari-shuugaku-ryokou","title":"Zoku Hatsukoi Monogatari - Shuugaku Ryokou","platforms":["ps1"],"games":["ps1:zoku-hatsukoi-monogatari-shuugaku-ryokou"]}
+{"id":"ps1:zoku-mikagura-shoujo-tanteidan-kanketsuhen","title":"Zoku Mikagura Shoujo Tanteidan - Kanketsuhen","platforms":["ps1"],"games":["ps1:zoku-mikagura-shoujo-tanteidan-kanketsuhen"]}
+{"id":"ps1:zoku-mikagura-shoujo-tanteidan-kanketsuhen-2","title":"Zoku Mikagura Shoujo Tanteidan - Kanketsuhen","platforms":["ps1"],"games":["ps1:zoku-mikagura-shoujo-tanteidan-kanketsuhen-2"]}
+{"id":"ps1:zoop-america-s-largest-killer-of-time","title":"Zoop - America's Largest Killer of Time!","platforms":["ps1"],"games":["ps1:zoop-america-s-largest-killer-of-time"]}
 {"id":"ps1:zork-i-the-great-underground-empire","title":"Zork I - The Great Underground Empire","platforms":["ps1"],"games":["ps1:zork-i-the-great-underground-empire"]}
+{"id":"ps1:zutto-issho-with-me-everytime","title":"Zutto Issho - With Me Everytime...","platforms":["ps1"],"games":["ps1:zutto-issho-with-me-everytime"]}
+{"id":"ps1:zutto-issho-with-me-everytime-2","title":"Zutto Issho - With Me Everytime...","platforms":["ps1"],"games":["ps1:zutto-issho-with-me-everytime-2"]}
 {"id":"ps1:zxe-d-legend-of-plasmatlite","title":"ZXE-D - Legend of Plasmatlite","platforms":["ps1"],"games":["ps1:zxe-d-legend-of-plasmatlite"]}
+{"id":"ps2:zapper","title":"Zapper","platforms":["ps2"],"games":["ps2:zapper"]}
+{"id":"ps2:zatch-bell-mamodo-battles","title":"Zatch Bell! Mamodo Battles","platforms":["ps2"],"games":["ps2:zatch-bell-mamodo-battles"]}
+{"id":"ps2:zatch-bell-mamodo-fury","title":"Zatch Bell! Mamodo Fury","platforms":["ps2"],"games":["ps2:zatch-bell-mamodo-fury"]}
+{"id":"ps2:zathura","title":"Zathura","platforms":["ps2"],"games":["ps2:zathura"]}
+{"id":"ps2:zero-4-champ-series-drift-champ","title":"Zero 4 Champ Series - Drift Champ","platforms":["ps2"],"games":["ps2:zero-4-champ-series-drift-champ"]}
 {"id":"ps2:zero-no-tsukaima-fantasy-force","title":"Zero no Tsukaima - Fantasy Force","platforms":["ps2"],"games":["ps2:zero-no-tsukaima-fantasy-force"]}
 {"id":"ps2:zero-no-tsukaima-fantasy-force-2nd-impact","title":"Zero no Tsukaima - Fantasy Force 2nd Impact","platforms":["ps2"],"games":["ps2:zero-no-tsukaima-fantasy-force-2nd-impact"]}
+{"id":"ps2:zero-no-tsukaima-koakuma-to-harukaze-no-concerto","title":"Zero no Tsukaima - Koakuma to Harukaze no Concerto","platforms":["ps2"],"games":["ps2:zero-no-tsukaima-koakuma-to-harukaze-no-concerto"]}
 {"id":"ps2:zero-no-tsukaima-maigo-no-period-to-ikusen-no-symphony","title":"Zero no Tsukaima - Maigo no Period to Ikusen no Symphony","platforms":["ps2"],"games":["ps2:zero-no-tsukaima-maigo-no-period-to-ikusen-no-symphony"]}
 {"id":"ps2:zero-no-tsukaima-muma-ga-tsumugu-yokaze-no-fantasy","title":"Zero no Tsukaima - Muma ga Tsumugu Yokaze no Fantasy","platforms":["ps2"],"games":["ps2:zero-no-tsukaima-muma-ga-tsumugu-yokaze-no-fantasy"]}
 {"id":"ps2:zero-pilot-kokuu-no-kiseki","title":"Zero Pilot - Kokuu no Kiseki","platforms":["ps2"],"games":["ps2:zero-pilot-kokuu-no-kiseki"]}
 {"id":"ps2:zero-pilot-zero","title":"Zero Pilot - Zero","platforms":["ps2"],"games":["ps2:zero-pilot-zero"]}
 {"id":"ps2:zero-pilot-zero-2","title":"Zero Pilot - Zero","platforms":["ps2"],"games":["ps2:zero-pilot-zero-2"]}
 {"id":"ps2:zhen-sanguo-wushuang-5-special","title":"Zhen Sanguo Wushuang 5 Special","platforms":["ps2"],"games":["ps2:zhen-sanguo-wushuang-5-special"]}
+{"id":"ps2:zill-o-ll-infinite","title":"Zill O'll Infinite","platforms":["ps2"],"games":["ps2:zill-o-ll-infinite"]}
+{"id":"ps2:zipang","title":"Zipang","platforms":["ps2"],"games":["ps2:zipang"]}
 {"id":"ps2:zoids-infinity-fuzors","title":"Zoids - Infinity Fuzors","platforms":["ps2"],"games":["ps2:zoids-infinity-fuzors"]}
+{"id":"ps2:zoids-struggle","title":"Zoids - Struggle","platforms":["ps2"],"games":["ps2:zoids-struggle"]}
+{"id":"ps2:zoids-tactics","title":"Zoids Tactics","platforms":["ps2"],"games":["ps2:zoids-tactics"]}
 {"id":"ps2:zoku-segare-ijiri-henchin-tama-segare","title":"Zoku Segare Ijiri - Henchin Tama Segare","platforms":["ps2"],"games":["ps2:zoku-segare-ijiri-henchin-tama-segare"]}
 {"id":"ps2:zombie-attack","title":"Zombie Attack","platforms":["ps2"],"games":["ps2:zombie-attack"]}
+{"id":"ps2:zombie-hunters-2","title":"Zombie Hunters 2","platforms":["ps2"],"games":["ps2:zombie-hunters-2"]}
+{"id":"ps2:zombie-virus","title":"Zombie Virus","platforms":["ps2"],"games":["ps2:zombie-virus"]}
+{"id":"ps2:zombie-zone","title":"Zombie Zone","platforms":["ps2"],"games":["ps2:zombie-zone"]}
 {"id":"ps2:zombie-zone-other-side","title":"Zombie Zone - Other Side","platforms":["ps2"],"games":["ps2:zombie-zone-other-side"]}
+{"id":"ps2:zone-of-the-enders","title":"Zone of the Enders","platforms":["ps2"],"games":["ps2:zone-of-the-enders"]}
+{"id":"ps2:zone-of-the-enders-2","title":"Zone of the Enders","platforms":["ps2"],"games":["ps2:zone-of-the-enders-2"]}
+{"id":"ps2:zone-of-the-enders-the-2nd-runner","title":"Zone of the Enders - The 2nd Runner","platforms":["ps2"],"games":["ps2:zone-of-the-enders-the-2nd-runner"]}
 {"id":"ps2:zone-of-the-enders-the-2nd-runner-special-edition","title":"Zone of the Enders - The 2nd Runner - Special Edition","platforms":["ps2"],"games":["ps2:zone-of-the-enders-the-2nd-runner-special-edition"]}
+{"id":"ps2:zoo-puzzle","title":"Zoo Puzzle","platforms":["ps2"],"games":["ps2:zoo-puzzle"]}
+{"id":"ps2:zoocube","title":"ZooCube","platforms":["ps2"],"games":["ps2:zoocube"]}
+{"id":"ps2:zwei","title":"Zwei!!","platforms":["ps2"],"games":["ps2:zwei"]}
 {"id":"ps3:z-x-zekkai-no-crusade","title":"Z-X - Zekkai no Crusade","platforms":["ps3"],"games":["ps3:z-x-zekkai-no-crusade"]}
+{"id":"ps3:zen-pinball-2","title":"Zen Pinball 2","platforms":["ps3"],"games":["ps3:zen-pinball-2"]}
 {"id":"ps3:zen-pinball-2-civil-war","title":"Zen Pinball 2 - Civil War","platforms":["ps3"],"games":["ps3:zen-pinball-2-civil-war"]}
 {"id":"ps3:zen-pinball-2-star-wars","title":"Zen Pinball 2 - Star Wars","platforms":["ps3"],"games":["ps3:zen-pinball-2-star-wars"]}
+{"id":"ps3:zombie-apocalypse","title":"Zombie Apocalypse","platforms":["ps3"],"games":["ps3:zombie-apocalypse"]}
+{"id":"ps3:zombie-apocalypse-never-die-alone","title":"Zombie Apocalypse - Never Die Alone","platforms":["ps3"],"games":["ps3:zombie-apocalypse-never-die-alone"]}
 {"id":"ps3:zombie-tycoon-ii","title":"Zombie Tycoon II","platforms":["ps3"],"games":["ps3:zombie-tycoon-ii"]}
 {"id":"ps3:zone-of-the-enders-hd-collection","title":"Zone of the Enders HD Collection","platforms":["ps3"],"games":["ps3:zone-of-the-enders-hd-collection"]}
 {"id":"ps3:zookeeper","title":"Zookeeper","platforms":["ps3"],"games":["ps3:zookeeper"]}
@@ -866,10 +884,13 @@
 {"id":"ps3:zookeeper-3","title":"Zookeeper","platforms":["ps3"],"games":["ps3:zookeeper-3"]}
 {"id":"ps3:zookeeper-4","title":"Zookeeper","platforms":["ps3"],"games":["ps3:zookeeper-4"]}
 {"id":"ps3:zookeeper-djurens-hjaelte","title":"Zookeeper - Djurens Hjaelte","platforms":["ps3"],"games":["ps3:zookeeper-djurens-hjaelte"]}
+{"id":"ps3:zuma","title":"Zuma","platforms":["ps3"],"games":["ps3:zuma"]}
+{"id":"ps3:zumba-fitness","title":"Zumba Fitness","platforms":["ps3"],"games":["ps3:zumba-fitness"]}
 {"id":"ps3:zutons-the-oh-stacey-look-what-you-ve-done","title":"Zutons, The - Oh Stacey (Look What You've Done)","platforms":["ps3"],"games":["ps3:zutons-the-oh-stacey-look-what-you-ve-done"]}
 {"id":"ps3:zutons-the-valerie","title":"Zutons, The - Valerie","platforms":["ps3"],"games":["ps3:zutons-the-valerie"]}
 {"id":"ps3:zutons-the-why-won-t-you-give-me-your-love","title":"Zutons, The - Why Won't You Give Me Your Love","platforms":["ps3"],"games":["ps3:zutons-the-why-won-t-you-give-me-your-love"]}
 {"id":"ps3:zutons-the-you-will-you-won-t","title":"Zutons, The - You Will You Won't","platforms":["ps3"],"games":["ps3:zutons-the-you-will-you-won-t"]}
+{"id":"ps4:zaccaria-pinball","title":"Zaccaria Pinball","platforms":["ps4"],"games":["ps4:zaccaria-pinball"]}
 {"id":"ps4:zaccaria-pinball-award-pack","title":"Zaccaria Pinball - Award Pack","platforms":["ps4"],"games":["ps4:zaccaria-pinball-award-pack"]}
 {"id":"ps4:zaccaria-pinball-campaign-mode","title":"Zaccaria Pinball - Campaign Mode","platforms":["ps4"],"games":["ps4:zaccaria-pinball-campaign-mode"]}
 {"id":"ps4:zaccaria-pinball-deluxe-pack-1","title":"Zaccaria Pinball - Deluxe Pack 1","platforms":["ps4"],"games":["ps4:zaccaria-pinball-deluxe-pack-1"]}
@@ -880,6 +901,11 @@
 {"id":"ps4:zaccaria-pinball-solid-state-pack","title":"Zaccaria Pinball - Solid-State Pack","platforms":["ps4"],"games":["ps4:zaccaria-pinball-solid-state-pack"]}
 {"id":"ps4:zaccaria-pinball-solid-state-starter-pack","title":"Zaccaria Pinball - Solid-State Starter Pack","platforms":["ps4"],"games":["ps4:zaccaria-pinball-solid-state-starter-pack"]}
 {"id":"ps4:zaccaria-pinball-zombie-invasion-pack","title":"Zaccaria Pinball - Zombie Invasion Pack","platforms":["ps4"],"games":["ps4:zaccaria-pinball-zombie-invasion-pack"]}
+{"id":"ps4:zanki-zero","title":"Zanki Zero","platforms":["ps4"],"games":["ps4:zanki-zero"]}
+{"id":"ps4:zen-pinball-2","title":"Zen Pinball 2","platforms":["ps4"],"games":["ps4:zen-pinball-2"]}
+{"id":"ps4:zen-pinball-2-2","title":"Zen Pinball 2","platforms":["ps4"],"games":["ps4:zen-pinball-2-2"]}
+{"id":"ps4:zen-pinball-2-aliens-vs-pinball","title":"Zen Pinball 2 - Aliens vs Pinball","platforms":["ps4"],"games":["ps4:zen-pinball-2-aliens-vs-pinball"]}
+{"id":"ps4:zen-pinball-2-aliens-vs-pinball-2","title":"Zen Pinball 2 - Aliens vs Pinball","platforms":["ps4"],"games":["ps4:zen-pinball-2-aliens-vs-pinball-2"]}
 {"id":"ps4:zen-pinball-2-bethesda-pinball","title":"Zen Pinball 2 - Bethesda Pinball","platforms":["ps4"],"games":["ps4:zen-pinball-2-bethesda-pinball"]}
 {"id":"ps4:zen-pinball-2-marvel-pinball-original-pack","title":"Zen Pinball 2 - Marvel Pinball Original Pack","platforms":["ps4"],"games":["ps4:zen-pinball-2-marvel-pinball-original-pack"]}
 {"id":"ps4:zen-pinball-2-marvel-s-women-of-power","title":"Zen Pinball 2 - Marvel's Women of Power","platforms":["ps4"],"games":["ps4:zen-pinball-2-marvel-s-women-of-power"]}
@@ -897,18 +923,24 @@
 {"id":"ps4:zero-escape-the-nonary-games","title":"Zero Escape - The Nonary Games","platforms":["ps4"],"games":["ps4:zero-escape-the-nonary-games"]}
 {"id":"ps4:zero-escape-the-nonary-games-2","title":"Zero Escape - The Nonary Games","platforms":["ps4"],"games":["ps4:zero-escape-the-nonary-games-2"]}
 {"id":"ps4:zero-fire","title":"Zero Fire","platforms":["ps4"],"games":["ps4:zero-fire"]}
+{"id":"ps4:zero-nuregarasu-no-miko","title":"Zero - Nuregarasu no Miko","platforms":["ps4"],"games":["ps4:zero-nuregarasu-no-miko"]}
 {"id":"ps4:zero-strain","title":"Zero Strain","platforms":["ps4"],"games":["ps4:zero-strain"]}
+{"id":"ps4:zero-time-dilemma","title":"Zero Time Dilemma","platforms":["ps4"],"games":["ps4:zero-time-dilemma"]}
 {"id":"ps4:zero-tsukihami-no-kamen","title":"Zero - Tsukihami no Kamen","platforms":["ps4"],"games":["ps4:zero-tsukihami-no-kamen"]}
 {"id":"ps4:zettai-zetsubou-shoujo-danganronpa-another-episode","title":"Zettai Zetsubou Shoujo - Danganronpa Another Episode","platforms":["ps4"],"games":["ps4:zettai-zetsubou-shoujo-danganronpa-another-episode"]}
 {"id":"ps4:zettai-zetsumei-toshi-4-plus-summer-memories","title":"Zettai Zetsumei Toshi 4 Plus - Summer Memories","platforms":["ps4"],"games":["ps4:zettai-zetsumei-toshi-4-plus-summer-memories"]}
 {"id":"ps4:zhen-sanguo-wushuang-7-diguo","title":"Zhen Sanguo Wushuang 7 - Diguo","platforms":["ps4"],"games":["ps4:zhen-sanguo-wushuang-7-diguo"]}
 {"id":"ps4:zhen-sanguo-wushuang-7-mengjiangzhuan","title":"Zhen Sanguo Wushuang 7 - Mengjiangzhuan","platforms":["ps4"],"games":["ps4:zhen-sanguo-wushuang-7-mengjiangzhuan"]}
 {"id":"ps4:zhen-sanguo-wushuang-8","title":"Zhen Sanguo Wushuang 8","platforms":["ps4"],"games":["ps4:zhen-sanguo-wushuang-8"]}
+{"id":"ps4:zombi","title":"Zombi","platforms":["ps4"],"games":["ps4:zombi"]}
 {"id":"ps4:zombie-army-trilogy","title":"Zombie Army - Trilogy","platforms":["ps4"],"games":["ps4:zombie-army-trilogy"]}
 {"id":"ps4:zombie-army-trilogy-2","title":"Zombie Army Trilogy","platforms":["ps4"],"games":["ps4:zombie-army-trilogy-2"]}
 {"id":"ps4:zombie-driver-immortal-edition","title":"Zombie Driver - Immortal Edition","platforms":["ps4"],"games":["ps4:zombie-driver-immortal-edition"]}
 {"id":"ps4:zombie-survival-colony-builder-they-are-billions","title":"Zombie Survival Colony Builder - They Are Billions","platforms":["ps4"],"games":["ps4:zombie-survival-colony-builder-they-are-billions"]}
 {"id":"ps4:zombie-vikings-ragnarok-edition","title":"Zombie Vikings - Ragnarok Edition","platforms":["ps4"],"games":["ps4:zombie-vikings-ragnarok-edition"]}
+{"id":"ps4:zombieland-double-tap-roadtrip","title":"Zombieland - Double Tap - Roadtrip","platforms":["ps4"],"games":["ps4:zombieland-double-tap-roadtrip"]}
+{"id":"ps4:zone-of-the-enders-the-2nd-runner-mars","title":"Zone of the Enders - The 2nd Runner - Mars","platforms":["ps4"],"games":["ps4:zone-of-the-enders-the-2nd-runner-mars"]}
+{"id":"ps4:zorro-the-chronicles","title":"Zorro - The Chronicles","platforms":["ps4"],"games":["ps4:zorro-the-chronicles"]}
 {"id":"ps4:zzzunk-dead-or-alive-6-ep4108-cusa12117-00-cosearly00000000","title":"zzzUNK - Dead or Alive 6 - EP4108-CUSA12117_00-COSEARLY00000000","platforms":["ps4"],"games":["ps4:zzzunk-dead-or-alive-6-ep4108-cusa12117-00-cosearly00000000"]}
 {"id":"ps4:zzzunk-metronomicon-the-slay-the-dance-floor-metronomdlcc0002","title":"zzzUNK - Metronomicon, The - Slay the Dance Floor - METRONOMDLCC0002","platforms":["ps4"],"games":["ps4:zzzunk-metronomicon-the-slay-the-dance-floor-metronomdlcc0002"]}
 {"id":"ps4:zzzunk-metronomicon-the-slay-the-dance-floor-metronomdlcc0004","title":"zzzUNK - Metronomicon, The - Slay the Dance Floor - METRONOMDLCC0004","platforms":["ps4"],"games":["ps4:zzzunk-metronomicon-the-slay-the-dance-floor-metronomdlcc0004"]}
@@ -1483,6 +1515,13 @@
 {"id":"ps4:zzzunk-world-of-final-fantasy-up0082-cusa04647-00-woffps40star0005","title":"zzzUNK - World of Final Fantasy - UP0082-CUSA04647_00-WOFFPS40STAR0005","platforms":["ps4"],"games":["ps4:zzzunk-world-of-final-fantasy-up0082-cusa04647-00-woffps40star0005"]}
 {"id":"ps4:zzzunk-world-of-final-fantasy-up0082-cusa04647-00-woffps40vo000000","title":"zzzUNK - World of Final Fantasy - UP0082-CUSA04647_00-WOFFPS40VO000000","platforms":["ps4"],"games":["ps4:zzzunk-world-of-final-fantasy-up0082-cusa04647-00-woffps40vo000000"]}
 {"id":"ps4:zzzunk-world-of-final-fantasy-up0082-cusa04647-00-woffps40vo000001","title":"zzzUNK - World of Final Fantasy - UP0082-CUSA04647_00-WOFFPS40VO000001","platforms":["ps4"],"games":["ps4:zzzunk-world-of-final-fantasy-up0082-cusa04647-00-woffps40vo000001"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman","title":"Z.H.P. - Unlosing Ranger vs. Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-2","title":"Z.H.P. - Unlosing Ranger vs Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-2"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-3","title":"Z.H.P. - Unlosing Ranger vs Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-3"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-4","title":"Z.H.P. - Unlosing Ranger vs Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-4"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-5","title":"Z.H.P. - Unlosing Ranger vs. Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-5"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-6","title":"Z.H.P. - Unlosing Ranger vs Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-6"]}
+{"id":"psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-7","title":"Z.H.P. - Unlosing Ranger vs. Darkdeath Evilman","platforms":["psp"],"games":["psp:z-h-p-unlosing-ranger-vs-darkdeath-evilman-7"]}
 {"id":"psp:zakk-wylde-s-black-label-society-boozed-boozed-broken-boned-live-with-the-detroit-chapter","title":"Zakk Wylde's Black Label Society - Boozed, Boozed & Broken-Boned - Live with the Detroit Chapter","platforms":["psp"],"games":["psp:zakk-wylde-s-black-label-society-boozed-boozed-broken-boned-live-with-the-detroit-chapter"]}
 {"id":"psp:zathura-a-space-adventure","title":"Zathura - A Space Adventure","platforms":["psp"],"games":["psp:zathura-a-space-adventure"]}
 {"id":"psp:zathura-a-space-adventure-2","title":"Zathura - A Space Adventure","platforms":["psp"],"games":["psp:zathura-a-space-adventure-2"]}
@@ -1490,6 +1529,10 @@
 {"id":"psp:zathura-a-space-adventure-4","title":"Zathura - A Space Adventure","platforms":["psp"],"games":["psp:zathura-a-space-adventure-4"]}
 {"id":"psp:zendoku","title":"Zendoku","platforms":["psp"],"games":["psp:zendoku"]}
 {"id":"psp:zendoku-2","title":"Zendoku","platforms":["psp"],"games":["psp:zendoku-2"]}
+{"id":"psp:zenonia","title":"Zenonia","platforms":["psp"],"games":["psp:zenonia"]}
+{"id":"psp:zenonia-2","title":"Zenonia","platforms":["psp"],"games":["psp:zenonia-2"]}
+{"id":"psp:zenonia-3","title":"Zenonia","platforms":["psp"],"games":["psp:zenonia-3"]}
+{"id":"psp:zenonia-4","title":"Zenonia","platforms":["psp"],"games":["psp:zenonia-4"]}
 {"id":"psp:zero-cho-aniki","title":"Zero Cho Aniki","platforms":["psp"],"games":["psp:zero-cho-aniki"]}
 {"id":"psp:zero-chou-aniki","title":"Zero Chou Aniki","platforms":["psp"],"games":["psp:zero-chou-aniki"]}
 {"id":"psp:zero-pilot-daisanji-sekai-taisen-1946","title":"Zero Pilot - Daisanji Sekai Taisen 1946","platforms":["psp"],"games":["psp:zero-pilot-daisanji-sekai-taisen-1946"]}
@@ -1497,9 +1540,13 @@
 {"id":"psp:zero-shiki-kanjou-sentouki-ni","title":"Zero Shiki Kanjou Sentouki Ni","platforms":["psp"],"games":["psp:zero-shiki-kanjou-sentouki-ni"]}
 {"id":"psp:zettai-hero-kaizou-keikaku","title":"Zettai Hero Kaizou Keikaku","platforms":["psp"],"games":["psp:zettai-hero-kaizou-keikaku"]}
 {"id":"psp:zettai-hero-kaizou-keikaku-2","title":"Zettai Hero Kaizou Keikaku","platforms":["psp"],"games":["psp:zettai-hero-kaizou-keikaku-2"]}
+{"id":"psp:zettai-hero-kaizou-keikaku-3","title":"Zettai Hero Kaizou Keikaku","platforms":["psp"],"games":["psp:zettai-hero-kaizou-keikaku-3"]}
 {"id":"psp:zettai-meikyuu-grimm-nanatsu-no-kagi-to-rakuen-no-otome","title":"Zettai Meikyuu Grimm - Nanatsu no Kagi to Rakuen no Otome","platforms":["psp"],"games":["psp:zettai-meikyuu-grimm-nanatsu-no-kagi-to-rakuen-no-otome"]}
 {"id":"psp:zettai-meikyuu-grimm-nanatsu-no-kagi-to-rakuen-no-otome-2","title":"Zettai Meikyuu Grimm - Nanatsu no Kagi to Rakuen no Otome","platforms":["psp"],"games":["psp:zettai-meikyuu-grimm-nanatsu-no-kagi-to-rakuen-no-otome-2"]}
 {"id":"psp:zettai-zetsumei-toshi-3","title":"Zettai Zetsumei Toshi 3","platforms":["psp"],"games":["psp:zettai-zetsumei-toshi-3"]}
+{"id":"psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta","title":"Zettai Zetsumei Toshi 3 - Kowareyuku Machi to Kanojo no Uta","platforms":["psp"],"games":["psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta"]}
+{"id":"psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta-2","title":"Zettai Zetsumei Toshi 3 - Kowareyuku Machi to Kanojo no Uta","platforms":["psp"],"games":["psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta-2"]}
+{"id":"psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta-3","title":"Zettai Zetsumei Toshi 3 - Kowareyuku Machi to Kanojo no Uta","platforms":["psp"],"games":["psp:zettai-zetsumei-toshi-3-kowareyuku-machi-to-kanojo-no-uta-3"]}
 {"id":"psp:zhen-sanguo-wushuang-multi-raid-2","title":"Zhen Sanguo Wushuang - Multi Raid 2","platforms":["psp"],"games":["psp:zhen-sanguo-wushuang-multi-raid-2"]}
 {"id":"psp:zill-o-ll-infinite-plus","title":"Zill O'll Infinite Plus","platforms":["psp"],"games":["psp:zill-o-ll-infinite-plus"]}
 {"id":"psp:zill-o-ll-infinite-plus-2","title":"Zill O'll Infinite Plus","platforms":["psp"],"games":["psp:zill-o-ll-infinite-plus-2"]}
@@ -1532,22 +1579,39 @@
 {"id":"satellaview:zootto-mahjong-event-version-2","title":"Zootto Mahjong! - Event Version","platforms":["satellaview"],"games":["satellaview:zootto-mahjong-event-version-2"]}
 {"id":"satellaview:zootto-mahjong-preview-ban","title":"Zootto Mahjong! - Preview Ban","platforms":["satellaview"],"games":["satellaview:zootto-mahjong-preview-ban"]}
 {"id":"satellaview:zubari-3-gatsugou","title":"Zubari - 3 Gatsugou","platforms":["satellaview"],"games":["satellaview:zubari-3-gatsugou"]}
+{"id":"saturn:z","title":"Z","platforms":["saturn"],"games":["saturn:z"]}
 {"id":"saturn:zanma-chou-ougi-valhollian","title":"Zanma Chou Ougi - Valhollian","platforms":["saturn"],"games":["saturn:zanma-chou-ougi-valhollian"]}
+{"id":"saturn:zap-snowboarding-trix","title":"Zap! Snowboarding Trix","platforms":["saturn"],"games":["saturn:zap-snowboarding-trix"]}
 {"id":"saturn:zap-snowboarding-trix-98","title":"Zap! Snowboarding Trix '98","platforms":["saturn"],"games":["saturn:zap-snowboarding-trix-98"]}
+{"id":"saturn:zen-nihon-pro-wres-featuring-virtua","title":"Zen Nihon Pro Wres featuring Virtua","platforms":["saturn"],"games":["saturn:zen-nihon-pro-wres-featuring-virtua"]}
 {"id":"saturn:zenkoku-seifuku-bishoujo-grand-prix-find-love","title":"Zenkoku Seifuku Bishoujo Grand Prix - Find Love","platforms":["saturn"],"games":["saturn:zenkoku-seifuku-bishoujo-grand-prix-find-love"]}
+{"id":"saturn:zero-divide-the-final-conflict","title":"Zero Divide - The Final Conflict","platforms":["saturn"],"games":["saturn:zero-divide-the-final-conflict"]}
+{"id":"saturn:zero4-champ-doozy-j-type-r","title":"Zero4 Champ DooZy-J Type-R","platforms":["saturn"],"games":["saturn:zero4-champ-doozy-j-type-r"]}
 {"id":"saturn:zoku-gussun-oyoyo","title":"Zoku Gussun Oyoyo","platforms":["saturn"],"games":["saturn:zoku-gussun-oyoyo"]}
 {"id":"saturn:zoku-hatsukoi-monogatari-shuugaku-ryokou","title":"Zoku Hatsukoi Monogatari - Shuugaku Ryokou","platforms":["saturn"],"games":["saturn:zoku-hatsukoi-monogatari-shuugaku-ryokou"]}
 {"id":"saturn:zoop","title":"Zoop","platforms":["saturn"],"games":["saturn:zoop"]}
 {"id":"saturn:zork-i-the-great-underground-empire","title":"Zork I - The Great Underground Empire","platforms":["saturn"],"games":["saturn:zork-i-the-great-underground-empire"]}
 {"id":"sg-1000:zoom-909","title":"Zoom 909","platforms":["sg-1000"],"games":["sg-1000:zoom-909"]}
 {"id":"snes:zaitaku-touhyou-system-spat4-wide","title":"Zaitaku Touhyou System - SPAT4-Wide","developers":["NTT"],"platforms":["snes"],"games":["snes:zaitaku-touhyou-system-spat4-wide"]}
+{"id":"snes:zakuro-no-aji","title":"Zakuro no Aji","developers":["Imagineer"],"platforms":["snes"],"games":["snes:zakuro-no-aji"]}
+{"id":"snes:zan-ii-spirits","title":"Zan II Spirits","developers":["Wolf Team"],"platforms":["snes"],"games":["snes:zan-ii-spirits"]}
 {"id":"snes:zan-iii-spirits","title":"Zan III Spirits","developers":["Wolf Team"],"platforms":["snes"],"games":["snes:zan-iii-spirits"]}
 {"id":"snes:zelda-ii-the-adventure-of-link","title":"Zelda II - The Adventure of Link","platforms":["snes"],"games":["snes:zelda-ii-the-adventure-of-link"]}
 {"id":"snes:zen-nihon-gt-senshuken-hyper-battle-game","title":"Zen-Nihon GT Senshuken - Hyper Battle Game","developers":["C.P. Brain"],"platforms":["snes"],"games":["snes:zen-nihon-gt-senshuken-hyper-battle-game"]}
+{"id":"snes:zen-nihon-pro-wres","title":"Zen-Nihon Pro Wres","developers":["Natsume"],"platforms":["snes"],"games":["snes:zen-nihon-pro-wres"]}
+{"id":"snes:zen-nihon-pro-wres-2-3-4-budoukan","title":"Zen-Nihon Pro Wres 2 - 3-4 Budoukan","developers":["Natsume"],"platforms":["snes"],"games":["snes:zen-nihon-pro-wres-2-3-4-budoukan"]}
 {"id":"snes:zen-nihon-pro-wres-fight-da-pon","title":"Zen-Nihon Pro Wres - Fight da Pon!","developers":["Natsume"],"platforms":["snes"],"games":["snes:zen-nihon-pro-wres-fight-da-pon"]}
 {"id":"snes:zenkoku-juudan-ultra-shinri-game","title":"Zenkoku Juudan Ultra Shinri Game","developers":["Ukiyotei"],"platforms":["snes"],"games":["snes:zenkoku-juudan-ultra-shinri-game"]}
 {"id":"snes:zenkoku-koukou-soccer","title":"Zenkoku Koukou Soccer","developers":["Affect"],"platforms":["snes"],"games":["snes:zenkoku-koukou-soccer"]}
 {"id":"snes:zenkoku-koukou-soccer-2","title":"Zenkoku Koukou Soccer 2","developers":["Nihon Syscom"],"platforms":["snes"],"games":["snes:zenkoku-koukou-soccer-2"]}
+{"id":"snes:zero-the-kamikaze-squirrel","title":"Zero the Kamikaze Squirrel","developers":["Iguana Entertainment"],"platforms":["snes"],"games":["snes:zero-the-kamikaze-squirrel"]}
+{"id":"snes:zero4-champ-rr","title":"Zero4 Champ RR","developers":["Media Rings"],"platforms":["snes"],"games":["snes:zero4-champ-rr"]}
+{"id":"snes:zero4-champ-rr-z","title":"Zero4 Champ RR-Z","developers":["Media Rings"],"platforms":["snes"],"games":["snes:zero4-champ-rr-z"]}
+{"id":"snes:zico-soccer","title":"Zico Soccer","developers":["Electronic Arts Victor"],"platforms":["snes"],"games":["snes:zico-soccer"]}
+{"id":"snes:zig-zag-cat-dachou-club-mo-oosawagi-da","title":"Zig Zag Cat - Dachou Club mo Oosawagi da","developers":["Nippon Bcom, Opera House, Pure Sound"],"platforms":["snes"],"games":["snes:zig-zag-cat-dachou-club-mo-oosawagi-da"]}
+{"id":"snes:zombies","title":"Zombies","developers":["LucasArts"],"platforms":["snes"],"games":["snes:zombies"]}
+{"id":"snes:zool-ninja-of-the-nth-dimension","title":"Zool - Ninja of the 'Nth' Dimension","developers":["Gremlin Interactive"],"platforms":["snes"],"games":["snes:zool-ninja-of-the-nth-dimension"]}
+{"id":"snes:zoop","title":"Zoop","developers":["Hookstone"],"platforms":["snes"],"games":["snes:zoop"]}
 {"id":"snes:zootto-mahjong","title":"Zootto Mahjong!","developers":["Kaga Tech, Khaos, Yoshidayama-Workshop"],"platforms":["snes"],"games":["snes:zootto-mahjong"]}
 {"id":"sourcecode-various:zouna","title":"Zouna","platforms":["sourcecode-various"],"games":["sourcecode-various:zouna"]}
 {"id":"v-smile:zayzoo-an-earth-adventure","title":"Zayzoo - An Earth Adventure","platforms":["v-smile"],"games":["v-smile:zayzoo-an-earth-adventure"]}
@@ -1564,14 +1628,25 @@
 {"id":"videonow:zoids","title":"Zoids","platforms":["videonow"],"games":["videonow:zoids"]}
 {"id":"virtual-boy:zero-racers","title":"Zero Racers","platforms":["virtual-boy"],"games":["virtual-boy:zero-racers"]}
 {"id":"wii-u:zacisa-defense-of-the-crayon-dimensions","title":"ZaciSa - Defense of the Crayon Dimensions!","platforms":["wii-u"],"games":["wii-u:zacisa-defense-of-the-crayon-dimensions"]}
+{"id":"wii-u:zelda-ii-the-adventure-of-link","title":"Zelda II - The Adventure of Link","platforms":["wii-u"],"games":["wii-u:zelda-ii-the-adventure-of-link"]}
+{"id":"wii-u:zombie-defense","title":"Zombie Defense","platforms":["wii-u"],"games":["wii-u:zombie-defense"]}
+{"id":"wii-u:zombiu","title":"ZombiU","platforms":["wii-u"],"games":["wii-u:zombiu"]}
 {"id":"wii-u:zumba-fitness-world-party","title":"Zumba Fitness - World Party","platforms":["wii-u"],"games":["wii-u:zumba-fitness-world-party"]}
+{"id":"wii:zack-wiki-quest-for-barbaros-treasure","title":"Zack & Wiki - Quest for Barbaros' Treasure","platforms":["wii"],"games":["wii:zack-wiki-quest-for-barbaros-treasure"]}
 {"id":"wii:zaidan-houjin-nihon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-wii-kanji-ou-ketteisen","title":"Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Kounin - Kanken Wii - Kanji-ou Ketteisen","platforms":["wii"],"games":["wii:zaidan-houjin-nihon-kanji-nouryoku-kentei-kyoukai-kounin-kanken-wii-kanji-ou-ketteisen"]}
 {"id":"wii:zaidan-houjin-nihon-kanji-nouryoku-kentei-kyoukai-koushiki-soft-250-mannin-no-kanken-wii-de-tokoton-kanji-nou","title":"Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Koushiki Soft - 250 Mannin no Kanken - Wii de Tokoton Kanji Nou","platforms":["wii"],"games":["wii:zaidan-houjin-nihon-kanji-nouryoku-kentei-kyoukai-koushiki-soft-250-mannin-no-kanken-wii-de-tokoton-kanji-nou"]}
 {"id":"wii:zaidan-houjin-nihon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-minna-de-wai-wai-kanji-nou","title":"Zaidan Houjin Nihon Kanji Nouryoku Kentei Kyoukai Kyouryoku - Kanken - Minna de Wai Wai Kanji Nou","platforms":["wii"],"games":["wii:zaidan-houjin-nihon-kanji-nouryoku-kentei-kyoukai-kyouryoku-kanken-minna-de-wai-wai-kanji-nou"]}
+{"id":"wii:zangeki-no-reginleiv","title":"Zangeki no Reginleiv","platforms":["wii"],"games":["wii:zangeki-no-reginleiv"]}
 {"id":"wii:zenkoku-dekotora-matsuri","title":"Zenkoku Dekotora Matsuri","platforms":["wii"],"games":["wii:zenkoku-dekotora-matsuri"]}
 {"id":"wii:zero-tsukihami-no-kamen","title":"Zero - Tsukihami no Kamen","platforms":["wii"],"games":["wii:zero-tsukihami-no-kamen"]}
 {"id":"wii:zhu-zhu-pets-featuring-the-wild-bunch","title":"Zhu Zhu Pets - Featuring the Wild Bunch","platforms":["wii"],"games":["wii:zhu-zhu-pets-featuring-the-wild-bunch"]}
+{"id":"wii:zoo-hospital","title":"Zoo Hospital","platforms":["wii"],"games":["wii:zoo-hospital"]}
 {"id":"wii:zoovets","title":"ZooVets","platforms":["wii"],"games":["wii:zoovets"]}
+{"id":"wii:zumba-fitness","title":"Zumba Fitness","platforms":["wii"],"games":["wii:zumba-fitness"]}
+{"id":"wii:zumba-fitness-2","title":"Zumba Fitness 2","platforms":["wii"],"games":["wii:zumba-fitness-2"]}
+{"id":"wii:zumba-fitness-core","title":"Zumba Fitness Core","platforms":["wii"],"games":["wii:zumba-fitness-core"]}
+{"id":"wii:zumba-fitness-world-party","title":"Zumba Fitness - World Party","platforms":["wii"],"games":["wii:zumba-fitness-world-party"]}
+{"id":"wii:zumba-kids","title":"Zumba Kids","platforms":["wii"],"games":["wii:zumba-kids"]}
 {"id":"wonderswan:ze-sound-player-sample-music","title":"Ze Sound Player + Sample Music","platforms":["wonderswan"],"games":["wonderswan:ze-sound-player-sample-music"]}
 {"id":"xbox-360:zandri-s-revenge","title":"Zandri's Revenge","platforms":["xbox-360"],"games":["xbox-360:zandri-s-revenge"]}
 {"id":"xbox-360:zap-zap","title":"Zap Zap","platforms":["xbox-360"],"games":["xbox-360:zap-zap"]}
@@ -1579,9 +1654,13 @@
 {"id":"xbox-360:zdq-ii-ghost-dogs","title":"ZDQ II Ghost Dogs","platforms":["xbox-360"],"games":["xbox-360:zdq-ii-ghost-dogs"]}
 {"id":"xbox-360:zealot-mask","title":"Zealot Mask","platforms":["xbox-360"],"games":["xbox-360:zealot-mask"]}
 {"id":"xbox-360:zebra-print-shorts","title":"Zebra Print Shorts","platforms":["xbox-360"],"games":["xbox-360:zebra-print-shorts"]}
+{"id":"xbox-360:zegapain-not","title":"Zegapain NOT","platforms":["xbox-360"],"games":["xbox-360:zegapain-not"]}
+{"id":"xbox-360:zegapain-xor","title":"Zegapain XOR","platforms":["xbox-360"],"games":["xbox-360:zegapain-xor"]}
 {"id":"xbox-360:zeit-2","title":"Zeit 2","platforms":["xbox-360"],"games":["xbox-360:zeit-2"]}
 {"id":"xbox-360:zen-sound","title":"Zen Sound","platforms":["xbox-360"],"games":["xbox-360:zen-sound"]}
 {"id":"xbox-360:zenhak","title":"ZenHak","platforms":["xbox-360"],"games":["xbox-360:zenhak"]}
+{"id":"xbox-360:zeno-clash-ii","title":"Zeno Clash II","platforms":["xbox-360"],"games":["xbox-360:zeno-clash-ii"]}
+{"id":"xbox-360:zeno-clash-ii-2","title":"Zeno Clash II","platforms":["xbox-360"],"games":["xbox-360:zeno-clash-ii-2"]}
 {"id":"xbox-360:zeno-clash-ultimate-edition","title":"Zeno Clash - Ultimate Edition","platforms":["xbox-360"],"games":["xbox-360:zeno-clash-ultimate-edition"]}
 {"id":"xbox-360:zens-360","title":"Zens 360","platforms":["xbox-360"],"games":["xbox-360:zens-360"]}
 {"id":"xbox-360:zeus-lightning-strike-black","title":"Zeus Lightning Strike Black","platforms":["xbox-360"],"games":["xbox-360:zeus-lightning-strike-black"]}
@@ -1659,6 +1738,7 @@
 {"id":"xbox-360:zombie-square-2","title":"Zombie Square 2","platforms":["xbox-360"],"games":["xbox-360:zombie-square-2"]}
 {"id":"xbox-360:zombie-strippers-ate-my-brains","title":"Zombie Strippers Ate My Brains","platforms":["xbox-360"],"games":["xbox-360:zombie-strippers-ate-my-brains"]}
 {"id":"xbox-360:zombie-turkey-outbreak","title":"Zombie Turkey Outbreak","platforms":["xbox-360"],"games":["xbox-360:zombie-turkey-outbreak"]}
+{"id":"xbox-360:zombie-wranglers","title":"Zombie Wranglers","platforms":["xbox-360"],"games":["xbox-360:zombie-wranglers"]}
 {"id":"xbox-360:zombiecraftt-1-sampler","title":"Zombiecraftt!!1 Sampler","platforms":["xbox-360"],"games":["xbox-360:zombiecraftt-1-sampler"]}
 {"id":"xbox-360:zombiegeddon","title":"ZombieGeddon","platforms":["xbox-360"],"games":["xbox-360:zombiegeddon"]}
 {"id":"xbox-360:zombiemonkeys-out-of-the-trees","title":"ZombieMonkeys Out of the Trees","platforms":["xbox-360"],"games":["xbox-360:zombiemonkeys-out-of-the-trees"]}
@@ -1678,11 +1758,23 @@
 {"id":"xbox-360:zone-of-the-enders-hd-collection","title":"Zone of the Enders HD Collection","platforms":["xbox-360"],"games":["xbox-360:zone-of-the-enders-hd-collection"]}
 {"id":"xbox-360:zone-of-the-enders-hd-collection-2","title":"Zone of the Enders HD Collection","platforms":["xbox-360"],"games":["xbox-360:zone-of-the-enders-hd-collection-2"]}
 {"id":"xbox-360:zoo-animals","title":"Zoo Animals","platforms":["xbox-360"],"games":["xbox-360:zoo-animals"]}
+{"id":"xbox-360:zoo-tycoon","title":"Zoo Tycoon","platforms":["xbox-360"],"games":["xbox-360:zoo-tycoon"]}
+{"id":"xbox-360:zoo-tycoon-2","title":"Zoo Tycoon","platforms":["xbox-360"],"games":["xbox-360:zoo-tycoon-2"]}
 {"id":"xbox-360:zoom","title":"Zoom","platforms":["xbox-360"],"games":["xbox-360:zoom"]}
 {"id":"xbox-360:zoomaroom","title":"Zoomaroom","platforms":["xbox-360"],"games":["xbox-360:zoomaroom"]}
 {"id":"xbox-360:zp2k9","title":"ZP2K9","platforms":["xbox-360"],"games":["xbox-360:zp2k9"]}
 {"id":"xbox-360:zp2kx-zombies-and-pterodactyls-20xx","title":"ZP2KX - Zombies and Pterodactyls 20XX","platforms":["xbox-360"],"games":["xbox-360:zp2kx-zombies-and-pterodactyls-20xx"]}
 {"id":"xbox-360:zulu-hour","title":"Zulu Hour","platforms":["xbox-360"],"games":["xbox-360:zulu-hour"]}
+{"id":"xbox-360:zuma","title":"Zuma","platforms":["xbox-360"],"games":["xbox-360:zuma"]}
+{"id":"xbox-360:zuma-2","title":"Zuma","platforms":["xbox-360"],"games":["xbox-360:zuma-2"]}
+{"id":"xbox-360:zuma-3","title":"Zuma","platforms":["xbox-360"],"games":["xbox-360:zuma-3"]}
+{"id":"xbox-360:zuma-s-revenge","title":"Zuma's Revenge!","platforms":["xbox-360"],"games":["xbox-360:zuma-s-revenge"]}
+{"id":"xbox-360:zuma-s-revenge-2","title":"Zuma's Revenge!","platforms":["xbox-360"],"games":["xbox-360:zuma-s-revenge-2"]}
+{"id":"xbox-360:zuma-s-revenge-3","title":"Zuma's Revenge!","platforms":["xbox-360"],"games":["xbox-360:zuma-s-revenge-3"]}
+{"id":"xbox-360:zumba-fitness","title":"Zumba Fitness","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness"]}
+{"id":"xbox-360:zumba-fitness-2","title":"Zumba Fitness","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-2"]}
+{"id":"xbox-360:zumba-fitness-core","title":"Zumba Fitness Core","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-core"]}
+{"id":"xbox-360:zumba-fitness-core-2","title":"Zumba Fitness Core","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-core-2"]}
 {"id":"xbox-360:zumba-fitness-rush","title":"Zumba Fitness Rush","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-rush"]}
 {"id":"xbox-360:zumba-fitness-rush-2","title":"Zumba Fitness Rush","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-rush-2"]}
 {"id":"xbox-360:zumba-fitness-rush-3","title":"Zumba Fitness Rush","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-rush-3"]}
@@ -1691,6 +1783,9 @@
 {"id":"xbox-360:zumba-fitness-rush-hip-hop-style-pack","title":"Zumba Fitness Rush - Hip-Hop Style Pack","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-rush-hip-hop-style-pack"]}
 {"id":"xbox-360:zumba-fitness-rush-rock-it-out","title":"Zumba Fitness Rush - Rock It Out","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-rush-rock-it-out"]}
 {"id":"xbox-360:zumba-fitness-rush-sexy-and-i-know-it","title":"Zumba Fitness Rush - Sexy and I Know It","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-rush-sexy-and-i-know-it"]}
+{"id":"xbox-360:zumba-fitness-world-party","title":"Zumba Fitness World Party","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-world-party"]}
+{"id":"xbox-360:zumba-fitness-world-party-2","title":"Zumba Fitness - World Party","platforms":["xbox-360"],"games":["xbox-360:zumba-fitness-world-party-2"]}
+{"id":"xbox-360:zumba-kids","title":"Zumba Kids","platforms":["xbox-360"],"games":["xbox-360:zumba-kids"]}
 {"id":"xbox-360:zune-preview","title":"Zune Preview","platforms":["xbox-360"],"games":["xbox-360:zune-preview"]}
 {"id":"xbox-360:zune-preview-2","title":"Zune Preview","platforms":["xbox-360"],"games":["xbox-360:zune-preview-2"]}
 {"id":"xbox-one:z-softwaregmbh-highwaypatrol2-1-0-32-24196-neutral-zg9ppkge1vgaa","title":"Z-SoftwareGmbH.highwaypatrol2_1.0.32.24196_neutral__zg9ppkge1vgaa","platforms":["xbox-one"],"games":["xbox-one:z-softwaregmbh-highwaypatrol2-1-0-32-24196-neutral-zg9ppkge1vgaa"]}
@@ -1733,16 +1828,19 @@
 {"id":"xbox-one:zionrelease-1-0-0-12-x64-na-e86sq5yxzajhg","title":"ZionRelease_1.0.0.12_x64_NA_e86sq5yxzajhg","platforms":["xbox-one"],"games":["xbox-one:zionrelease-1-0-0-12-x64-na-e86sq5yxzajhg"]}
 {"id":"xbox-one:zoink-flippingdeath-1-0-0-3-neutral-evext2nzabvsj","title":"Zoink.FlippingDeath_1.0.0.3_neutral__evext2nzabvsj","platforms":["xbox-one"],"games":["xbox-one:zoink-flippingdeath-1-0-0-3-neutral-evext2nzabvsj"]}
 {"id":"xbox-one:zoink-zombievikings-1-0-0-7-neutral-evext2nzabvsj","title":"Zoink.ZombieVikings_1.0.0.7_neutral__evext2nzabvsj","platforms":["xbox-one"],"games":["xbox-one:zoink-zombievikings-1-0-0-7-neutral-evext2nzabvsj"]}
+{"id":"xbox-one:zombie-army-4-dead-war","title":"Zombie Army 4 - Dead War","platforms":["xbox-one"],"games":["xbox-one:zombie-army-4-dead-war"]}
 {"id":"xbox-one:zombie-army-trilogy","title":"Zombie Army Trilogy","platforms":["xbox-one"],"games":["xbox-one:zombie-army-trilogy"]}
 {"id":"xbox-one:zombieland-double-tap-roadtrip","title":"Zombieland - Double Tap - Roadtrip","platforms":["xbox-one"],"games":["xbox-one:zombieland-double-tap-roadtrip"]}
 {"id":"xbox-one:zombiepinball-1-0-0-5-x64-ccwzgd8grvnwc","title":"ZombiePinball_1.0.0.5_x64__ccwzgd8grvnwc","platforms":["xbox-one"],"games":["xbox-one:zombiepinball-1-0-0-5-x64-ccwzgd8grvnwc"]}
 {"id":"xbox-one:zombiww66586ffb-1-0-0-2-x64-zjr0dfhgjwvde","title":"ZOMBIWW66586FFB_1.0.0.2_x64__zjr0dfhgjwvde","platforms":["xbox-one"],"games":["xbox-one:zombiww66586ffb-1-0-0-2-x64-zjr0dfhgjwvde"]}
 {"id":"xbox-one:zoneoftheendershd4b4e0842-gam0-19-627-100-1812-x64-7cn57wbjj1ka0","title":"ZoneoftheEndersHD4B4E0842-GAM0_19.627.100.1812_x64__7cn57wbjj1ka0","platforms":["xbox-one"],"games":["xbox-one:zoneoftheendershd4b4e0842-gam0-19-627-100-1812-x64-7cn57wbjj1ka0"]}
+{"id":"xbox-one:zoo-tycoon","title":"Zoo Tycoon","platforms":["xbox-one"],"games":["xbox-one:zoo-tycoon"]}
 {"id":"xbox-one:zoo-tycoon-ultimate-animal-collection","title":"Zoo Tycoon - Ultimate Animal Collection","platforms":["xbox-one"],"games":["xbox-one:zoo-tycoon-ultimate-animal-collection"]}
 {"id":"xbox-one:zordixab-aquamotoracingutopia-1-0-0-8-neutral-r8aswmc52c0c6","title":"ZordixAB.AquaMotoRacingUtopia_1.0.0.8_neutral__r8aswmc52c0c6","platforms":["xbox-one"],"games":["xbox-one:zordixab-aquamotoracingutopia-1-0-0-8-neutral-r8aswmc52c0c6"]}
 {"id":"xbox-one:zrzstudio-inops-1-0-0-6-neutral-g5w2mrd3mvwt0","title":"ZRZStudio.Inops_1.0.0.6_neutral__g5w2mrd3mvwt0","platforms":["xbox-one"],"games":["xbox-one:zrzstudio-inops-1-0-0-6-neutral-g5w2mrd3mvwt0"]}
 {"id":"xbox-one:zuma584107ef-19-627-140-19-x64-f5nebsw4nar88","title":"Zuma584107EF_19.627.140.19_x64__f5nebsw4nar88","platforms":["xbox-one"],"games":["xbox-one:zuma584107ef-19-627-140-19-x64-f5nebsw4nar88"]}
 {"id":"xbox-one:zumasrevenge584111e9-gam0-19-627-140-19-x64-enma4ernx77gw","title":"ZumasRevenge584111E9-GAM0_19.627.140.19_x64__enma4ernx77gw","platforms":["xbox-one"],"games":["xbox-one:zumasrevenge584111e9-gam0-19-627-140-19-x64-enma4ernx77gw"]}
+{"id":"xbox-one:zumba-fitness-world-party","title":"Zumba Fitness - World Party","platforms":["xbox-one"],"games":["xbox-one:zumba-fitness-world-party"]}
 {"id":"xbox-one:zumbafitnessworldparty-1-0-0-1-x64-11vgkjkwzgd6w","title":"ZumbaFitnessWorldParty_1.0.0.1_x64__11vgkjkwzgd6w","platforms":["xbox-one"],"games":["xbox-one:zumbafitnessworldparty-1-0-0-1-x64-11vgkjkwzgd6w"]}
 {"id":"xbox-one:zumbafitnessworldparty-1-0-0-1-x64-nqymae33rg95t","title":"ZumbaFitnessWorldParty_1.0.0.1_x64__nqymae33rg95t","platforms":["xbox-one"],"games":["xbox-one:zumbafitnessworldparty-1-0-0-1-x64-nqymae33rg95t"]}
 {"id":"xbox-one:zumbafitnessworldpartydemo-1-0-0-0-x64-11vgkjkwzgd6w","title":"ZumbaFitnessWorldPartyDemo_1.0.0.0_x64__11vgkjkwzgd6w","platforms":["xbox-one"],"games":["xbox-one:zumbafitnessworldpartydemo-1-0-0-0-x64-11vgkjkwzgd6w"]}
@@ -1750,6 +1848,9 @@
 {"id":"xbox-one:zwei-1-0-0-8-x64-eu-e86sq5yxzajhg","title":"Zwei_1.0.0.8_x64_EU_e86sq5yxzajhg","platforms":["xbox-one"],"games":["xbox-one:zwei-1-0-0-8-x64-eu-e86sq5yxzajhg"]}
 {"id":"xbox-one:zwei-1-0-0-8-x64-na-e86sq5yxzajhg","title":"Zwei_1.0.0.8_x64_NA_e86sq5yxzajhg","platforms":["xbox-one"],"games":["xbox-one:zwei-1-0-0-8-x64-na-e86sq5yxzajhg"]}
 {"id":"xbox-one:zwei-1-0-0-8-x64-uk-e86sq5yxzajhg","title":"Zwei_1.0.0.8_x64_UK_e86sq5yxzajhg","platforms":["xbox-one"],"games":["xbox-one:zwei-1-0-0-8-x64-uk-e86sq5yxzajhg"]}
+{"id":"xbox:zapper","title":"Zapper","platforms":["xbox"],"games":["xbox:zapper"]}
+{"id":"xbox:zathura","title":"Zathura","platforms":["xbox"],"games":["xbox:zathura"]}
+{"id":"xbox:zillernet","title":"Zillernet","platforms":["xbox"],"games":["xbox:zillernet"]}
 {"id":"xbox:zunou-taisen-live","title":"Zunou Taisen Live","platforms":["xbox"],"games":["xbox:zunou-taisen-live"]}
 {"id":"zaurus:zaurus-color-pocket-soft-collection-cd-rom","title":"Zaurus Color Pocket Soft Collection CD-ROM","platforms":["zaurus"],"games":["zaurus:zaurus-color-pocket-soft-collection-cd-rom"]}
 {"id":"zaurus:zaurus-color-pocket-soft-collection-cd-rom-2","title":"Zaurus Color Pocket Soft Collection CD-ROM","platforms":["zaurus"],"games":["zaurus:zaurus-color-pocket-soft-collection-cd-rom-2"]}
