@@ -38,9 +38,9 @@
       "Panasonic - 3DO Interactive Multiplayer"
     ],
     "releases": 690,
-    "games": 486,
+    "games": 487,
     "conflicts_open": 0,
-    "games_undumped": 58
+    "games_undumped": 59
   },
   {
     "id": "3ds",
@@ -181,9 +181,9 @@
       "Commodore - Amiga"
     ],
     "releases": 3229,
-    "games": 3988,
-    "conflicts_open": 3,
-    "games_undumped": 749
+    "games": 3987,
+    "conflicts_open": 2,
+    "games_undumped": 748
   },
   {
     "id": "amiga-cd",
@@ -998,7 +998,7 @@
     ],
     "releases": 412,
     "games": 1623,
-    "conflicts_open": 2,
+    "conflicts_open": 1,
     "games_undumped": 1209
   },
   {
@@ -1235,7 +1235,7 @@
     ],
     "releases": 3702,
     "games": 5340,
-    "conflicts_open": 9,
+    "conflicts_open": 7,
     "games_undumped": 1645
   },
   {
@@ -1851,7 +1851,7 @@
     ],
     "releases": 2167,
     "games": 1241,
-    "conflicts_open": 1,
+    "conflicts_open": 0,
     "games_undumped": 90
   },
   {
@@ -1882,7 +1882,7 @@
     ],
     "releases": 2371,
     "games": 1949,
-    "conflicts_open": 16,
+    "conflicts_open": 15,
     "games_undumped": 409
   },
   {
@@ -1898,7 +1898,7 @@
     ],
     "releases": 7331,
     "games": 6167,
-    "conflicts_open": 20,
+    "conflicts_open": 18,
     "games_undumped": 341
   },
   {
@@ -1914,7 +1914,7 @@
     ],
     "releases": 2707,
     "games": 2104,
-    "conflicts_open": 12,
+    "conflicts_open": 11,
     "games_undumped": 339
   },
   {
@@ -2131,9 +2131,9 @@
     "name": "iOS",
     "source": "igdb",
     "releases": 0,
-    "games": 21505,
+    "games": 21506,
     "conflicts_open": 0,
-    "games_undumped": 21404
+    "games_undumped": 21405
   },
   {
     "id": "ique",
@@ -2274,9 +2274,9 @@
     "name": "Linux",
     "source": "igdb",
     "releases": 0,
-    "games": 24528,
+    "games": 24530,
     "conflicts_open": 0,
-    "games_undumped": 24027
+    "games_undumped": 24029
   },
   {
     "id": "little-jammer",
@@ -2306,9 +2306,9 @@
       "Apple - Macintosh"
     ],
     "releases": 2459,
-    "games": 37608,
+    "games": 37609,
     "conflicts_open": 2,
-    "games_undumped": 35102
+    "games_undumped": 35103
   },
   {
     "id": "master-system",
@@ -2370,7 +2370,7 @@
     ],
     "releases": 3946,
     "games": 2276,
-    "conflicts_open": 227,
+    "conflicts_open": 226,
     "games_undumped": 270
   },
   {
@@ -2992,9 +2992,9 @@
       "IBM - PC compatible"
     ],
     "releases": 71899,
-    "games": 228595,
+    "games": 228597,
     "conflicts_open": 1,
-    "games_undumped": 180249
+    "games_undumped": 180251
   },
   {
     "id": "pc-50x-family",
@@ -3404,7 +3404,7 @@
     ],
     "releases": 12245,
     "games": 6503,
-    "conflicts_open": 2,
+    "conflicts_open": 1,
     "games_undumped": 554
   },
   {
@@ -3419,9 +3419,9 @@
       "Sony - PlayStation 3"
     ],
     "releases": 5556,
-    "games": 5660,
-    "conflicts_open": 2,
-    "games_undumped": 2650
+    "games": 5661,
+    "conflicts_open": 1,
+    "games_undumped": 2651
   },
   {
     "id": "ps4",
@@ -3435,9 +3435,9 @@
       "Sony - PlayStation 4"
     ],
     "releases": 11057,
-    "games": 24096,
-    "conflicts_open": 4,
-    "games_undumped": 14422
+    "games": 24099,
+    "conflicts_open": 3,
+    "games_undumped": 14425
   },
   {
     "id": "ps5",
@@ -3560,7 +3560,7 @@
     ],
     "releases": 2529,
     "games": 1529,
-    "conflicts_open": 0,
+    "conflicts_open": 1,
     "games_undumped": 187
   },
   {
@@ -3647,7 +3647,7 @@
     ],
     "releases": 4406,
     "games": 3264,
-    "conflicts_open": 214,
+    "conflicts_open": 213,
     "games_undumped": 246
   },
   {
@@ -4267,7 +4267,7 @@
     ],
     "releases": 4031,
     "games": 3484,
-    "conflicts_open": 2,
+    "conflicts_open": 0,
     "games_undumped": 1383
   },
   {
@@ -4383,7 +4383,7 @@
     ],
     "releases": 2716,
     "games": 1410,
-    "conflicts_open": 1,
+    "conflicts_open": 0,
     "games_undumped": 99
   },
   {
@@ -4399,7 +4399,7 @@
     ],
     "releases": 22811,
     "games": 21579,
-    "conflicts_open": 5,
+    "conflicts_open": 4,
     "games_undumped": 590
   },
   {
@@ -4414,9 +4414,9 @@
       "Microsoft - Xbox One"
     ],
     "releases": 8767,
-    "games": 20467,
+    "games": 20470,
     "conflicts_open": 1,
-    "games_undumped": 11863
+    "games_undumped": 11866
   },
   {
     "id": "xbox-series",
