@@ -29,7 +29,7 @@
     ],
     "releases": 690,
     "games": 424,
-    "conflicts_open": 1,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -45,7 +45,7 @@
     ],
     "releases": 5994,
     "games": 4421,
-    "conflicts_open": 74,
+    "conflicts_open": 7,
     "games_undumped": 0
   },
   {
@@ -152,7 +152,7 @@
     ],
     "releases": 3229,
     "games": 3229,
-    "conflicts_open": 32,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -306,7 +306,7 @@
     ],
     "releases": 249,
     "games": 249,
-    "conflicts_open": 1,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -815,7 +815,7 @@
     ],
     "releases": 926,
     "games": 731,
-    "conflicts_open": 63,
+    "conflicts_open": 52,
     "games_undumped": 0
   },
   {
@@ -928,7 +928,7 @@
     ],
     "releases": 412,
     "games": 412,
-    "conflicts_open": 3,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1045,7 +1045,7 @@
     ],
     "releases": 3702,
     "games": 3691,
-    "conflicts_open": 56,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1210,7 +1210,7 @@
     ],
     "releases": 1647,
     "games": 979,
-    "conflicts_open": 4,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1327,7 +1327,7 @@
     ],
     "releases": 408,
     "games": 307,
-    "conflicts_open": 1,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1462,7 +1462,7 @@
     ],
     "releases": 928,
     "games": 474,
-    "conflicts_open": 63,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1521,7 +1521,7 @@
     ],
     "releases": 2167,
     "games": 964,
-    "conflicts_open": 5,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1552,7 +1552,7 @@
     ],
     "releases": 2371,
     "games": 1482,
-    "conflicts_open": 35,
+    "conflicts_open": 15,
     "games_undumped": 0
   },
   {
@@ -1568,7 +1568,7 @@
     ],
     "releases": 7331,
     "games": 5417,
-    "conflicts_open": 37,
+    "conflicts_open": 18,
     "games_undumped": 0
   },
   {
@@ -1584,7 +1584,7 @@
     ],
     "releases": 2707,
     "games": 1651,
-    "conflicts_open": 24,
+    "conflicts_open": 11,
     "games_undumped": 0
   },
   {
@@ -1837,7 +1837,7 @@
     ],
     "releases": 2459,
     "games": 2010,
-    "conflicts_open": 6,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -1853,7 +1853,7 @@
     ],
     "releases": 1249,
     "games": 780,
-    "conflicts_open": 98,
+    "conflicts_open": 2,
     "games_undumped": 0
   },
   {
@@ -1900,7 +1900,7 @@
     ],
     "releases": 3946,
     "games": 1801,
-    "conflicts_open": 357,
+    "conflicts_open": 33,
     "games_undumped": 0
   },
   {
@@ -1959,7 +1959,7 @@
     ],
     "releases": 954,
     "games": 624,
-    "conflicts_open": 12,
+    "conflicts_open": 6,
     "games_undumped": 0
   },
   {
@@ -2052,7 +2052,7 @@
     ],
     "releases": 1268,
     "games": 511,
-    "conflicts_open": 10,
+    "conflicts_open": 2,
     "games_undumped": 0
   },
   {
@@ -2082,7 +2082,7 @@
     ],
     "releases": 700,
     "games": 691,
-    "conflicts_open": 3,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2115,7 +2115,7 @@
     ],
     "releases": 7752,
     "games": 3799,
-    "conflicts_open": 170,
+    "conflicts_open": 67,
     "games_undumped": 0
   },
   {
@@ -2351,9 +2351,9 @@
       "IBM - PC Compatible",
       "IBM - PC compatible"
     ],
-    "releases": 71888,
-    "games": 41329,
-    "conflicts_open": 32,
+    "releases": 71890,
+    "games": 41330,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2404,7 +2404,7 @@
     ],
     "releases": 510,
     "games": 364,
-    "conflicts_open": 74,
+    "conflicts_open": 7,
     "games_undumped": 0
   },
   {
@@ -2648,7 +2648,7 @@
     ],
     "releases": 12786,
     "games": 7211,
-    "conflicts_open": 59,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2662,9 +2662,9 @@
     "source_names": [
       "Sony - PlayStation 2"
     ],
-    "releases": 12242,
+    "releases": 12245,
     "games": 5829,
-    "conflicts_open": 44,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2680,7 +2680,7 @@
     ],
     "releases": 5556,
     "games": 2900,
-    "conflicts_open": 13,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2694,9 +2694,9 @@
     "source_names": [
       "Sony - PlayStation 4"
     ],
-    "releases": 11056,
-    "games": 9612,
-    "conflicts_open": 50,
+    "releases": 11057,
+    "games": 9613,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2743,7 +2743,7 @@
     ],
     "releases": 15812,
     "games": 12598,
-    "conflicts_open": 61,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2790,7 +2790,7 @@
     ],
     "releases": 2529,
     "games": 1321,
-    "conflicts_open": 10,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -2837,7 +2837,7 @@
     ],
     "releases": 4406,
     "games": 2026,
-    "conflicts_open": 347,
+    "conflicts_open": 20,
     "games_undumped": 0
   },
   {
@@ -3307,7 +3307,7 @@
     ],
     "releases": 4031,
     "games": 1913,
-    "conflicts_open": 19,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -3323,7 +3323,7 @@
     ],
     "releases": 691,
     "games": 398,
-    "conflicts_open": 1,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -3403,7 +3403,7 @@
     ],
     "releases": 2716,
     "games": 1252,
-    "conflicts_open": 10,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -3419,7 +3419,7 @@
     ],
     "releases": 22811,
     "games": 20887,
-    "conflicts_open": 24,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -3435,7 +3435,7 @@
     ],
     "releases": 8767,
     "games": 8552,
-    "conflicts_open": 8,
+    "conflicts_open": 0,
     "games_undumped": 0
   },
   {
@@ -3498,7 +3498,7 @@
     ],
     "releases": 130,
     "games": 130,
-    "conflicts_open": 2,
+    "conflicts_open": 0,
     "games_undumped": 0
   }
 ]

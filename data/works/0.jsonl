@@ -1,3 +1,4 @@
+{"id":"3do:3d-atlas","title":"3D Atlas","platforms":["3do"],"games":["3do:3d-atlas"]}
 {"id":"3do:3do-de-shiru-miru-asobu-nakajima-miyuki","title":"3DO de Shiru Miru Asobu - Nakajima Miyuki","platforms":["3do"],"games":["3do:3do-de-shiru-miru-asobu-nakajima-miyuki"]}
 {"id":"3do:3do-game-guru","title":"3DO Game Guru","platforms":["3do"],"games":["3do:3do-game-guru"]}
 {"id":"3do:3do-interactive-sampler-cd-2-the","title":"3DO Interactive Sampler CD #2, The","platforms":["3do"],"games":["3do:3do-interactive-sampler-cd-2-the"]}
@@ -8,6 +9,7 @@
 {"id":"3do:3do-m1-opera-portfolio-os","title":"3DO M1 Opera Portfolio OS","platforms":["3do"],"games":["3do:3do-m1-opera-portfolio-os"]}
 {"id":"3do:3do-multi-game-sampler-number-3-the","title":"3DO Multi Game Sampler Number 3, The","platforms":["3do"],"games":["3do:3do-multi-game-sampler-number-3-the"]}
 {"id":"3do:20th-century-video-almanac","title":"20th Century Video Almanac","platforms":["3do"],"games":["3do:20th-century-video-almanac"]}
+{"id":"3ds:2-fast-4-gnomz","title":"2 Fast 4 Gnomz","platforms":["3ds"],"games":["3ds:2-fast-4-gnomz"]}
 {"id":"3ds:2in1-life-with-horses-3d-my-baby-pet-hotel-3d","title":"2in1 - Life with Horses 3D + My Baby Pet Hotel 3D","platforms":["3ds"],"games":["3ds:2in1-life-with-horses-3d-my-baby-pet-hotel-3d"]}
 {"id":"3ds:2in1-life-with-horses-3d-my-western-horse-3d","title":"2in1 - Life with Horses 3D + My Western Horse 3D","platforms":["3ds"],"games":["3ds:2in1-life-with-horses-3d-my-western-horse-3d"]}
 {"id":"3ds:2in1-my-foal-3d-my-riding-stables-3d-rivals-in-the-saddle","title":"2in1 - My Foal 3D + My Riding Stables 3D - Rivals in the Saddle","platforms":["3ds"],"games":["3ds:2in1-my-foal-3d-my-riding-stables-3d-rivals-in-the-saddle"]}
@@ -26,6 +28,11 @@
 {"id":"3ds:3d-challenge","title":"3D Challenge","platforms":["3ds"],"games":["3ds:3d-challenge"]}
 {"id":"3ds:3d-challenge-2","title":"3D Challenge","platforms":["3ds"],"games":["3ds:3d-challenge-2"]}
 {"id":"3ds:3d-challenge-3","title":"3D Challenge","platforms":["3ds"],"games":["3ds:3d-challenge-3"]}
+{"id":"3ds:3d-classics-excitebike","title":"3D Classics - Excitebike","platforms":["3ds"],"games":["3ds:3d-classics-excitebike"]}
+{"id":"3ds:3d-classics-excitebike-2","title":"3D Classics - Excitebike","platforms":["3ds"],"games":["3ds:3d-classics-excitebike-2"]}
+{"id":"3ds:3d-classics-excitebike-3","title":"3D Classics - Excitebike","platforms":["3ds"],"games":["3ds:3d-classics-excitebike-3"]}
+{"id":"3ds:3d-classics-excitebike-4","title":"3D Classics - Excitebike","platforms":["3ds"],"games":["3ds:3d-classics-excitebike-4"]}
+{"id":"3ds:3d-classics-excitebike-5","title":"3D Classics - Excitebike","platforms":["3ds"],"games":["3ds:3d-classics-excitebike-5"]}
 {"id":"3ds:3d-classics-kid-icarus","title":"3D Classics - Kid Icarus","platforms":["3ds"],"games":["3ds:3d-classics-kid-icarus"]}
 {"id":"3ds:3d-classics-kirby-s-adventure","title":"3D Classics - Kirby's Adventure","platforms":["3ds"],"games":["3ds:3d-classics-kirby-s-adventure"]}
 {"id":"3ds:3d-classics-kirbys-adventure","title":"3D Classics - Kirbys Adventure","platforms":["3ds"],"games":["3ds:3d-classics-kirbys-adventure"]}
@@ -68,7 +75,10 @@
 {"id":"3ds:3d-outrun-2","title":"3D OutRun","platforms":["3ds"],"games":["3ds:3d-outrun-2"]}
 {"id":"3ds:3d-outrun-3","title":"3D OutRun","platforms":["3ds"],"games":["3ds:3d-outrun-3"]}
 {"id":"3ds:3d-shinobi-iii-return-of-the-ninja-master","title":"3D Shinobi III - Return of the Ninja Master","platforms":["3ds"],"games":["3ds:3d-shinobi-iii-return-of-the-ninja-master"]}
+{"id":"3ds:3d-solitaire","title":"3D Solitaire","platforms":["3ds"],"games":["3ds:3d-solitaire"]}
+{"id":"3ds:3d-sonic-the-hedgehog","title":"3D Sonic the Hedgehog","platforms":["3ds"],"games":["3ds:3d-sonic-the-hedgehog"]}
 {"id":"3ds:3d-sonic-the-hedgehog-2","title":"3D Sonic the Hedgehog 2","platforms":["3ds"],"games":["3ds:3d-sonic-the-hedgehog-2"]}
+{"id":"3ds:3d-sonic-the-hedgehog-3","title":"3D Sonic The Hedgehog","platforms":["3ds"],"games":["3ds:3d-sonic-the-hedgehog-3"]}
 {"id":"3ds:3d-space-harrier","title":"3D Space Harrier","platforms":["3ds"],"games":["3ds:3d-space-harrier"]}
 {"id":"3ds:3d-space-harrier-2","title":"3D Space Harrier","platforms":["3ds"],"games":["3ds:3d-space-harrier-2"]}
 {"id":"3ds:3d-streets-of-rage","title":"3D Streets of Rage","platforms":["3ds"],"games":["3ds:3d-streets-of-rage"]}
@@ -76,11 +86,15 @@
 {"id":"3ds:3d-super-hang-on","title":"3D Super Hang-On","platforms":["3ds"],"games":["3ds:3d-super-hang-on"]}
 {"id":"3ds:3d-super-hang-on-2","title":"3D Super Hang-On","platforms":["3ds"],"games":["3ds:3d-super-hang-on-2"]}
 {"id":"3ds:3d-the-super-shinobi-ii","title":"3D The Super Shinobi II","platforms":["3ds"],"games":["3ds:3d-the-super-shinobi-ii"]}
+{"id":"3ds:3d-thunder-blade","title":"3D Thunder Blade","platforms":["3ds"],"games":["3ds:3d-thunder-blade"]}
+{"id":"3ds:3d-thunder-blade-2","title":"3D Thunder Blade","platforms":["3ds"],"games":["3ds:3d-thunder-blade-2"]}
+{"id":"3ds:3d-thunder-blade-3","title":"3D Thunder Blade","platforms":["3ds"],"games":["3ds:3d-thunder-blade-3"]}
 {"id":"3ds:3d-visual-experience","title":"3D Visual Experience","platforms":["3ds"],"games":["3ds:3d-visual-experience"]}
 {"id":"3ds:3d-xiaoguo-xinshang","title":"3D Xiaoguo Xinshang","platforms":["3ds"],"games":["3ds:3d-xiaoguo-xinshang"]}
 {"id":"3ds:3ds-testing-tool","title":"3DS Testing Tool","platforms":["3ds"],"games":["3ds:3ds-testing-tool"]}
 {"id":"3ds:3in1-horses-my-riding-stables-3d-jumping-for-the-team-riding-star-3d-my-western-horse-3d","title":"3in1 Horses - My Riding Stables 3D - Jumping for the Team + Riding Star 3D + My Western Horse 3D","platforms":["3ds"],"games":["3ds:3in1-horses-my-riding-stables-3d-jumping-for-the-team-riding-star-3d-my-western-horse-3d"]}
 {"id":"3ds:3zdjxia57bsceyaw","title":"3zDjXIA57bSceyaw","platforms":["3ds"],"games":["3ds:3zdjxia57bsceyaw"]}
+{"id":"3ds:4-elements","title":"4 Elements","platforms":["3ds"],"games":["3ds:4-elements"]}
 {"id":"3ds:4krja4gx3jf5nhqf","title":"4krJA4Gx3jF5nhQf","platforms":["3ds"],"games":["3ds:4krja4gx3jf5nhqf"]}
 {"id":"3ds:4m8xme1wkgzwsltj","title":"4m8Xme1wKgzwslTJ","platforms":["3ds"],"games":["3ds:4m8xme1wkgzwsltj"]}
 {"id":"3ds:4n7uxjbcgnuq5fyy","title":"4n7UxjbCGnuq5FYy","platforms":["3ds"],"games":["3ds:4n7uxjbcgnuq5fyy"]}
@@ -88,6 +102,11 @@
 {"id":"3ds:6x1-unlimited","title":"6x1 UNLIMITED","platforms":["3ds"],"games":["3ds:6x1-unlimited"]}
 {"id":"3ds:7cs4ooufdbcc9su5","title":"7Cs4OOUfDbCC9su5","platforms":["3ds"],"games":["3ds:7cs4ooufdbcc9su5"]}
 {"id":"3ds:07e3ny6lawlwrqro","title":"07E3nY6lAwlwrQRo","platforms":["3ds"],"games":["3ds:07e3ny6lawlwrqro"]}
+{"id":"3ds:7th-dragon-iii-code-vfd","title":"7th Dragon III Code - VFD","platforms":["3ds"],"games":["3ds:7th-dragon-iii-code-vfd"]}
+{"id":"3ds:7th-dragon-iii-code-vfd-2","title":"7th Dragon III Code - VFD","platforms":["3ds"],"games":["3ds:7th-dragon-iii-code-vfd-2"]}
+{"id":"3ds:7th-dragon-iii-code-vfd-3","title":"7th Dragon III Code - VFD","platforms":["3ds"],"games":["3ds:7th-dragon-iii-code-vfd-3"]}
+{"id":"3ds:7th-dragon-iii-code-vfd-4","title":"7th Dragon III Code - VFD","platforms":["3ds"],"games":["3ds:7th-dragon-iii-code-vfd-4"]}
+{"id":"3ds:7th-dragon-iii-code-vfd-5","title":"7th Dragon III Code - VFD","platforms":["3ds"],"games":["3ds:7th-dragon-iii-code-vfd-5"]}
 {"id":"3ds:8mnovprfnvajjfcm","title":"8MNOVprfNVAJjfCM","platforms":["3ds"],"games":["3ds:8mnovprfnvajjfcm"]}
 {"id":"3ds:8usm86l8xgkjfk8z","title":"8UsM86l8xgkjFk8z","platforms":["3ds"],"games":["3ds:8usm86l8xgkjfk8z"]}
 {"id":"3ds:9jrzeowylc3og9a8","title":"9jRZEoWYLc3OG9a8","platforms":["3ds"],"games":["3ds:9jrzeowylc3og9a8"]}
@@ -101,180 +120,36 @@
 {"id":"3ds:50-classic-games-3d","title":"50 Classic Games 3D","platforms":["3ds"],"games":["3ds:50-classic-games-3d"]}
 {"id":"3ds:50-pinch-barrage","title":"50 Pinch Barrage!!","platforms":["3ds"],"games":["3ds:50-pinch-barrage"]}
 {"id":"3ds:78qqmzbybbwepzvg","title":"78QqMzbyBbwEpzVg","platforms":["3ds"],"games":["3ds:78qqmzbybbwepzvg"]}
+{"id":"3ds:100-pascal-sensei-kanpeki-paint-bombers","title":"100% Pascal Sensei - Kanpeki Paint Bombers","platforms":["3ds"],"games":["3ds:100-pascal-sensei-kanpeki-paint-bombers"]}
+{"id":"3ds:100-pascal-sensei-kanpeki-paint-bombers-2","title":"100% Pascal Sensei - Kanpeki Paint Bombers","platforms":["3ds"],"games":["3ds:100-pascal-sensei-kanpeki-paint-bombers-2"]}
 {"id":"3ds:101-dino-pets-3d","title":"101 Dino Pets 3D","platforms":["3ds"],"games":["3ds:101-dino-pets-3d"]}
+{"id":"3ds:101-penguin-pets-3d","title":"101 Penguin Pets 3D","platforms":["3ds"],"games":["3ds:101-penguin-pets-3d"]}
 {"id":"3ds:101-pony-pets-3d","title":"101 Pony Pets 3D","platforms":["3ds"],"games":["3ds:101-pony-pets-3d"]}
 {"id":"3ds:287gv3wzdxo1qrhl","title":"287gv3WZdxo1QRhl","platforms":["3ds"],"games":["3ds:287gv3wzdxo1qrhl"]}
 {"id":"3ds:1001-spikes","title":"1001 Spikes","platforms":["3ds"],"games":["3ds:1001-spikes"]}
 {"id":"3ds:1001-spikes-2","title":"1001 Spikes","platforms":["3ds"],"games":["3ds:1001-spikes-2"]}
+{"id":"3ds:2048","title":"2048","platforms":["3ds"],"games":["3ds:2048"]}
 {"id":"3ds:6180-the-moon","title":"6180 the moon","platforms":["3ds"],"games":["3ds:6180-the-moon"]}
 {"id":"32x:32x-m68000","title":"32X M68000","developers":["Sega"],"platforms":["32x"],"games":["32x:32x-m68000"]}
 {"id":"32x:32x-sample-program-pwm-sound-demo","title":"32X Sample Program - PWM Sound Demo","developers":["Sega"],"platforms":["32x"],"games":["32x:32x-sample-program-pwm-sound-demo"]}
 {"id":"32x:32x-sh-2-master","title":"32X SH-2 Master","developers":["Sega"],"platforms":["32x"],"games":["32x:32x-sh-2-master"]}
 {"id":"32x:32x-sh-2-slave","title":"32X SH-2 Slave","developers":["Sega"],"platforms":["32x"],"games":["32x:32x-sh-2-slave"]}
 {"id":"32x:240p-test-suite","title":"240p Test Suite","platforms":["32x"],"games":["32x:240p-test-suite"]}
-{"id":"Q55532","wikidata":"Q55532","title":"1942","date":"1984-12-01","developers":["Capcom"],"publishers":["Capcom","Elite Systems"],"genres":["shoot 'em up"],"series":["19XX"],"igdb":"1942","mobygames":"7949","retroachievements":"1515","wikidata_platforms":["Q172742","Q192851","Q23882","Q478829","Q48493","Q853547","Q99775"],"platforms":["c64","msx","nes"],"games":["c64:1942","msx:1942","nes:1942"]}
-{"id":"Q55535","wikidata":"Q55535","title":"1943: The Battle of Midway","title_ja":"1943 ミッドウェイ海戦","date":"1987-01-01","developers":["Capcom"],"publishers":["Capcom","U.S. Gold"],"genres":["shoot 'em up"],"series":["19XX"],"igdb":"1943-the-battle-of-midway","mobygames":"8560","retroachievements":"1516","wikidata_platforms":["Q100047","Q1057377","Q10683","Q172742","Q192851","Q23882","Q478829","Q627302","Q99775"],"platforms":["c64","nes"],"games":["c64:1943-the-battle-of-midway","c64:1943-the-battle-of-midway-2","nes:1943-the-battle-of-midway"]}
-{"id":"Q55536","wikidata":"Q55536","title":"10th Frame","date":"1986-01-01","developers":["Indie Built"],"publishers":["U.S. Gold"],"genres":["bowling video game","sports video game"],"igdb":"10th-frame","mobygames":"15116","wikidata_platforms":["Q170434","Q23882","Q478829","Q853547","Q99775"],"platforms":["c64"],"games":["c64:10th-frame","c64:10th-frame-2","c64:10th-frame-3"]}
-{"id":"Q55537","wikidata":"Q55537","title":"180","date":"1986-01-01","publishers":["M.A.D."],"genres":["darts video game"],"igdb":"180-darts","mobygames":"20417","wikidata_platforms":["Q23882","Q478829","Q853547","Q99775"],"platforms":["c64"],"games":["c64:180"]}
-{"id":"Q55538","wikidata":"Q55538","title":"007: Licence to Kill","date":"1989-04-20","publishers":["Domark Software"],"genres":["shoot 'em up"],"series":["James Bond"],"igdb":"james-bond-007-licence-to-kill","mobygames":"4586","wikidata_platforms":["Q100047","Q170434","Q23882","Q478829","Q627302","Q749976","Q853547","Q99775"],"platforms":["c64"],"games":["c64:007-licence-to-kill"]}
-{"id":"Q55555","wikidata":"Q55555","title":"19 Part One: Boot Camp","date":"1988-01-01","genres":["military education and training"],"igdb":"19-part-one-boot-camp","mobygames":"20618","wikidata_platforms":["Q23882","Q99775"],"platforms":["c64"],"games":["c64:19-part-one-boot-camp"]}
-{"id":"Q55561","wikidata":"Q55561","title":"3D Construction Kit","date":"1991-06-01","developers":["Incentive Software"],"publishers":["Incentive Software"],"genres":["3D computer graphics software","game creation system","graphics software"],"igdb":"3d-construction-kit","mobygames":"391","wikidata_platforms":["Q100047","Q1115919","Q170434","Q23882","Q41357","Q478829","Q627302","Q99775"],"platforms":["amiga","c64"],"games":["amiga:3d-construction-kit","c64:3d-construction-kit"]}
-{"id":"Q88226","wikidata":"Q88226","title":"4x4 Off-Road Racing","date":"1988-01-01","publishers":["Epyx"],"genres":["racing video game"],"igdb":"4x4-off-road-racing","mobygames":"545","wikidata_platforms":["Q100047","Q170434","Q23882","Q478829","Q853547","Q99775"],"platforms":["amiga","c64"],"games":["amiga:4x4-off-road-racing","c64:4x4-off-road-racing"]}
-{"id":"Q88240","wikidata":"Q88240","title":"720°","date":"1986-12-01","developers":["Atari Games","Tiertex Design Studios"],"publishers":["Atari Games","Mindscape","U.S. Gold"],"genres":["action game","skateboarding video game"],"igdb":"720-degrees","mobygames":"10257","wikidata_platforms":["Q172742","Q203992","Q23882","Q478829","Q74026278","Q99775"],"platforms":["c64","gbc","nes"],"games":["c64:720-degrees","c64:720-degrees-2","gbc:720-degrees","nes:720-degrees"]}
-{"id":"Q88604","wikidata":"Q88604","title":"3-D Tic-Tac-Toe","date":"1980-01-01","developers":["Atari"],"publishers":["Atari","Sears"],"genres":["strategy video game"],"igdb":"3-d-tic-tac-toe--1","mobygames":"13384","retroachievements":"13327","wikidata_platforms":["Q206261","Q249075"],"platforms":["atari-2600","atari-8bit"],"games":["atari-2600:3-d-tic-tac-toe","atari-8bit:3-d-tic-tac-toe"]}
-{"id":"Q161192","wikidata":"Q161192","title":"007 Legends","title_ja":"007 レジェンド","date":"2012-10-16","developers":["Eurocom"],"publishers":["Activision"],"genres":["first-person shooter"],"series":["James Bond"],"igdb":"007-legends","mobygames":"62371","wikidata_platforms":["Q10683","Q1406","Q48263","Q56942"],"platforms":["ps3","wii-u","xbox-360"],"games":["ps3:007-legends","wii-u:007-legends","xbox-360:007-legends"]}
-{"id":"Q168615","wikidata":"Q168615","title":"1080° Snowboarding","title_ja":"テン・エイティ スノーボーディング","date":"1998-02-28","developers":["Nintendo Entertainment Analysis & Development"],"publishers":["Nintendo"],"genres":["snowboarding video game"],"series":["1080°"],"igdb":"1080-snowboarding","mobygames":"8384","wikidata_platforms":["Q184839","Q56942"],"platforms":["n64"],"games":["n64:1080-snowboarding"]}
-{"id":"Q202810","wikidata":"Q202810","title":"1869","date":"1992-01-01","developers":["Max Design"],"publishers":["Max Design"],"genres":["strategy video game","trade simulation game"],"igdb":"1869","mobygames":"2068","wikidata_platforms":["Q100047","Q170434"],"platforms":["pc"],"games":["pc:pc-games-cd-rom-6-95"]}
-{"id":"Q217241","wikidata":"Q217241","title":"24: The Game","date":"2006-02-28","developers":["Guerrilla Cambridge"],"publishers":["Sony Interactive Entertainment"],"genres":["third-person shooter"],"series":["24"],"igdb":"24-the-game","mobygames":"22084","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:24-the-game","ps2:24-the-game-2"]}
-{"id":"Q229436","wikidata":"Q229436","title":"3D Dot Game Heroes","title_ja":"3Dドットゲームヒーローズ","date":"2009-11-05","developers":["Silicon Studio"],"publishers":["FromSoftware"],"genres":["action role-playing game","action-adventure game"],"igdb":"3d-dot-game-heroes","mobygames":"47052","wikidata_platforms":["Q10683"],"platforms":["ps3"],"games":["ps3:3d-dot-game-heroes"]}
-{"id":"Q229648","wikidata":"Q229648","title":"3 Skulls of the Toltecs","date":"1996-01-01","publishers":["WarnerMedia"],"genres":["point-and-click adventure"],"igdb":"3-skulls-of-the-toltecs","mobygames":"3286","wikidata_platforms":["Q1406","Q170434"],"platforms":["pc"],"games":["pc:3-skulls-of-the-toltecs"]}
-{"id":"Q257540","wikidata":"Q257540","title":"688 Attack Sub","date":"1989-01-01","developers":["John W. Ratcliff"],"publishers":["Electronic Arts"],"genres":["submarine simulator"],"igdb":"688-attack-sub","mobygames":"2099","wikidata_platforms":["Q100047","Q10676","Q170434","Q183505"],"platforms":["amiga","mega-drive","pc"],"games":["amiga:688-attack-sub","mega-drive:688-attack-sub","pc:688-attack-sub"]}
-{"id":"Q285827","wikidata":"Q285827","title":"4x4 EVO 2","date":"2001-10-30","developers":["Terminal Reality"],"publishers":["Aspyr","Gathering of Developers"],"genres":["racing video game"],"igdb":"4x4-evo-2","mobygames":"14526","wikidata_platforms":["Q10680","Q132020","Q13522376","Q1406","Q182172"],"platforms":["gamecube","pc","ps2","xbox"],"games":["gamecube:4x4-evo-2","pc:4x4-evo-2","ps2:4x4-evo-2","ps2:4x4-evo-2-2","xbox:4x4-evo-2"]}
-{"id":"Q576673","wikidata":"Q576673","title":"007 Racing","date":"2000-11-20","developers":["Eutechnyx"],"publishers":["Electronic Arts"],"genres":["racing video game"],"igdb":"007-racing","mobygames":"3531","retroachievements":"14683","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:007-racing"]}
-{"id":"Q586736","wikidata":"Q586736","title":"2010 FIFA World Cup South Africa","title_ja":"2010 FIFA ワールドカップ 南アフリカ大会","date":"2007-04-19","developers":["EA Vancouver"],"publishers":["EA Sports"],"genres":["association football video game"],"series":["FIFA World Cup"],"igdb":"2010-fifa-world-cup-south-africa","mobygames":"47085","wikidata_platforms":["Q10680","Q10683","Q170325","Q48263","Q48493","Q8079"],"platforms":["ps3","psp","wii","xbox-360"],"games":["ps3:2010-fifa-world-cup-south-africa","psp:2010-fifa-world-cup-south-africa","psp:2010-fifa-world-cup-south-africa-10","psp:2010-fifa-world-cup-south-africa-2","psp:2010-fifa-world-cup-south-africa-3","psp:2010-fifa-world-cup-south-africa-4","psp:2010-fifa-world-cup-south-africa-5","psp:2010-fifa-world-cup-south-africa-6","psp:2010-fifa-world-cup-south-africa-7","psp:2010-fifa-world-cup-south-africa-8","psp:2010-fifa-world-cup-south-africa-9","wii:2010-fifa-world-cup-south-africa","xbox-360:2010-fifa-world-cup-south-africa"]}
-{"id":"Q596340","wikidata":"Q596340","title":"1080° Avalanche","title_ja":"テン・エイティ シルバーストーム","date":"2003-11-28","developers":["Nintendo Software Technology"],"publishers":["Nintendo"],"genres":["racing video game","snowboarding video game"],"series":["1080°"],"igdb":"1080-avalanche","mobygames":"11232","wikidata_platforms":["Q182172"],"platforms":["gamecube"],"games":["gamecube:1080-avalanche"]}
-{"id":"Q615921","wikidata":"Q615921","title":"3D Lemmings","date":"1995-11-21","publishers":["SCE Studio Liverpool"],"genres":["puzzle video game"],"igdb":"lemmings-3d","mobygames":"2926","wikidata_platforms":["Q10677","Q1406","Q170434","Q200912"],"platforms":["pc","ps1","saturn"],"games":["pc:3d-lemmings","pc:lemmings-3d","ps1:3d-lemmings","saturn:3d-lemmings"]}
-{"id":"Q997548","wikidata":"Q997548","title":"12Riven: The Psi-Climinal of Integral","title_ja":"12RIVEN -the Ψcliminal of integral-","date":"2008-03-13","developers":["KID"],"publishers":["CyberFront"],"genres":["visual novel"],"series":["Infinity"],"igdb":"12riven-the-psi-climinal-of-integral","wikidata_platforms":["Q10680","Q1406","Q48493","Q94"],"platforms":["ps2"],"games":["ps2:12riven-the-psi-climinal-of-integral"]}
-{"id":"Q1045444","wikidata":"Q1045444","title":"428: Shibuya Scramble","title_ja":"428 〜封鎖された渋谷で〜","date":"2008-12-04","developers":["Chunsoft"],"publishers":["Sega"],"genres":["adventure video game","visual novel"],"igdb":"428-shibuya-scramble","mobygames":"53717","wikidata_platforms":["Q10683","Q1406","Q170325","Q48493","Q5014725","Q8079","Q94"],"platforms":["ps4"],"games":["ps4:428-shibuya-scramble","ps4:428-shibuya-scramble-2","ps4:428-shibuya-scramble-3"]}
 {"id":"Q1053093","wikidata":"Q1053093","title":"1941: Counter Attack","title_ja":"1941 Counter Attack","date":"1990-01-01","developers":["Capcom"],"publishers":["Capcom"],"genres":["arcade","shoot 'em up"],"series":["19XX"],"igdb":"1941-counter-attack","mobygames":"34268","wikidata_platforms":["Q1057377","Q192851","Q202375","Q667808"],"platforms":["supergrafx"],"games":["supergrafx:1941-counter-attack"]}
-{"id":"Q1070821","wikidata":"Q1070821","title":"007: Quantum of Solace","title_ja":"007 慰めの報酬","date":"2008-10-31","developers":["Treyarch"],"publishers":["Activision"],"genres":["first-person shooter","third-person shooter"],"series":["James Bond"],"igdb":"james-bond-007-quantum-of-solace--1","mobygames":"37461","wikidata_platforms":["Q10680","Q10683","Q1406","Q170323","Q48263","Q8079"],"platforms":["pc","ps2","ps3","wii","xbox-360"],"games":["pc:007-quantum-of-solace","ps2:007-quantum-of-solace","ps3:007-quantum-of-solace","wii:007-quantum-of-solace","xbox-360:007-quantum-of-solace"]}
-{"id":"Q1074108","wikidata":"Q1074108","title":"25 to Life","date":"2006-01-17","developers":["Avalanche Software"],"publishers":["Eidos Interactive"],"genres":["third-person shooter"],"igdb":"25-to-life","mobygames":"22727","wikidata_platforms":["Q10680","Q132020","Q1406"],"platforms":["ps2","xbox"],"games":["ps2:25-to-life","xbox:25-to-life"]}
-{"id":"Q1107793","wikidata":"Q1107793","title":"64 Hanafuda: Tenshi no Yakusoku","date":"1999-11-05","developers":["Altron"],"publishers":["Altron"],"genres":["puzzle video game"],"igdb":"64-hanafuda-tenshi-no-yakusoku","mobygames":"201201","wikidata_platforms":["Q184839"],"platforms":["n64"],"games":["n64:64-hanafuda-tenshi-no-yakusoku"]}
-{"id":"Q1138744","wikidata":"Q1138744","title":"2006 FIFA World Cup","title_ja":"2006 FIFA ワールドカップ ドイツ大会","date":"2006-04-24","developers":["EA Vancouver"],"publishers":["EA Sports"],"genres":["association football video game"],"series":["FIFA World Cup"],"igdb":"fifa-world-cup-germany-2006","mobygames":"22292","wikidata_platforms":["Q10680","Q132020","Q1406","Q170323","Q170325","Q182172","Q188642","Q48263"],"platforms":["gamecube","ps2","psp","xbox"],"games":["gamecube:fifa-world-cup-germany-2006","ps2:fifa-world-cup-germany-2006","psp:fifa-world-cup-germany-2006","psp:fifa-world-cup-germany-2006-2","xbox:fifa-world-cup-germany-2006"]}
-{"id":"Q1289512","wikidata":"Q1289512","title":"18 Wheeler: American Pro Trucker","title_ja":"エイティーン・ホイーラー","date":"2000-10-12","developers":["Sega AM2"],"publishers":["Acclaim Entertainment","Sega"],"genres":["racing video game"],"igdb":"18-wheeler-american-pro-trucker","mobygames":"4325","wikidata_platforms":["Q10680","Q182172","Q184198","Q192851"],"platforms":["dreamcast","gamecube","ps2"],"games":["dreamcast:18-wheeler-american-pro-trucker","dreamcast:18-wheeler-american-pro-trucker-2","dreamcast:18-wheeler-american-pro-trucker-3","gamecube:18-wheeler-american-pro-trucker","ps2:18-wheeler-american-pro-trucker"]}
-{"id":"Q1709153","wikidata":"Q1709153","title":"7 Sins","date":"2005-05-27","developers":["Monte Cristo"],"publishers":["Digital Jesters"],"genres":["life simulation game"],"igdb":"7-sins","mobygames":"19221","wikidata_platforms":["Q10680","Q1406"],"platforms":["ps2"],"games":["ps2:7-sins"]}
-{"id":"Q1987042","wikidata":"Q1987042","title":"3 Ninjas Kick Back","date":"1994-06-01","publishers":["Sony Imagesoft"],"genres":["beat 'em up"],"igdb":"3-ninjas-kick-back","mobygames":"8935","wikidata_platforms":["Q1047516","Q10676","Q183259"],"platforms":["mega-cd","mega-drive","snes"],"games":["mega-cd:3-ninjas-kick-back","mega-drive:3-ninjas-kick-back","snes:3-ninjas-kick-back"]}
-{"id":"Q2019330","wikidata":"Q2019330","title":"3Xtreme","date":"1999-04-21","developers":["989 Studios"],"publishers":["989 Studios"],"genres":["racing video game"],"series":["Xtreme"],"igdb":"3xtreme","mobygames":"47259","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:3xtreme"]}
-{"id":"Q2019386","wikidata":"Q2019386","title":"2Xtreme","date":"1996-10-31","developers":["989 Studios"],"publishers":["Sony Interactive Entertainment"],"genres":["racing video game"],"series":["Xtreme"],"igdb":"2xtreme","mobygames":"38160","wikidata_platforms":["Q10677","Q170325"],"platforms":["ps1","psp"],"games":["ps1:2xtreme","ps1:2xtreme-2","psp:2xtreme"]}
-{"id":"Q2081774","wikidata":"Q2081774","title":"2020 Super Baseball","title_ja":"2020年スーパーベースボール","date":"1993-03-12","developers":["SNK"],"publishers":["SNK"],"genres":["sports video game"],"igdb":"super-baseball-2020","mobygames":"17086","wikidata_platforms":["Q1054350","Q10676","Q183259","Q19610114","Q2703883"],"platforms":["mega-drive","neo-geo-cd","snes"],"games":["mega-drive:super-baseball-2020","neo-geo-cd:2020-super-baseball","snes:super-baseball-2020"]}
-{"id":"Q2266230","wikidata":"Q2266230","title":"64 de hakken!! Tamagotchi - Min'na de Tamagotchi World","title_ja":"64で発見!!たまごっち みんなでたまごっちワールド","date":"1997-12-19","developers":["Bandai"],"publishers":["Bandai"],"genres":["party video game"],"series":["Tamagotchi"],"igdb":"tamagotchi-64-minna-de-tamagotchi-world","mobygames":"246746","wikidata_platforms":["Q184839"],"platforms":["n64"],"games":["n64:64-de-hakken-tamagotchi-minna-de-tamagotchi-world"]}
-{"id":"Q2274510","wikidata":"Q2274510","title":"300: March to Glory","date":"2007-02-27","publishers":["Warner Bros. Games"],"genres":["hack and slash","historical video game"],"igdb":"300-march-to-glory","mobygames":"26853","wikidata_platforms":["Q170325"],"platforms":["psp"],"games":["psp:300-march-to-glory","psp:300-march-to-glory-2","psp:300-march-to-glory-3","psp:300-march-to-glory-4"]}
-{"id":"Q2308021","wikidata":"Q2308021","title":"50 Cent: Bulletproof","date":"2005-11-17","developers":["Genuine Games"],"publishers":["Sierra Entertainment"],"genres":["third-person shooter"],"igdb":"50-cent-bulletproof","mobygames":"20457","wikidata_platforms":["Q10680","Q132020","Q170325"],"platforms":["ps2","xbox"],"games":["ps2:50-cent-bulletproof","xbox:50-cent-bulletproof"]}
-{"id":"Q2322709","wikidata":"Q2322709","title":"2002 FIFA World Cup","title_ja":"2002 FIFA ワールドカップ","date":"2002-04-22","developers":["EA Vancouver"],"publishers":["EA Sports"],"genres":["association football video game"],"series":["FIFA World Cup"],"igdb":"2002-fifa-world-cup","mobygames":"6498","wikidata_platforms":["Q10677","Q10680","Q132020","Q1406","Q182172"],"platforms":["gamecube","ps1","ps2","xbox"],"games":["gamecube:2002-fifa-world-cup","ps1:2002-fifa-world-cup","ps2:2002-fifa-world-cup","xbox:2002-fifa-world-cup"]}
-{"id":"Q2382341","wikidata":"Q2382341","title":"3×3 Eyes: Kyūsei Kōshu","title_ja":"３×３ＥＹＥＳ ～吸精公主～","date":"1995-08-11","genres":["action-adventure game"],"wikidata_platforms":["Q10677","Q1406","Q200912"],"platforms":["ps1","saturn"],"games":["ps1:3x3-eyes-kyuusei-koushu","saturn:3x3-eyes-kyuusei-koushu-s"]}
-{"id":"Q2413273","wikidata":"Q2413273","title":"4D Sports Boxing","date":"1991-06-15","developers":["Distinctive Software"],"publishers":["Electronic Arts","Mindscape"],"genres":["boxing video game","sports video game"],"series":["4D Sports series"],"igdb":"4-d-boxing","mobygames":"162","wikidata_platforms":["Q100047","Q13522376","Q170434","Q627302","Q923987"],"platforms":["amiga"],"games":["amiga:4d-sports-boxing"]}
-{"id":"Q2419518","wikidata":"Q2419518","title":"221B Baker Street","date":"1987-01-01","developers":["Datasoft"],"publishers":["Datasoft"],"genres":["puzzle video game"],"igdb":"221b-baker-street","mobygames":"5838","wikidata_platforms":["Q170434","Q99775"],"platforms":["c64"],"games":["c64:221b-baker-street"]}
-{"id":"Q2506605","wikidata":"Q2506605","title":"187 Ride or Die","date":"2005-08-23","developers":["Ubisoft"],"publishers":["Ubisoft"],"genres":["racing video game"],"igdb":"187-ride-or-die","mobygames":"24079","wikidata_platforms":["Q10680","Q132020"],"platforms":["ps2","xbox"],"games":["ps2:187-ride-or-die","xbox:187-ride-or-die"]}
-{"id":"Q2559001","wikidata":"Q2559001","title":"50 Cent: Blood on the Sand","date":"2009-02-20","developers":["Swordfish Studios"],"publishers":["THQ"],"genres":["third-person shooter"],"igdb":"50-cent-blood-on-the-sand","mobygames":"40480","wikidata_platforms":["Q10683","Q48263"],"platforms":["ps3","xbox-360"],"games":["ps3:50-cent-blood-on-the-sand","xbox-360:50-cent-blood-on-the-sand"]}
-{"id":"Q2669580","wikidata":"Q2669580","title":"10-Yard Fight","title_ja":"10ヤードファイト","date":"1983-01-01","developers":["Irem"],"publishers":["Taito"],"genres":["American football video game"],"igdb":"10-yard-fight","mobygames":"48760","wikidata_platforms":["Q10677","Q172742","Q192851","Q19610114","Q200912","Q5014725","Q853547"],"platforms":["msx","nes"],"games":["msx:10-yard-fight","nes:10-yard-fight"]}
-{"id":"Q2679211","wikidata":"Q2679211","title":"8 Eyes","title_ja":"エイト・アイズ","date":"1988-09-27","developers":["Thinking Rabbit"],"publishers":["SETA Corporation"],"genres":["action game","action-adventure game","adventure video game","platform game","post-apocalyptic video game"],"igdb":"8-eyes","mobygames":"10041","retroachievements":"1512","wikidata_platforms":["Q1406","Q172742"],"platforms":["nes"],"games":["nes:8-eyes"]}
-{"id":"Q2699066","wikidata":"Q2699066","title":"40 Winks","date":"1999-11-14","developers":["Eurocom"],"publishers":["Atari, Inc."],"genres":["platform game","survival horror"],"igdb":"40-winks","mobygames":"10240","wikidata_platforms":["Q10677","Q1406","Q170325","Q184839"],"platforms":["n64","ps1","psp"],"games":["n64:40-winks","ps1:40-winks","ps1:40-winks-2","ps1:40-winks-3","ps1:40-winks-4","psp:40-winks"]}
-{"id":"Q2748656","wikidata":"Q2748656","title":"1942: Joint Strike","title_ja":"1942: Joint Strike","date":"2008-07-23","developers":["Backbone Entertainment"],"publishers":["Capcom"],"genres":["shoot 'em up"],"series":["19XX"],"igdb":"1942-joint-strike","mobygames":"45762","wikidata_platforms":["Q170325","Q48263"],"platforms":["xbox-360"],"games":["xbox-360:1942-joint-strike"]}
-{"id":"Q2779691","wikidata":"Q2779691","title":"64 Trump Collection: Alice no Waku Waku Trump World","date":"1998-08-07","developers":["Bottom Up"],"publishers":["Bottom Up"],"genres":["puzzle video game"],"igdb":"64-trump-collection-alice-no-waku-waku-trump-world","mobygames":"201202","wikidata_platforms":["Q184839"],"platforms":["n64"],"games":["n64:64-trump-collection-alice-no-wakuwaku-trump-world"]}
-{"id":"Q2804837","wikidata":"Q2804837","title":"'98 Kōshien","date":"1998-06-18","igdb":"98-year-koushien","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:98-koushien","ps1:98-koushien-koukou-yakyuu-simulation"]}
-{"id":"Q2806610","wikidata":"Q2806610","title":"100% Star","date":"2001-01-01","mobygames":"5530","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:popstar-maker"]}
-{"id":"Q2808850","wikidata":"Q2808850","title":"16t","date":"1991-01-01","publishers":["Sega"],"genres":["action game","platform game"],"igdb":"16t","mobygames":"44491","wikidata_platforms":["Q10676"],"platforms":["mega-drive"],"games":["mega-drive:16t"]}
-{"id":"Q2811781","wikidata":"Q2811781","title":"1942: The Pacific Air War","date":"1994-01-01","developers":["MicroProse"],"publishers":["MicroProse"],"genres":["flight simulation video game"],"igdb":"1942-the-pacific-air-war","mobygames":"1170","wikidata_platforms":["Q1406","Q14116","Q388","Q47604"],"platforms":["pc"],"games":["pc:1942-the-pacific-air-war"]}
-{"id":"Q2811807","wikidata":"Q2811807","title":"1943 Kai: Midway Kaisen","title_ja":"1943改","date":"1988-01-01","developers":["Capcom"],"publishers":["Capcom"],"genres":["shoot 'em up"],"series":["19XX"],"igdb":"1943-kai-midway-kaisen","mobygames":"33468","wikidata_platforms":["Q1057377","Q10677","Q10680","Q170325"],"platforms":["pc-engine"],"games":["pc-engine:1943-kai"]}
-{"id":"Q2811822","wikidata":"Q2811822","title":"1944: Across the Rhine","date":"1995-01-01","developers":["MicroProse"],"genres":["simulation video game","strategy video game","vehicular combat game"],"igdb":"across-the-rhine","mobygames":"700","wikidata_platforms":["Q13522376","Q1406","Q14116","Q170434","Q388"],"platforms":["pc"],"games":["pc:1944-across-the-rhine","pc:across-the-rhine"]}
-{"id":"Q2813524","wikidata":"Q2813524","title":"1 vs. 100","date":"2009-11-19","developers":["Xbox Game Studios"],"publishers":["Xbox Game Studios"],"genres":["game show"],"igdb":"1-vs-100","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:1-vs-100","xbox-360:1-vs-100-2","xbox-360:1-vs-100-3","xbox-360:1-vs-100-4","xbox-360:1-vs-100-5"]}
-{"id":"Q2816338","wikidata":"Q2816338","title":"360: Three Sixty","date":"1999-07-01","developers":["Cryo Interactive"],"publishers":["Cryo Interactive"],"genres":["racing video game"],"igdb":"360-three-sixty","mobygames":"138373","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:360-three-sixty"]}
-{"id":"Q2816477","wikidata":"Q2816477","title":"3D Baseball","title_ja":"3Dベースボール 〜ザ･メジャー","date":"1996-10-31","developers":["Crystal Dynamics"],"publishers":["Crystal Dynamics"],"genres":["baseball video game"],"igdb":"3d-baseball","mobygames":"38220","wikidata_platforms":["Q10677","Q200912"],"platforms":["ps1","saturn"],"games":["ps1:3d-baseball","saturn:3d-baseball"]}
+{"id":"Q2081774","wikidata":"Q2081774","title":"2020 Super Baseball","title_ja":"2020年スーパーベースボール","date":"1993-03-12","developers":["SNK"],"publishers":["SNK"],"genres":["sports video game"],"igdb":"super-baseball-2020","mobygames":"17086","wikidata_platforms":["Q1054350","Q10676","Q183259","Q19610114","Q2703883"],"platforms":["neo-geo-cd"],"games":["neo-geo-cd:2020-super-baseball"]}
 {"id":"Q2816481","wikidata":"Q2816481","title":"3D Tetris","title_ja":"3-Dテトリス","date":"1996-03-22","developers":["D Wonderland Inc."],"publishers":["Nintendo"],"genres":["puzzle video game"],"igdb":"3-d-tetris","mobygames":"15238","wikidata_platforms":["Q164651"],"platforms":["virtual-boy"],"games":["virtual-boy:3-d-tetris"]}
-{"id":"Q2816665","wikidata":"Q2816665","title":"4-4-2 Soccer","date":"1997-01-01","genres":["association football video game"],"igdb":"4-4-2-soccer","wikidata_platforms":["Q10677","Q170434"],"platforms":["ps1"],"games":["ps1:4-4-2-soccer"]}
-{"id":"Q2816955","wikidata":"Q2816955","title":"4 Wheel Thunder","date":"2000-05-04","developers":["Kalisto Entertainment"],"publishers":["Midway Games"],"genres":["racing video game"],"series":["Thunder"],"igdb":"4-wheel-thunder","mobygames":"4524","wikidata_platforms":["Q184198"],"platforms":["dreamcast"],"games":["dreamcast:4-wheel-thunder","dreamcast:4-wheel-thunder-2","dreamcast:4-wheel-thunder-3","dreamcast:4-wheel-thunder-4","dreamcast:4-wheel-thunder-5"]}
-{"id":"Q2817092","wikidata":"Q2817092","title":"4x4 Evo","date":"2000-10-29","developers":["Terminal Reality"],"publishers":["Gathering of Developers"],"genres":["racing video game"],"igdb":"4x4-evo","mobygames":"4715","wikidata_platforms":["Q10680","Q13522376","Q1406","Q184198","Q43627"],"platforms":["dreamcast","macintosh","ps2"],"games":["dreamcast:4x4-evo","dreamcast:4x4-evolution","macintosh:4x4-evo","ps2:4x4-evo"]}
-{"id":"Q2817141","wikidata":"Q2817141","title":"500cc Grand Prix","date":"1986-01-01","developers":["Microids"],"publishers":["Microids"],"genres":["racing video game"],"igdb":"grand-prix-500-cc","mobygames":"18792","wikidata_platforms":["Q478829","Q627302","Q99775"],"platforms":["atari-st"],"games":["atari-st:500cc-grand-prix"]}
-{"id":"Q2818204","wikidata":"Q2818204","title":"70's Robot Anime Geppy-X","title_ja":"70年代風ロボットアニメ ゲッP-X","date":"1999-01-01","genres":["shoot 'em up"],"igdb":"70-s-robot-anime-geppy-x","mobygames":"107792","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:70-s-robot-anime-geppy-x"]}
-{"id":"Q2818562","wikidata":"Q2818562","title":"8Ball Allstars","date":"2008-09-26","developers":["Oxygen Games"],"publishers":["Oxygen Games"],"genres":["sports video game"],"igdb":"8ballallstars","wikidata_platforms":["Q170323"],"platforms":["nds"],"games":["nds:8ballallstars"]}
-{"id":"Q3459764","wikidata":"Q3459764","title":"7 Colors","date":"1991-01-01","developers":["Gamos"],"publishers":["Infogrames"],"genres":["puzzle video game"],"igdb":"7-colors","mobygames":"11468","wikidata_platforms":["Q100047","Q170434","Q183505"],"platforms":["amiga"],"games":["amiga:7-colors"]}
-{"id":"Q3544020","wikidata":"Q3544020","title":"7 Blades","title_ja":"7BLADES","date":"2000-12-21","developers":["Konami"],"publishers":["Konami"],"genres":["action-adventure game"],"igdb":"7-blades","mobygames":"59865","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:7-blades"]}
-{"id":"Q3600127","wikidata":"Q3600127","title":"90 Minutes European Prime Goal","date":"1995-01-01","genres":["association football video game"],"igdb":"90-minutes-european-prime-goal","mobygames":"55924","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:90-minutes-european-prime-goal"]}
-{"id":"Q4030289","wikidata":"Q4030289","title":"2400 A.D.","date":"1987-01-01","developers":["Origin Systems"],"publishers":["Origin Systems"],"genres":["adventure video game","post-apocalyptic video game"],"igdb":"2400-a-d","mobygames":"1001","wikidata_platforms":["Q170434"],"platforms":["pc"],"games":["pc:2400-ad"]}
-{"id":"Q4415665","wikidata":"Q4415665","title":"4th Super Robot Wars","title_ja":"第4次スーパーロボット大戦","date":"1995-03-17","developers":["Banpresto"],"publishers":["Banpresto"],"genres":["mecha video game","tactical role-playing game"],"series":["Super Robot Wars"],"igdb":"dai-4-ji-super-robot-taisen","wikidata_platforms":["Q183259"],"platforms":["snes"],"games":["snes:dai-4-ji-super-robot-taisen"]}
-{"id":"Q4545875","wikidata":"Q4545875","title":"10,000 Bullets","date":"2005-02-24","developers":["Yoshitaka Murayama"],"publishers":["Taito"],"genres":["action game","third-person shooter"],"igdb":"10000-bullets","mobygames":"61899","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:10-000-bullets"]}
 {"id":"Q4546071","wikidata":"Q4546071","title":"1001 Crystal Mazes Collection","date":"2010-05-03","developers":["Teyon"],"publishers":["Teyon"],"genres":["puzzle video game"],"igdb":"1001-crystal-mazes-collection","mobygames":"86815","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:1001-crystal-mazes-collection","dsi:1001-crystal-mazes-collection-2"]}
-{"id":"Q4546251","wikidata":"Q4546251","title":"101-in-1 Party Megamix","date":"2009-10-27","developers":["Nordcurrent"],"publishers":["Atlus"],"genres":["party video game"],"igdb":"101-in-1-party-megamix","mobygames":"90559","wikidata_platforms":["Q8079"],"platforms":["wii"],"games":["wii:101-in-1-party-megamix"]}
-{"id":"Q4546254","wikidata":"Q4546254","title":"101-in-1 Sports Party Megamix","title_ja":"どんだけスポーツ101","date":"2010-11-19","developers":["Nordcurrent"],"publishers":["Atlus","STARFISH-SD"],"genres":["sports video game"],"igdb":"101-in-1-sports-party-megamix","wikidata_platforms":["Q170323","Q8079"],"platforms":["wii"],"games":["wii:101-in-1-sports-party-megamix"]}
 {"id":"Q4546311","wikidata":"Q4546311","title":"101 MiniGolf World","date":"2010-03-15","developers":["Teyon"],"publishers":["Teyon"],"genres":["sports video game"],"igdb":"101-minigolf-world","mobygames":"86819","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:101-minigolf-world","dsi:101-minigolf-world-2"]}
 {"id":"Q4546324","wikidata":"Q4546324","title":"101 Shark Pets","date":"2010-07-05","developers":["Teyon"],"genres":["virtual pet video game"],"igdb":"101-shark-pets","mobygames":"86822","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:101-shark-pets","dsi:101-shark-pets-2"]}
-{"id":"Q4546897","wikidata":"Q4546897","title":"10 Pin Bowling","date":"1999-01-01","genres":["bowling video game"],"igdb":"10-pin-bowling","mobygames":"52942","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:10-pin-bowling"]}
-{"id":"Q4554313","wikidata":"Q4554313","title":"1830: Railroads & Robber Barons","date":"1995-01-01","developers":["Simtex"],"publishers":["Avalon Hill"],"genres":["board video game","business simulation game"],"igdb":"1830-railroads-and-robber-barons","mobygames":"2600","wikidata_platforms":["Q170434"],"platforms":["pc"],"games":["pc:1830-railroads-robber-barons"]}
-{"id":"Q4594431","wikidata":"Q4594431","title":"1999: Hore, Mita koto ka! Seikimatsu","title_ja":"1999 〜ほれ、みたことか!世紀末〜","date":"1992-09-18","developers":["Coconuts Japan"],"publishers":["Coconuts Japan"],"genres":["board video game","turn-based strategy video game"],"igdb":"1999-hore-mita-koto-ka-seikimatsu","mobygames":"26269","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:1999-hore-mitakotoka-seikimatsu"]}
-{"id":"Q4636278","wikidata":"Q4636278","title":"3D Construction Kit II","date":"1992-11-10","developers":["Incentive Software"],"publishers":["Domark Software"],"wikidata_platforms":["Q100047","Q170434","Q627302"],"platforms":["amiga"],"games":["amiga:3d-construction-kit-2"]}
 {"id":"Q4636281","wikidata":"Q4636281","title":"3D Crazy Coaster","date":"1983-01-01","publishers":["Milton Bradley Company"],"genres":["vehicle simulation game"],"igdb":"3d-crazy-coaster","wikidata_platforms":["Q767631"],"platforms":["vectrex"],"games":["vectrex:3d-crazy-coaster"]}
-{"id":"Q4636312","wikidata":"Q4636312","title":"3D Ultra Minigolf Adventures","date":"2007-04-18","developers":["Wanako Studios"],"publishers":["Sierra Entertainment"],"genres":["miniature golf video game"],"series":["3D Ultra Minigolf Adventures"],"igdb":"3d-ultra-minigolf-adventures","mobygames":"27662","wikidata_platforms":["Q1406","Q48263"],"platforms":["xbox-360"],"games":["xbox-360:3d-ultra-minigolf-adventures"]}
-{"id":"Q4636575","wikidata":"Q4636575","title":"3 on 3 NHL Arcade","date":"2009-02-11","developers":["EA Vancouver"],"publishers":["EA Sports"],"genres":["ice hockey video game"],"series":["NHL"],"igdb":"3-on-3-nhl-arcade","mobygames":"46225","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:3-on-3-nhl-arcade"]}
-{"id":"Q4636978","wikidata":"Q4636978","title":"3rd Super Robot Wars","title_ja":"第3次スーパーロボット大戦","date":"1993-07-23","developers":["Banpresto"],"publishers":["Banpresto"],"genres":["science fiction video game","tactical role-playing game"],"igdb":"dai-3-ji-super-robot-taisen","mobygames":"61240","wikidata_platforms":["Q10677","Q183259"],"platforms":["snes"],"games":["snes:dai-3-ji-super-robot-taisen"]}
-{"id":"Q4639069","wikidata":"Q4639069","title":"4 Nin Uchi Mahjong","title_ja":"ジャン狂","date":"1984-11-02","developers":["Hudson Soft"],"publishers":["Nintendo"],"genres":["strategy video game"],"igdb":"4-nin-uchi-mahjong","mobygames":"8309","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:4-nin-uchi-mahjong"]}
-{"id":"Q4639154","wikidata":"Q4639154","title":"4th & Inches","date":"1987-01-01","developers":["Accolade"],"publishers":["Ziggurat Interactive"],"genres":["American football video game"],"igdb":"4th-and-inches","mobygames":"7969","wikidata_platforms":["Q1282269","Q13522376","Q1406","Q170434","Q99775"],"platforms":["c64","pc"],"games":["c64:4th-inches","c64:4th-inches-2","c64:4th-inches-3","c64:4th-inches-4","pc:4th-inches","pc:4th-inches-2"]}
-{"id":"Q4641309","wikidata":"Q4641309","title":"5th Gear","date":"1988-01-01","publishers":["Hewson Consultants"],"genres":["vehicular combat game"],"igdb":"5th-gear","mobygames":"8418","wikidata_platforms":["Q100047","Q627302","Q99775"],"platforms":["amiga","atari-st"],"games":["amiga:5th-gear","atari-st:5th-gear"]}
-{"id":"Q11185061","wikidata":"Q11185061","title":"100 Manyen Quiz Hunter","title_ja":"100万円クイズハンター","date":"1996-01-01","wikidata_platforms":["Q10677","Q1406"],"platforms":["ps1"],"games":["ps1:100-man-yen-quiz-hunter"]}
-{"id":"Q11185083","wikidata":"Q11185083","title":"10101: \"Will\" The Starship","title_ja":"10101〜“WILL”The Starship〜","date":"1997-01-01","genres":["action game"],"igdb":"10101-will-the-starship","mobygames":"252287","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:10101-will-the-starship"]}
-{"id":"Q11186312","wikidata":"Q11186312","title":"1 on 1","title_ja":"1on1","date":"1998-01-01","series":["Simple 1500"],"igdb":"1-on-1","mobygames":"42536","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:1-on-1","ps1:1-on-1-2","ps1:simple-1500-series-vol-30-the-basket-1-on-1-plus"]}
-{"id":"Q11187220","wikidata":"Q11187220","title":"21-Two One-","title_ja":"21-Two One-","date":"2001-01-01","genres":["eroge","visual novel"],"igdb":"21-two-one","mobygames":"80169","wikidata_platforms":["Q1406","Q184198"],"platforms":["dreamcast"],"games":["dreamcast:21-two-one"]}
-{"id":"Q11187730","wikidata":"Q11187730","title":"3 nen B gumi Kinpachi Sensei: Densetsu no Kyoudan ni Tate!","title_ja":"3年B組金八先生 伝説の教壇に立て!","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate","ps2:3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban"]}
-{"id":"Q11188162","wikidata":"Q11188162","title":"6 Inch My Darling","title_ja":"6インチまいだーりん","date":"1998-12-23","developers":["KID"],"publishers":["KID"],"genres":["eroge","visual novel"],"mobygames":"70946","wikidata_platforms":["Q1406","Q200912"],"platforms":["saturn"],"games":["saturn:6-inch-my-darling"]}
-{"id":"Q11749207","wikidata":"Q11749207","title":"7 Wonders of the Ancient World","date":"2007-02-02","developers":["Hot Lava Games"],"publishers":["MumboJumbo"],"genres":["puzzle video game"],"igdb":"7-wonders-of-the-ancient-world-93a9164c-906f-4727-948a-14dade2fbfa2","mobygames":"32004","wikidata_platforms":["Q10680","Q1406","Q170323","Q170325"],"platforms":["ps2","psp"],"games":["ps2:7-wonders-of-the-ancient-world","psp:7-wonders-of-the-ancient-world","psp:7-wonders-of-the-ancient-world-2","psp:7-wonders-of-the-ancient-world-3","psp:7-wonders-of-the-ancient-world-4"]}
-{"id":"Q14523583","wikidata":"Q14523583","title":"2 Fast 4 Gnomz","title_ja":"ゲキヤバランナー","date":"2012-01-01","developers":["QubicGames"],"publishers":["QubicGames"],"igdb":"2-fast-4-gnomz","mobygames":"85108","wikidata_platforms":["Q203597","Q8079"],"platforms":["3ds"],"games":["3ds:2-fast-4-gnomz"]}
-{"id":"Q14753828","wikidata":"Q14753828","title":"7 Days to Die","title_ja":"7 Days to Die","date":"2013-12-13","developers":["The Fun Pimps"],"publishers":["The Fun Pimps"],"genres":["post-apocalyptic video game","survival horror"],"igdb":"7-days-to-die","mobygames":"89048","wikidata_platforms":["Q13361286","Q1406","Q14116","Q388","Q5014725"],"platforms":["ps4","xbox-one"],"games":["ps4:7-days-to-die","xbox-one:7-days-to-die"]}
-{"id":"Q15621213","wikidata":"Q15621213","title":"2014 FIFA World Cup Brazil","title_ja":"2014 FIFA ワールドカップ ブラジル大会","date":"2014-04-15","developers":["EA Vancouver"],"publishers":["EA Sports"],"genres":["association football video game"],"series":["FIFA World Cup"],"igdb":"2014-fifa-world-cup-brazil","mobygames":"66180","wikidata_platforms":["Q10683","Q48263"],"platforms":["ps3","xbox-360"],"games":["ps3:2014-fifa-world-cup-brazil","xbox-360:2014-fifa-world-cup-brazil","xbox-360:2014-fifa-world-cup-brazil-2"]}
-{"id":"Q15665645","wikidata":"Q15665645","title":"140","date":"2013-01-01","developers":["Carlsen Games","Jeppe Carlsen"],"publishers":["Double Fine","Jeppe Carlsen"],"genres":["platform game","rhythm platformer"],"igdb":"140","mobygames":"66660","wikidata_platforms":["Q1406","Q14116","Q19610114","Q388","Q5014725","Q56942"],"platforms":["wii-u"],"games":["wii-u:140"]}
-{"id":"Q15967616","wikidata":"Q15967616","title":"2048","date":"2014-03-09","developers":["Gabriele Cirulli"],"genres":["puzzle video game"],"igdb":"2048","mobygames":"65080","wikidata_platforms":["Q1406","Q203597","Q270285","Q388","Q48493","Q48774201","Q6368","Q94"],"platforms":["3ds"],"games":["3ds:2048"]}
-{"id":"Q16148505","wikidata":"Q16148505","title":"0D Beat Drop","date":"2009-01-01","publishers":["Aksys Games","Arc System Works"],"genres":["puzzle video game"],"igdb":"0d-beat-drop","mobygames":"47337","wikidata_platforms":["Q48263"],"platforms":["xbox-360"],"games":["xbox-360:0-d-beat-drop"]}
 {"id":"Q16267405","wikidata":"Q16267405","title":"100 Rogues","date":"2010-05-04","genres":["roguelike"],"igdb":"100-rogues","wikidata_platforms":["Q1391641","Q1406","Q388","Q48493"],"platforms":["ouya"],"games":["ouya:100-rogues"]}
-{"id":"Q16267865","wikidata":"Q16267865","title":"2064: Read Only Memories","title_ja":"2064: Read Only Memories","date":"2015-10-06","developers":["MidBoss"],"publishers":["MidBoss"],"genres":["LGBT-themed video game","adventure video game","cyberpunk video game","video game with LGBT character"],"igdb":"2064-read-only-memories","mobygames":"82321","wikidata_platforms":["Q13361286","Q1406","Q14116","Q188808","Q19610114","Q388","Q48493","Q5014725","Q94"],"platforms":["ps4"],"games":["ps4:2064-read-only-memories","ps4:2064-read-only-memories-2"]}
-{"id":"Q20982904","wikidata":"Q20982904","title":"13 Sentinels: Aegis Rim","title_ja":"十三機兵防衛圏","date":"2019-11-28","developers":["Vanillaware"],"publishers":["Atlus","Sega"],"genres":["science fiction video game"],"igdb":"13-sentinels-aegis-rim","mobygames":"150382","wikidata_platforms":["Q19610114","Q5014725"],"platforms":["ps4"],"games":["ps4:13-sentinels-aegis-rim"]}
-{"id":"Q22131559","wikidata":"Q22131559","title":"7th Dragon III: Code VFD","title_ja":"セブンスドラゴンIII code:VFD","date":"2015-10-15","developers":["Sega"],"publishers":["Sega"],"genres":["role-playing video game"],"series":["7th Dragon"],"igdb":"7th-dragon-iii-code-vfd","mobygames":"85326","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:7th-dragon-iii-code-vfd","3ds:7th-dragon-iii-code-vfd-2","3ds:7th-dragon-iii-code-vfd-3","3ds:7th-dragon-iii-code-vfd-4","3ds:7th-dragon-iii-code-vfd-5"]}
-{"id":"Q22976523","wikidata":"Q22976523","title":"'99 Kōshien","date":"1999-01-01","igdb":"99-koushien","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:99-koushien","ps1:99-koushien-2"]}
-{"id":"Q24204188","wikidata":"Q24204188","title":"8-Bit Armies","date":"2016-04-22","developers":["Petroglyph Games"],"publishers":["Petroglyph Games"],"genres":["real-time strategy"],"series":["8-Bit Armies series"],"igdb":"8-bit-armies","mobygames":"79108","wikidata_platforms":["Q13361286","Q1406","Q5014725"],"platforms":["ps4","xbox-one"],"games":["ps4:8-bit-armies","xbox-one:8-bit-armies"]}
-{"id":"Q26426594","wikidata":"Q26426594","title":"3D World Boxing","date":"1992-01-01","genres":["boxing video game"],"igdb":"3d-world-boxing","mobygames":"9595","wikidata_platforms":["Q100047","Q170434","Q99775"],"platforms":["amiga"],"games":["amiga:3d-world-boxing"]}
-{"id":"Q26963268","wikidata":"Q26963268","title":"8-Bit Hordes","date":"2016-08-12","developers":["Petroglyph Games"],"publishers":["Petroglyph Games"],"genres":["real-time strategy"],"series":["8-Bit Armies series"],"igdb":"8-bit-hordes","mobygames":"80186","wikidata_platforms":["Q13361286","Q1406","Q5014725"],"platforms":["ps4"],"games":["ps4:8-bit-hordes"]}
-{"id":"Q26963320","wikidata":"Q26963320","title":"3Souls","igdb":"3souls","mobygames":"87720","wikidata_platforms":["Q56942"],"platforms":["wii-u"],"games":["wii-u:3-souls"]}
-{"id":"Q28136682","wikidata":"Q28136682","title":"007: The World Is Not Enough","date":"2001-01-01","genres":["first-person shooter"],"igdb":"james-bond-007-the-world-is-not-enough--2","mobygames":"45707","retroachievements":"15616","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:007-the-world-is-not-enough"]}
-{"id":"Q28841925","wikidata":"Q28841925","title":"2Dark","date":"2017-03-10","publishers":["Nacon"],"genres":["adventure video game","stealth game"],"igdb":"2dark","mobygames":"85178","wikidata_platforms":["Q13361286","Q1406","Q5014725"],"platforms":["ps4","xbox-one"],"games":["ps4:2dark","xbox-one:2dark"]}
-{"id":"Q29840242","wikidata":"Q29840242","title":"3-D Ultra Pinball: Creep Night","date":"1996-01-01","developers":["Dynamix"],"genres":["pinball video game"],"series":["3-D Ultra Pinball"],"igdb":"3-d-ultra-pinball-creep-night","mobygames":"1506","wikidata_platforms":["Q1406","Q75687"],"platforms":["macintosh"],"games":["macintosh:3-d-ultra-pinball-creep-night"]}
-{"id":"Q30892982","wikidata":"Q30892982","title":"1985: The Day After","genres":["action game"],"igdb":"1985-the-day-after","mobygames":"19124","wikidata_platforms":["Q23882","Q99775"],"platforms":["c64"],"games":["c64:1985-the-day-after"]}
-{"id":"Q30894138","wikidata":"Q30894138","title":"500cc Motomanager","date":"1991-01-01","genres":["racing video game"],"mobygames":"33549","wikidata_platforms":["Q100047","Q99775"],"platforms":["amiga"],"games":["amiga:500-c-c-motomanager"]}
-{"id":"Q36690866","wikidata":"Q36690866","title":"99Vidas","date":"2016-01-01","developers":["QUByte Interactive"],"publishers":["QUByte Interactive"],"genres":["beat 'em up"],"igdb":"99vidas","mobygames":"87490","wikidata_platforms":["Q10683","Q13361286","Q1406","Q14116","Q188808","Q388","Q5014725"],"platforms":["ps4"],"games":["ps4:99vidas"]}
-{"id":"Q42266754","wikidata":"Q42266754","title":"10 Second Ninja X","date":"2016-07-19","developers":["Four Circle Interactive"],"publishers":["Curve Games"],"genres":["action game","platform game","puzzle video game"],"series":["10 Second Ninja"],"igdb":"10-second-ninja-x","mobygames":"79860","wikidata_platforms":["Q13361286","Q1406","Q14116","Q188808","Q19610114","Q5014725"],"platforms":["ps4"],"games":["ps4:10-second-ninja-x"]}
-{"id":"Q43541328","wikidata":"Q43541328","title":"6180 The Moon","date":"2014-09-19","publishers":["Turtle Cream"],"genres":["action game"],"igdb":"6180-the-moon","mobygames":"69721","wikidata_platforms":["Q1406","Q14116","Q17679679","Q19610114","Q388","Q56942"],"platforms":["wii-u"],"games":["wii-u:6180-the-moon"]}
-{"id":"Q54254355","wikidata":"Q54254355","title":"3D Dinosaur Adventure","date":"1993-12-20","developers":["JumpStart Games"],"publishers":["JumpStart Games"],"genres":["educational video game"],"igdb":"3-d-dinosaur-adventure","mobygames":"44857","wikidata_platforms":["Q13522376","Q1406","Q14116","Q170434"],"platforms":["pc"],"games":["pc:3-d-dinosaur-adventure"]}
-{"id":"Q55317538","wikidata":"Q55317538","title":"1552 Tenka Tairan","title_ja":"1552天下大乱","date":"1993-07-16","genres":["real-time tactics"],"mobygames":"48685","wikidata_platforms":["Q1057377"],"platforms":["pc-engine-cd"],"games":["pc-engine-cd:1552-tenka-tairan"]}
-{"id":"Q55317539","wikidata":"Q55317539","title":"3D Kakutou Tkool 2","wikidata_platforms":["Q10680"],"platforms":["ps2"],"games":["ps2:fighter-maker-2"]}
-{"id":"Q55317802","wikidata":"Q55317802","title":"3-D Ultra Pinball: The Lost Continent","date":"1997-10-10","genres":["pinball video game"],"series":["3-D Ultra Pinball"],"igdb":"3-d-ultra-pinball-the-lost-continent","mobygames":"3205","wikidata_platforms":["Q13522376","Q1406"],"platforms":["pc"],"games":["pc:3-d-ultra-pinball-the-lost-continent"]}
-{"id":"Q55517958","wikidata":"Q55517958","title":"9 Lives","date":"1990-01-01","publishers":["Arc Developments","Atari"],"genres":["platform game"],"igdb":"9-lives","mobygames":"33518","wikidata_platforms":["Q100047","Q627302"],"platforms":["amiga"],"games":["amiga:9-lives"]}
-{"id":"Q55602751","wikidata":"Q55602751","title":"3-D Ultra Pinball","date":"1995-01-01","developers":["Dynamix"],"publishers":["Sierra Entertainment"],"genres":["pinball video game"],"series":["3-D Ultra Pinball"],"igdb":"3-d-ultra-pinball","mobygames":"1895","wikidata_platforms":["Q13522376","Q1406"],"platforms":["macintosh","pc"],"games":["macintosh:3-d-ultra-pinball","pc:3-d-ultra-pinball"]}
-{"id":"Q58210643","wikidata":"Q58210643","title":"3D Thunder Blade","date":"2015-05-14","publishers":["Sega"],"igdb":"3d-thunder-blade","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:3d-thunder-blade","3ds:3d-thunder-blade-2","3ds:3d-thunder-blade-3"]}
-{"id":"Q60649568","wikidata":"Q60649568","title":"4 Elements","date":"2008-01-01","developers":["Playrix"],"publishers":["Playrix"],"genres":["tile-matching video game"],"series":["4 Elements"],"igdb":"4-elements","mobygames":"36224","wikidata_platforms":["Q10683","Q1406","Q170323","Q203597","Q48493"],"platforms":["3ds"],"games":["3ds:4-elements"]}
-{"id":"Q63313718","wikidata":"Q63313718","title":"1st Division Manager","date":"1992-01-01","publishers":["Codemasters"],"genres":["association football management game","association football video game","sports video game"],"igdb":"1st-division-manager","mobygames":"12578","wikidata_platforms":["Q100047","Q23882","Q478829","Q627302","Q99775"],"platforms":["amiga"],"games":["amiga:1st-division-manager"]}
 {"id":"Q64667157","wikidata":"Q64667157","title":"99Bullets","date":"2011-01-01","genres":["shoot 'em up"],"mobygames":"51824","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:99-bullets","dsi:99bullets"]}
-{"id":"Q64711789","wikidata":"Q64711789","title":"007: The World is Not Enough","date":"2001-01-01","developers":["2n Productions"],"genres":["action-adventure game"],"igdb":"james-bond-007-the-world-is-not-enough","mobygames":"47356","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:007-the-world-is-not-enough"]}
-{"id":"Q65009456","wikidata":"Q65009456","title":"9 Monkeys of Shaolin","title_ja":"ナインモンキー 功夫の秘儀","date":"2020-10-16","developers":["Sobaka Studio"],"publishers":["Buka Entertainment"],"genres":["beat 'em up"],"igdb":"9-monkeys-of-shaolin","mobygames":"151492","wikidata_platforms":["Q13361286","Q1406","Q14116","Q19610114","Q388","Q5014725"],"platforms":["ps4"],"games":["ps4:9-monkeys-of-shaolin"]}
-{"id":"Q65929515","wikidata":"Q65929515","title":"3D Pool","date":"1989-01-01","developers":["Nick Pelling"],"publishers":["Firebird Software","MicroPlay Software","Mirror Image","Rainbird Software","U.S. Gold"],"genres":["pool video game","sports video game"],"igdb":"sharkeys-3d-pool--2","mobygames":"2003","wikidata_platforms":["Q100047","Q1406","Q478829","Q627302","Q749976","Q853547","Q868568","Q99775"],"platforms":["amiga","c64"],"games":["amiga:3d-pool","c64:3d-pool"]}
-{"id":"Q82738699","wikidata":"Q82738699","title":"5 in 1 FunPak","date":"1994-01-01","developers":["Krome Studios Melbourne"],"publishers":["Interplay Entertainment"],"genres":["puzzle video game"],"igdb":"5-in-one-fun-pak","mobygames":"47820","wikidata_platforms":["Q751719"],"platforms":["game-gear"],"games":["game-gear:5-in-one-funpak"]}
-{"id":"Q84559664","wikidata":"Q84559664","title":"99Moves","date":"2015-10-21","genres":["action game"],"igdb":"99-moves","mobygames":"87118","wikidata_platforms":["Q19610114","Q56942"],"platforms":["wii-u"],"games":["wii-u:99moves"]}
-{"id":"Q88873491","wikidata":"Q88873491","title":"88 Heroes","date":"2017-03-24","developers":["Bitmap Bureau"],"publishers":["Rising Star Games"],"genres":["action game"],"igdb":"88-heroes","mobygames":"86016","wikidata_platforms":["Q1406","Q14116","Q388","Q5014725"],"platforms":["ps4"],"games":["ps4:88-heroes"]}
-{"id":"Q89778132","wikidata":"Q89778132","title":"3-D Ultra Pinball: Thrillride","date":"2000-01-01","developers":["Left Field Productions"],"genres":["pinball video game"],"series":["3-D Ultra Pinball"],"mobygames":"53057","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:3-d-ultra-pinball-thrillride"]}
-{"id":"Q97824736","wikidata":"Q97824736","title":"4 in 1 Funpak: Volume II","igdb":"4-in-1-funpak-volume-ii","mobygames":"47845","wikidata_platforms":["Q186437"],"platforms":["gb"],"games":["gb:4-in-1-funpak-volume-ii"]}
-{"id":"Q97824737","wikidata":"Q97824737","title":"4 in 1 Funpak","date":"1992-01-01","igdb":"4-in-1-fun-pak","mobygames":"32386","wikidata_platforms":["Q186437"],"platforms":["gb"],"games":["gb:4-in-1-fun-pak"]}
-{"id":"Q101515961","wikidata":"Q101515961","title":"'89 Dennou Kyuusei Uranai","title_ja":"'89電脳九星占い","date":"1988-12-10","developers":["Micronics"],"publishers":["Jingukan Polaris"],"igdb":"89-dennou-kyuusei-uranai","mobygames":"26268","wikidata_platforms":["Q172742"],"platforms":["nes"],"games":["nes:89-dennou-kyuusei-uranai"]}
-{"id":"Q102290641","wikidata":"Q102290641","title":"007 First Light","date":"2026-05-27","developers":["IO Interactive"],"publishers":["IO Interactive"],"genres":["stealth game"],"series":["James Bond"],"igdb":"007-first-light","mobygames":"246066","wikidata_platforms":["Q122761124","Q1406","Q63184502","Q98973368"],"platforms":["ps5","xbox-series"],"games":["ps5:007-first-light","xbox-series:007-first-light"]}
-{"id":"Q106620691","wikidata":"Q106620691","title":"3D Ultra Minigolf Adventures 2","date":"2010-10-27","developers":["Wanako Studios"],"publishers":["Konami"],"series":["3D Ultra Minigolf Adventures"],"igdb":"3d-ultra-minigolf-adventures-2","mobygames":"53716","wikidata_platforms":["Q10683","Q48263"],"platforms":["ps3","xbox-360"],"games":["ps3:3d-ultra-mini-golf-adventures-2","xbox-360:3d-ultra-minigolf-adventures-2"]}
-{"id":"Q106839547","wikidata":"Q106839547","title":"5 Star Racing","date":"2003-01-01","developers":["Kung Fu Games"],"publishers":["Phoenix Games Ltd."],"genres":["racing video game"],"igdb":"5-star-racing","mobygames":"75327","wikidata_platforms":["Q10677"],"platforms":["ps1"],"games":["ps1:5-star-racing"]}
 {"id":"Q107453188","wikidata":"Q107453188","title":"2010: The Graphic Action Game","publishers":["Coleco"],"igdb":"2010-the-graphic-action-game","mobygames":"22484","wikidata_platforms":["Q1046862"],"platforms":["colecovision"],"games":["colecovision:2010-the-graphic-action-game"]}
-{"id":"Q113585000","wikidata":"Q113585000","title":"2Tax Gold","title_ja":"ニタックスゴールド","date":"1997-01-17","developers":["Atelier Double","Office Crescendo"],"publishers":["Human Entertainment"],"genres":["quiz video game"],"igdb":"2tax-gold","mobygames":"213700","wikidata_platforms":["Q200912"],"platforms":["saturn"],"games":["saturn:2tax-gold"]}
-{"id":"Q113629285","wikidata":"Q113629285","title":"1912 Titanic Mystery","date":"2009-01-01","developers":["Mad Data"],"publishers":["HH-Games"],"genres":["hidden object game"],"igdb":"1912-titanic-mystery","mobygames":"43860","wikidata_platforms":["Q1406","Q14116","Q170323","Q19610114","Q203597","Q637178","Q75687","Q8079"],"platforms":["dsi","wii"],"games":["dsi:titanic-mystery","dsi:titanic-mystery-2","wii:titanic-mystery"]}
+{"id":"Q113629285","wikidata":"Q113629285","title":"1912 Titanic Mystery","date":"2009-01-01","developers":["Mad Data"],"publishers":["HH-Games"],"genres":["hidden object game"],"igdb":"titanic-mystery","mobygames":"43860","wikidata_platforms":["Q1406","Q14116","Q170323","Q19610114","Q203597","Q637178","Q75687","Q8079"],"platforms":["dsi"],"games":["dsi:titanic-mystery","dsi:titanic-mystery-2"]}
 {"id":"Q113877672","wikidata":"Q113877672","title":"10 Second Run","title_ja":"10秒走","date":"2010-04-28","developers":["G-Mode"],"publishers":["G-Mode"],"genres":["action game","side-scrolling video game"],"igdb":"go-series-10-second-run","mobygames":"59326","wikidata_platforms":["Q48493","Q637178","Q94"],"platforms":["dsi"],"games":["dsi:go-series-10-second-run"]}
 {"id":"Q114921336","wikidata":"Q114921336","title":"18th Gate","date":"2012-10-18","publishers":["CIRCLE Entertainment"],"genres":["dungeon crawl"],"mobygames":"86823","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:18th-gate","dsi:18th-gate-2"]}
-{"id":"Q114924493","wikidata":"Q114924493","title":"8-Bit Invaders!","date":"2016-12-16","developers":["Petroglyph Games"],"publishers":["Petroglyph Games"],"genres":["simulation video game","strategy video game"],"series":["8-Bit Armies series"],"igdb":"8-bit-invaders","mobygames":"81950","wikidata_platforms":["Q1406","Q5014725"],"platforms":["ps4"],"games":["ps4:8-bit-invaders"]}
-{"id":"Q115617688","wikidata":"Q115617688","title":"1000 Tiny Claws","date":"2011-10-04","developers":["Mediatonic"],"publishers":["Mediatonic"],"genres":["action game"],"igdb":"1000-tiny-claws","mobygames":"81317","wikidata_platforms":["Q170325"],"platforms":["psp"],"games":["psp:1000-tiny-claws","psp:1000-tiny-claws-2","psp:1000-tiny-claws-3","psp:1000-tiny-claws-4"]}
-{"id":"Q115804850","wikidata":"Q115804850","title":"3D Pocket Pool","date":"2001-03-01","genres":["sports video game"],"igdb":"3d-pocket-pool","mobygames":"128923","wikidata_platforms":["Q203992"],"platforms":["gbc"],"games":["gbc:3d-pocket-pool"]}
 {"id":"Q116740777","wikidata":"Q116740777","title":"101 Dolphin Pets","date":"2011-01-31","igdb":"101-dolphin-pets","wikidata_platforms":["Q637178"],"platforms":["dsi"],"games":["dsi:101-dolphin-pets","dsi:101-dolphin-pets-2"]}
-{"id":"Q116745768","wikidata":"Q116745768","title":"3D Classics Excitebike","title_ja":"3Dクラシックス エキサイトバイク","date":"2011-06-06","developers":["Arika"],"publishers":["Nintendo"],"genres":["racing video game"],"series":["3D Classics","Excite"],"igdb":"3d-classics-excitebike","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:3d-classics-excitebike","3ds:3d-classics-excitebike-2","3ds:3d-classics-excitebike-3","3ds:3d-classics-excitebike-4","3ds:3d-classics-excitebike-5"]}
-{"id":"Q116812722","wikidata":"Q116812722","title":"101 Penguin Pets 3D","date":"2013-10-17","developers":["Teyon"],"igdb":"101-penguin-pets-3d","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:101-penguin-pets-3d"]}
-{"id":"Q116812739","wikidata":"Q116812739","title":"360 Breakout","date":"2016-08-11","developers":["nuGAME"],"publishers":["nuGAME"],"genres":["Breakout clone"],"igdb":"360-breakout","mobygames":"94162","wikidata_platforms":["Q56942"],"platforms":["wii-u"],"games":["wii-u:360-breakout"]}
-{"id":"Q116812788","wikidata":"Q116812788","title":"3D Solitaire","date":"2012-06-07","publishers":["Zen Studios"],"igdb":"3d-solitaire","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:3d-solitaire"]}
-{"id":"Q117358171","wikidata":"Q117358171","title":"007: Nightfire","date":"2003-03-28","developers":["JV Games"],"mobygames":"51129","wikidata_platforms":["Q188642"],"platforms":["gba"],"games":["gba:007-nightfire"]}
-{"id":"Q121773596","wikidata":"Q121773596","title":"3D Atlas","date":"1994-01-01","developers":["Creative Wonders"],"publishers":["Electronic Arts"],"genres":["educational video game"],"igdb":"3d-atlas","wikidata_platforms":["Q1406","Q14116","Q229429"],"platforms":["3do"],"games":["3do:3d-atlas"]}
-{"id":"Q123113096","wikidata":"Q123113096","title":"3D Sonic the Hedgehog","date":"2013-05-15","developers":["M2"],"publishers":["Sega"],"genres":["platform game"],"series":["Sonic the Hedgehog"],"igdb":"3d-sonic-the-hedgehog","wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:3d-sonic-the-hedgehog","3ds:3d-sonic-the-hedgehog-3"]}
 {"id":"Q125911862","wikidata":"Q125911862","title":"99Seconds","date":"2012-05-31","developers":["EnjoyUp"],"publishers":["EnjoyUp"],"genres":["arcade"],"igdb":"99seconds","mobygames":"87119","wikidata_platforms":["Q1406","Q19610114","Q5014725","Q56942","Q63184502","Q637178"],"platforms":["dsi"],"games":["dsi:99-seconds","dsi:99seconds"]}
-{"id":"Q125918461","wikidata":"Q125918461","title":"100% Pascal Sensei: Kanpeki Paint Bombers","title_ja":"100％パスカル先生 完璧ペイントボンバーズ","date":"2017-07-13","developers":["Konami Digital Entertainment"],"publishers":["Konami Digital Entertainment"],"wikidata_platforms":["Q203597"],"platforms":["3ds"],"games":["3ds:100-pascal-sensei-kanpeki-paint-bombers","3ds:100-pascal-sensei-kanpeki-paint-bombers-2"]}
-{"id":"Q126951585","wikidata":"Q126951585","title":"3D Billiards - Pool & Snooker","date":"2016-06-17","developers":["Joindots","Z-Software"],"publishers":["Joindots"],"genres":["cue sports video game"],"igdb":"3d-pool-billiards-and-snooker--1","mobygames":"86403","wikidata_platforms":["Q13361286","Q1406","Q19610114","Q5014725","Q63184502","Q98973368"],"platforms":["ps5"],"games":["ps5:3d-billiards-pool-snooker"]}
-{"id":"Q127050382","wikidata":"Q127050382","title":"8 To Glory","wikidata_platforms":["Q13361286","Q48493","Q5014725","Q64350339","Q94","Q98973368"],"platforms":["ps4","xbox-one"],"games":["ps4:8-to-glory-official-game-of-the-pbr","xbox-one:8-to-glory-the-official-game-of-the-pbr"]}
-{"id":"Q127430622","wikidata":"Q127430622","title":"3D World Tennis","genres":["tennis video game"],"wikidata_platforms":["Q100047","Q47604"],"platforms":["amiga"],"games":["amiga:3d-world-tennis"]}
-{"id":"Q132294520","wikidata":"Q132294520","title":"10 Minute Solution","date":"2010-06-29","developers":["Seamless Entertainment, Inc."],"publishers":["Activision"],"genres":["fitness video game"],"mobygames":"51174","wikidata_platforms":["Q8079"],"platforms":["wii"],"games":["wii:10-minute-solution"]}
-{"id":"Q137442112","wikidata":"Q137442112","title":"21 Emon: Mezase! Hotel Ō","title_ja":"21エモン 〜めざせ! ホテル王〜","date":"1994-12-16","publishers":["NEC Home Electronics, Ltd."],"genres":["board video game"],"igdb":"21-emon-mezase-hotel-ou","mobygames":"208532","wikidata_platforms":["Q1057377"],"platforms":["pc-engine"],"games":["pc-engine:21-emon-mezase-hotel-ou"]}
 {"id":"acorn-archimedes:10th-anniversary-archive-magazine-cd","title":"10th Anniversary Archive Magazine CD","platforms":["acorn-archimedes"],"games":["acorn-archimedes:10th-anniversary-archive-magazine-cd"]}
 {"id":"acorn-atom:747","title":"747","platforms":["acorn-atom"],"games":["acorn-atom:747"]}
 {"id":"amiga-cd:17-bit-level-6","title":"17 Bit - Level 6","platforms":["amiga-cd"],"games":["amiga-cd:17-bit-level-6"]}
@@ -282,13 +157,27 @@
 {"id":"amiga-cd:17-bit-the-fifth-dimension","title":"17 Bit - The Fifth Dimension","platforms":["amiga-cd"],"games":["amiga-cd:17-bit-the-fifth-dimension"]}
 {"id":"amiga-cdtv:17-bit-collection-for-amiga-cdtv","title":"17 Bit - Collection for Amiga CDTV","platforms":["amiga-cdtv"],"games":["amiga-cdtv:17-bit-collection-for-amiga-cdtv"]}
 {"id":"amiga-cdtv:17-bit-continuation-disc","title":"17 Bit - Continuation Disc","platforms":["amiga-cdtv"],"games":["amiga-cdtv:17-bit-continuation-disc"]}
+{"id":"amiga:1st-division-manager","title":"1st Division Manager","platforms":["amiga"],"games":["amiga:1st-division-manager"]}
+{"id":"amiga:3d-construction-kit","title":"3D Construction Kit","platforms":["amiga"],"games":["amiga:3d-construction-kit"]}
+{"id":"amiga:3d-construction-kit-2","title":"3D Construction Kit 2","platforms":["amiga"],"games":["amiga:3d-construction-kit-2"]}
 {"id":"amiga:3d-galax","title":"3D Galax","platforms":["amiga"],"games":["amiga:3d-galax"]}
+{"id":"amiga:3d-pool","title":"3D Pool","platforms":["amiga"],"games":["amiga:3d-pool"]}
+{"id":"amiga:3d-world-boxing","title":"3D World Boxing","platforms":["amiga"],"games":["amiga:3d-world-boxing"]}
+{"id":"amiga:3d-world-tennis","title":"3D World Tennis","platforms":["amiga"],"games":["amiga:3d-world-tennis"]}
+{"id":"amiga:4d-sports-boxing","title":"4D Sports Boxing","platforms":["amiga"],"games":["amiga:4d-sports-boxing"]}
+{"id":"amiga:4d-sports-driving","title":"4D Sports Driving","platforms":["amiga"],"games":["amiga:4d-sports-driving"]}
 {"id":"amiga:4th-inches","title":"4th & Inches","platforms":["amiga"],"games":["amiga:4th-inches"]}
+{"id":"amiga:4x4-off-road-racing","title":"4x4 Off-Road Racing","platforms":["amiga"],"games":["amiga:4x4-off-road-racing"]}
+{"id":"amiga:5th-gear","title":"5th Gear","platforms":["amiga"],"games":["amiga:5th-gear"]}
+{"id":"amiga:7-colors","title":"7 Colors","platforms":["amiga"],"games":["amiga:7-colors"]}
+{"id":"amiga:9-lives","title":"9 Lives","platforms":["amiga"],"games":["amiga:9-lives"]}
 {"id":"amiga:10-out-of-10-early-essentials","title":"10 out of 10 - Early Essentials","platforms":["amiga"],"games":["amiga:10-out-of-10-early-essentials"]}
 {"id":"amiga:10-out-of-10-essential-science","title":"10 out of 10 - Essential Science","platforms":["amiga"],"games":["amiga:10-out-of-10-essential-science"]}
 {"id":"amiga:10-out-of-10-maths-number","title":"10 out of 10 - Maths Number","platforms":["amiga"],"games":["amiga:10-out-of-10-maths-number"]}
 {"id":"amiga:50-great-games","title":"50 Great Games","platforms":["amiga"],"games":["amiga:50-great-games"]}
+{"id":"amiga:500-c-c-motomanager","title":"500 c.c MotoManager","platforms":["amiga"],"games":["amiga:500-c-c-motomanager"]}
 {"id":"amiga:590-setup-disk-seagate-harddisk","title":"590 Setup Disk - Seagate Harddisk","platforms":["amiga"],"games":["amiga:590-setup-disk-seagate-harddisk"]}
+{"id":"amiga:688-attack-sub","title":"688 Attack Sub","platforms":["amiga"],"games":["amiga:688-attack-sub"]}
 {"id":"amiga:1869-erlebte-geschichte-teil-i","title":"1869 - Erlebte Geschichte Teil I","platforms":["amiga"],"games":["amiga:1869-erlebte-geschichte-teil-i"]}
 {"id":"amiga:1869-erlebte-geschichte-teil-i-2","title":"1869 - Erlebte Geschichte Teil I","platforms":["amiga"],"games":["amiga:1869-erlebte-geschichte-teil-i-2"]}
 {"id":"amiibo:58-chibi-robo-chibi-robo","title":"58 - Chibi-Robo! - Chibi-Robo","platforms":["amiibo"],"games":["amiibo:58-chibi-robo-chibi-robo"]}
@@ -844,9 +733,11 @@
 {"id":"arduboy:1944","title":"1944","platforms":["arduboy"],"games":["arduboy:1944"]}
 {"id":"arduboy:1944-2","title":"1944","platforms":["arduboy"],"games":["arduboy:1944-2"]}
 {"id":"arduboy:2048","title":"2048","platforms":["arduboy"],"games":["arduboy:2048"]}
+{"id":"atari-8bit:3-d-tic-tac-toe","title":"3-D Tic-Tac-Toe","platforms":["atari-8bit"],"games":["atari-8bit:3-d-tic-tac-toe"]}
 {"id":"atari-2600:3-d-genesis","title":"3-D Genesis","platforms":["atari-2600"],"games":["atari-2600:3-d-genesis"]}
 {"id":"atari-2600:3-d-ghost-attack","title":"3-D Ghost Attack","platforms":["atari-2600"],"games":["atari-2600:3-d-ghost-attack"]}
 {"id":"atari-2600:3-d-havoc","title":"3-D Havoc","platforms":["atari-2600"],"games":["atari-2600:3-d-havoc"]}
+{"id":"atari-2600:3-d-tic-tac-toe","title":"3-D Tic-Tac-Toe","platforms":["atari-2600"],"games":["atari-2600:3-d-tic-tac-toe"]}
 {"id":"atari-2600:3-d-zapper","title":"3-D Zapper","platforms":["atari-2600"],"games":["atari-2600:3-d-zapper"]}
 {"id":"atari-2600:4-game-in-one","title":"4 Game in One","platforms":["atari-2600"],"games":["atari-2600:4-game-in-one"]}
 {"id":"atari-2600:32-in-1-game-cartridge","title":"32 in 1 Game Cartridge","platforms":["atari-2600"],"games":["atari-2600:32-in-1-game-cartridge"]}
@@ -861,7 +752,9 @@
 {"id":"atari-lynx:8bit-dungeon","title":"8bit-Dungeon","platforms":["atari-lynx"],"games":["atari-lynx:8bit-dungeon"]}
 {"id":"atari-lynx:8bit-slicks","title":"8bit-Slicks","platforms":["atari-lynx"],"games":["atari-lynx:8bit-slicks"]}
 {"id":"atari-lynx:2048","title":"2048","platforms":["atari-lynx"],"games":["atari-lynx:2048"]}
+{"id":"atari-st:5th-gear","title":"5th Gear","platforms":["atari-st"],"games":["atari-st:5th-gear"]}
 {"id":"atari-st:10th-frame","title":"10th Frame","platforms":["atari-st"],"games":["atari-st:10th-frame"]}
+{"id":"atari-st:500cc-grand-prix","title":"500cc Grand Prix","platforms":["atari-st"],"games":["atari-st:500cc-grand-prix"]}
 {"id":"audio-cd:0-ji-no-kane-to-cinderella-halloween-wedding-goukaban-drama-cd","title":"0-ji no Kane to Cinderella - Halloween Wedding - Goukaban Drama CD","platforms":["audio-cd"],"games":["audio-cd:0-ji-no-kane-to-cinderella-halloween-wedding-goukaban-drama-cd"]}
 {"id":"audio-cd:2k-sports","title":"2K Sports","platforms":["audio-cd"],"games":["audio-cd:2k-sports"]}
 {"id":"audio-cd:2k-sports-cd-compilation-the","title":"2K Sports CD Compilation, The","platforms":["audio-cd"],"games":["audio-cd:2k-sports-cd-compilation-the"]}
@@ -922,23 +815,47 @@
 {"id":"bd-video:8-bit-memoirs-issue-1-2","title":"8-Bit Memoirs - Issue 1","platforms":["bd-video"],"games":["bd-video:8-bit-memoirs-issue-1-2"]}
 {"id":"beena:1-nichi-10-pun-de-e-ga-jouzu-ni-kakeru-beena","title":"1-nichi 10-pun de E ga Jouzu ni Kakeru Beena","platforms":["beena"],"games":["beena:1-nichi-10-pun-de-e-ga-jouzu-ni-kakeru-beena"]}
 {"id":"c64:2-on-1","title":"2 on 1","platforms":["c64"],"games":["c64:2-on-1"]}
+{"id":"c64:3d-construction-kit","title":"3D Construction Kit","platforms":["c64"],"games":["c64:3d-construction-kit"]}
+{"id":"c64:3d-golf","title":"3D Golf","platforms":["c64"],"games":["c64:3d-golf"]}
 {"id":"c64:3d-pinball-pinball-power","title":"3D Pinball - Pinball Power","platforms":["c64"],"games":["c64:3d-pinball-pinball-power"]}
+{"id":"c64:3d-pool","title":"3D Pool","platforms":["c64"],"games":["c64:3d-pool"]}
 {"id":"c64:3d-stock-cars-ii","title":"3D Stock Cars II","platforms":["c64"],"games":["c64:3d-stock-cars-ii"]}
 {"id":"c64:3er-reihe-die","title":"3er Reihe, Die","platforms":["c64"],"games":["c64:3er-reihe-die"]}
+{"id":"c64:4th-inches","title":"4th & Inches","platforms":["c64"],"games":["c64:4th-inches"]}
+{"id":"c64:4th-inches-2","title":"4th & Inches","platforms":["c64"],"games":["c64:4th-inches-2"]}
+{"id":"c64:4th-inches-3","title":"4th & Inches","platforms":["c64"],"games":["c64:4th-inches-3"]}
+{"id":"c64:4th-inches-4","title":"4th & Inches","platforms":["c64"],"games":["c64:4th-inches-4"]}
+{"id":"c64:4x4-off-road-racing","title":"4x4 Off-Road Racing","platforms":["c64"],"games":["c64:4x4-off-road-racing"]}
 {"id":"c64:007-a-view-to-a-kill","title":"007 - A View to a Kill","platforms":["c64"],"games":["c64:007-a-view-to-a-kill"]}
+{"id":"c64:007-licence-to-kill","title":"007 - Licence to Kill","platforms":["c64"],"games":["c64:007-licence-to-kill"]}
 {"id":"c64:007-live-and-let-die","title":"007 - Live and Let Die","platforms":["c64"],"games":["c64:007-live-and-let-die"]}
+{"id":"c64:007-living-daylights-the","title":"007 - Living Daylights, The","platforms":["c64"],"games":["c64:007-living-daylights-the"]}
 {"id":"c64:007-spy-who-loved-me-the","title":"007 - Spy Who Loved Me, The","platforms":["c64"],"games":["c64:007-spy-who-loved-me-the"]}
+{"id":"c64:007-the-living-daylights","title":"007 - The Living Daylights","platforms":["c64"],"games":["c64:007-the-living-daylights"]}
 {"id":"c64:10-top-classics","title":"10 Top Classics","platforms":["c64"],"games":["c64:10-top-classics"]}
+{"id":"c64:10th-frame","title":"10th Frame","platforms":["c64"],"games":["c64:10th-frame"]}
+{"id":"c64:10th-frame-2","title":"10th Frame","platforms":["c64"],"games":["c64:10th-frame-2"]}
+{"id":"c64:10th-frame-3","title":"10th Frame","platforms":["c64"],"games":["c64:10th-frame-3"]}
 {"id":"c64:10x10","title":"10x10","platforms":["c64"],"games":["c64:10x10"]}
 {"id":"c64:11-a-side-soccer","title":"11-A-Side Soccer","platforms":["c64"],"games":["c64:11-a-side-soccer"]}
+{"id":"c64:19-part-one-boot-camp","title":"19 Part One - Boot Camp","platforms":["c64"],"games":["c64:19-part-one-boot-camp"]}
 {"id":"c64:20","title":"20","platforms":["c64"],"games":["c64:20"]}
 {"id":"c64:64-doctor","title":"64 Doctor","platforms":["c64"],"games":["c64:64-doctor"]}
 {"id":"c64:64-doctor-2","title":"64 Doctor","platforms":["c64"],"games":["c64:64-doctor-2"]}
 {"id":"c64:64mon","title":"64MON","platforms":["c64"],"games":["c64:64mon"]}
+{"id":"c64:100-000-pyramid-the","title":"100,000 Pyramid, The","platforms":["c64"],"games":["c64:100-000-pyramid-the"]}
 {"id":"c64:100-dynamite","title":"100% Dynamite","platforms":["c64"],"games":["c64:100-dynamite"]}
 {"id":"c64:128er-quickload","title":"128er Quickload","platforms":["c64"],"games":["c64:128er-quickload"]}
+{"id":"c64:180","title":"180","platforms":["c64"],"games":["c64:180"]}
+{"id":"c64:221b-baker-street","title":"221B Baker Street","platforms":["c64"],"games":["c64:221b-baker-street"]}
 {"id":"c64:256k-eprom-system","title":"256K-EPROM-System","platforms":["c64"],"games":["c64:256k-eprom-system"]}
+{"id":"c64:720-degrees","title":"720 Degrees","platforms":["c64"],"games":["c64:720-degrees"]}
+{"id":"c64:720-degrees-2","title":"720 Degrees","platforms":["c64"],"games":["c64:720-degrees-2"]}
+{"id":"c64:1942","title":"1942","platforms":["c64"],"games":["c64:1942"]}
 {"id":"c64:1943-one-year-after","title":"1943 - One Year After","platforms":["c64"],"games":["c64:1943-one-year-after"]}
+{"id":"c64:1943-the-battle-of-midway","title":"1943 - The Battle of Midway","platforms":["c64"],"games":["c64:1943-the-battle-of-midway"]}
+{"id":"c64:1943-the-battle-of-midway-2","title":"1943 - The Battle of Midway","platforms":["c64"],"games":["c64:1943-the-battle-of-midway-2"]}
+{"id":"c64:1985-the-day-after","title":"1985 - The Day After","platforms":["c64"],"games":["c64:1985-the-day-after"]}
 {"id":"c64:1994-ten-years-after","title":"1994 - Ten Years After","platforms":["c64"],"games":["c64:1994-ten-years-after"]}
 {"id":"cd-i:2-unlimited-beyond-limits","title":"2 Unlimited - Beyond Limits","platforms":["cd-i"],"games":["cd-i:2-unlimited-beyond-limits"]}
 {"id":"cd-i:3rd-degree","title":"3rd Degree","platforms":["cd-i"],"games":["cd-i:3rd-degree"]}
@@ -954,9 +871,21 @@
 {"id":"cd-i:1998-jeep-eagle-product-preview","title":"1998 Jeep & Eagle Product Preview","platforms":["cd-i"],"games":["cd-i:1998-jeep-eagle-product-preview"]}
 {"id":"cd-rom:1000-of-the-world-s-greatest-sound-effects","title":"1000 of the World's Greatest Sound Effects","platforms":["cd-rom"],"games":["cd-rom:1000-of-the-world-s-greatest-sound-effects"]}
 {"id":"cd-rom:5000-plus-special-effects-image-library","title":"5000 Plus - Special Effects & Image Library","platforms":["cd-rom"],"games":["cd-rom:5000-plus-special-effects-image-library"]}
+{"id":"dreamcast:4-wheel-thunder","title":"4 Wheel Thunder","platforms":["dreamcast"],"games":["dreamcast:4-wheel-thunder"]}
+{"id":"dreamcast:4-wheel-thunder-2","title":"4 Wheel Thunder","platforms":["dreamcast"],"games":["dreamcast:4-wheel-thunder-2"]}
+{"id":"dreamcast:4-wheel-thunder-3","title":"4 Wheel Thunder","platforms":["dreamcast"],"games":["dreamcast:4-wheel-thunder-3"]}
+{"id":"dreamcast:4-wheel-thunder-4","title":"4 Wheel Thunder","platforms":["dreamcast"],"games":["dreamcast:4-wheel-thunder-4"]}
+{"id":"dreamcast:4-wheel-thunder-5","title":"4 Wheel Thunder","platforms":["dreamcast"],"games":["dreamcast:4-wheel-thunder-5"]}
+{"id":"dreamcast:4x4-evo","title":"4x4 Evo","platforms":["dreamcast"],"games":["dreamcast:4x4-evo"]}
+{"id":"dreamcast:4x4-evolution","title":"4x4 Evolution","platforms":["dreamcast"],"games":["dreamcast:4x4-evolution"]}
 {"id":"dreamcast:09-chairs","title":"09 Chairs","platforms":["dreamcast"],"games":["dreamcast:09-chairs"]}
+{"id":"dreamcast:18-wheeler-american-pro-trucker","title":"18 Wheeler - American Pro Trucker","platforms":["dreamcast"],"games":["dreamcast:18-wheeler-american-pro-trucker"]}
+{"id":"dreamcast:18-wheeler-american-pro-trucker-2","title":"18 Wheeler - American Pro Trucker","platforms":["dreamcast"],"games":["dreamcast:18-wheeler-american-pro-trucker-2"]}
+{"id":"dreamcast:18-wheeler-american-pro-trucker-3","title":"18 Wheeler - American Pro Trucker","platforms":["dreamcast"],"games":["dreamcast:18-wheeler-american-pro-trucker-3"]}
+{"id":"dreamcast:21-two-one","title":"21 - Two One","platforms":["dreamcast"],"games":["dreamcast:21-two-one"]}
 {"id":"dreamcast:90-minutes-sega-championship-football","title":"90 Minutes - Sega Championship Football","platforms":["dreamcast"],"games":["dreamcast:90-minutes-sega-championship-football"]}
 {"id":"dreamcast:90-minutes-sega-championship-football-2","title":"90 Minutes - Sega Championship Football","platforms":["dreamcast"],"games":["dreamcast:90-minutes-sega-championship-football-2"]}
+{"id":"dreamcast:102-dalmatians-puppies-to-the-rescue","title":"102 Dalmatians - Puppies to the Rescue","platforms":["dreamcast"],"games":["dreamcast:102-dalmatians-puppies-to-the-rescue"]}
 {"id":"dreamcast:240p-test-suite","title":"240p Test Suite","platforms":["dreamcast"],"games":["dreamcast:240p-test-suite"]}
 {"id":"dsi:1st-class-poker-blackjack","title":"1st Class Poker BlackJack","platforms":["dsi"],"games":["dsi:1st-class-poker-blackjack"]}
 {"id":"dsi:1st-class-poker-blackjack-2","title":"1st Class Poker & BlackJack","platforms":["dsi"],"games":["dsi:1st-class-poker-blackjack-2"]}
@@ -1064,6 +993,7 @@
 {"id":"fm-towns:2069-ad-2","title":"2069 AD","platforms":["fm-towns"],"games":["fm-towns:2069-ad-2"]}
 {"id":"fm-towns:2069-ad-3","title":"2069 AD","platforms":["fm-towns"],"games":["fm-towns:2069-ad-3"]}
 {"id":"gamate:4-in-1-cube-up-mini-golf-vindicators-brick-blaster","title":"4 in 1 - Cube Up + Mini Golf + Vindicators + Brick Blaster","platforms":["gamate"],"games":["gamate:4-in-1-cube-up-mini-golf-vindicators-brick-blaster"]}
+{"id":"game-gear:5-in-one-funpak","title":"5 in One FunPak","developers":["Beam Software"],"platforms":["game-gear"],"games":["game-gear:5-in-one-funpak"]}
 {"id":"game-wave:4-degrees-the-arc-of-trivia-bible-edition","title":"4 Degrees - The Arc of Trivia - Bible Edition","platforms":["game-wave"],"games":["game-wave:4-degrees-the-arc-of-trivia-bible-edition"]}
 {"id":"game-wave:4-degrees-the-arc-of-trivia-volume-1","title":"4 Degrees - The Arc of Trivia - Volume 1","platforms":["game-wave"],"games":["game-wave:4-degrees-the-arc-of-trivia-volume-1"]}
 {"id":"game-wave:4-degrees-the-arc-of-trivia-volume-2","title":"4 Degrees - The Arc of Trivia - Volume 2","platforms":["game-wave"],"games":["game-wave:4-degrees-the-arc-of-trivia-volume-2"]}
@@ -1073,9 +1003,18 @@
 {"id":"gamecube:2-games-in-1-les-indestructibles-le-monde-de-nemo","title":"2 Games in 1 - Les Indestructibles + Le Monde de Nemo","platforms":["gamecube"],"games":["gamecube:2-games-in-1-les-indestructibles-le-monde-de-nemo"]}
 {"id":"gamecube:2-games-in-1-nickelodeon-spongebob-schwammkopf-der-film-nickelodeon-tak-2-der-stab-der-traume","title":"2 Games in 1 - Nickelodeon SpongeBob Schwammkopf - Der Film + Nickelodeon Tak 2 - Der Stab der Traume","platforms":["gamecube"],"games":["gamecube:2-games-in-1-nickelodeon-spongebob-schwammkopf-der-film-nickelodeon-tak-2-der-stab-der-traume"]}
 {"id":"gamecube:2-games-in-1-spongebob-squarepants-the-movie-spongebob-squarepants-battle-for-bikini-bottom","title":"2 Games in 1 - SpongeBob SquarePants - The Movie & SpongeBob SquarePants - Battle for Bikini Bottom","platforms":["gamecube"],"games":["gamecube:2-games-in-1-spongebob-squarepants-the-movie-spongebob-squarepants-battle-for-bikini-bottom"]}
+{"id":"gamecube:4x4-evo-2","title":"4x4 Evo 2","platforms":["gamecube"],"games":["gamecube:4x4-evo-2"]}
+{"id":"gamecube:007-agent-under-fire","title":"007 - Agent Under Fire","platforms":["gamecube"],"games":["gamecube:007-agent-under-fire"]}
+{"id":"gamecube:007-agent-under-fire-2","title":"007 - Agent Under Fire","platforms":["gamecube"],"games":["gamecube:007-agent-under-fire-2"]}
+{"id":"gamecube:007-everything-or-nothing","title":"007 - Everything or Nothing","platforms":["gamecube"],"games":["gamecube:007-everything-or-nothing"]}
+{"id":"gamecube:007-from-russia-with-love","title":"007 - From Russia with Love","platforms":["gamecube"],"games":["gamecube:007-from-russia-with-love"]}
 {"id":"gamecube:007-liebesgrusse-aus-moskau","title":"007 - Liebesgrusse aus Moskau","platforms":["gamecube"],"games":["gamecube:007-liebesgrusse-aus-moskau"]}
+{"id":"gamecube:007-nightfire","title":"007 - Nightfire","platforms":["gamecube"],"games":["gamecube:007-nightfire"]}
+{"id":"gamecube:18-wheeler-american-pro-trucker","title":"18 Wheeler - American Pro Trucker","platforms":["gamecube"],"games":["gamecube:18-wheeler-american-pro-trucker"]}
 {"id":"gamecube:240p-test-suite","title":"240p Test Suite","platforms":["gamecube"],"games":["gamecube:240p-test-suite"]}
 {"id":"gamecube:240p-test-suite-2","title":"240p Test Suite","platforms":["gamecube"],"games":["gamecube:240p-test-suite-2"]}
+{"id":"gamecube:1080-avalanche","title":"1080 Avalanche","platforms":["gamecube"],"games":["gamecube:1080-avalanche"]}
+{"id":"gamecube:2002-fifa-world-cup","title":"2002 FIFA World Cup","platforms":["gamecube"],"games":["gamecube:2002-fifa-world-cup"]}
 {"id":"gameking:4-in-1-3-spectask-captain-sea-guard-whirly-bird","title":"4 in 1-3 - Spectask + Captain + Sea Guard + Whirly Bird","platforms":["gameking"],"games":["gameking:4-in-1-3-spectask-captain-sea-guard-whirly-bird"]}
 {"id":"gameking:4-in-1-4-chaser-blaster-starwars-nagual","title":"4 in 1-4 - Chaser + Blaster + Starwars + Nagual","platforms":["gameking"],"games":["gameking:4-in-1-4-chaser-blaster-starwars-nagual"]}
 {"id":"gameking:4-in-1-5-dracula-zone-hero-starchazi-pocket-tank","title":"4 in 1-5 - Dracula Zone + Hero + Starchazi + Pocket Tank","platforms":["gameking"],"games":["gameking:4-in-1-5-dracula-zone-hero-starchazi-pocket-tank"]}
@@ -1107,6 +1046,8 @@
 {"id":"gb:4-in-1-7","title":"4 in 1","platforms":["gb"],"games":["gb:4-in-1-7"]}
 {"id":"gb:4-in-1-8","title":"4 in 1","platforms":["gb"],"games":["gb:4-in-1-8"]}
 {"id":"gb:4-in-1-9","title":"4 in 1","platforms":["gb"],"games":["gb:4-in-1-9"]}
+{"id":"gb:4-in-1-fun-pak","title":"4-in-1 Fun Pak","platforms":["gb"],"games":["gb:4-in-1-fun-pak"]}
+{"id":"gb:4-in-1-funpak-volume-ii","title":"4-in-1 Funpak - Volume II","platforms":["gb"],"games":["gb:4-in-1-funpak-volume-ii"]}
 {"id":"gb:8-in-1","title":"8-in-1","platforms":["gb"],"games":["gb:8-in-1"]}
 {"id":"gb:10-pin-bowling","title":"10-Pin Bowling","platforms":["gb"],"games":["gb:10-pin-bowling"]}
 {"id":"gb:14-juillet","title":"14 Juillet","platforms":["gb"],"games":["gb:14-juillet"]}
@@ -1120,6 +1061,7 @@
 {"id":"gba:2-games-in-1-columns-crown-chuchu-rocket","title":"2 Games in 1 - Columns Crown + ChuChu Rocket!","platforms":["gba"],"games":["gba:2-games-in-1-columns-crown-chuchu-rocket"]}
 {"id":"gba:2-games-in-1-disney-princess-brother-bear","title":"2 Games in 1 - Disney Princess + Brother Bear","platforms":["gba"],"games":["gba:2-games-in-1-disney-princess-brother-bear"]}
 {"id":"gba:2-games-in-1-disney-princess-lizzie-mcguire","title":"2 Games in 1 - Disney Princess + Lizzie McGuire","platforms":["gba"],"games":["gba:2-games-in-1-disney-princess-lizzie-mcguire"]}
+{"id":"gba:2-games-in-1-dr-mario-puzzle-league","title":"2 Games in 1 - Dr. Mario + Puzzle League","platforms":["gba"],"games":["gba:2-games-in-1-dr-mario-puzzle-league"]}
 {"id":"gba:2-games-in-1-dragon-ball-z-buu-s-fury-dragon-ball-gt-transformation","title":"2 Games in 1! - Dragon Ball Z - Buu's Fury + Dragon Ball GT - Transformation","platforms":["gba"],"games":["gba:2-games-in-1-dragon-ball-z-buu-s-fury-dragon-ball-gt-transformation"]}
 {"id":"gba:2-games-in-1-dragon-ball-z-the-legacy-of-goku-i-ii","title":"2 Games in 1 - Dragon Ball Z - The Legacy of Goku I & II","platforms":["gba"],"games":["gba:2-games-in-1-dragon-ball-z-the-legacy-of-goku-i-ii"]}
 {"id":"gba:2-games-in-1-finding-nemo-finding-nemo-the-continuing-adventures","title":"2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures","platforms":["gba"],"games":["gba:2-games-in-1-finding-nemo-finding-nemo-the-continuing-adventures"]}
@@ -1174,11 +1116,15 @@
 {"id":"gba:4-games-on-one-game-pak-nicktoons","title":"4 Games on One Game Pak (Nicktoons)","platforms":["gba"],"games":["gba:4-games-on-one-game-pak-nicktoons"]}
 {"id":"gba:4-games-on-one-game-pak-racing","title":"4 Games on One Game Pak (Racing)","platforms":["gba"],"games":["gba:4-games-on-one-game-pak-racing"]}
 {"id":"gba:4x4-off-roaders","title":"4x4 Off-Roaders","platforms":["gba"],"games":["gba:4x4-off-roaders"]}
+{"id":"gba:007-everything-or-nothing","title":"007 - Everything or Nothing","platforms":["gba"],"games":["gba:007-everything-or-nothing"]}
+{"id":"gba:007-nightfire","title":"007 - NightFire","platforms":["gba"],"games":["gba:007-nightfire"]}
 {"id":"gba:8mdacs-test-program","title":"8MDACS Test Program","platforms":["gba"],"games":["gba:8mdacs-test-program"]}
 {"id":"gba:2004mbit-competition","title":"2004Mbit Competition","platforms":["gba"],"games":["gba:2004mbit-competition"]}
 {"id":"gba:2006-fifa-world-cup-germany-2006","title":"2006 FIFA World Cup - Germany 2006","platforms":["gba"],"games":["gba:2006-fifa-world-cup-germany-2006"]}
 {"id":"gba:2048","title":"2048","platforms":["gba"],"games":["gba:2048"]}
 {"id":"gba:2048-pool","title":"2048 Pool","platforms":["gba"],"games":["gba:2048-pool"]}
+{"id":"gbc:3-d-ultra-pinball-thrillride","title":"3-D Ultra Pinball - Thrillride","platforms":["gbc"],"games":["gbc:3-d-ultra-pinball-thrillride"]}
+{"id":"gbc:3d-pocket-pool","title":"3D Pocket Pool","platforms":["gbc"],"games":["gbc:3d-pocket-pool"]}
 {"id":"gbc:3d-quasars","title":"3D Quasars","platforms":["gbc"],"games":["gbc:3d-quasars"]}
 {"id":"gbc:4-in-1-8-in-1","title":"4 in 1 + 8 in 1","platforms":["gbc"],"games":["gbc:4-in-1-8-in-1"]}
 {"id":"gbc:4-in-1-8-in-1-2","title":"4 in 1 + 8 in 1","platforms":["gbc"],"games":["gbc:4-in-1-8-in-1-2"]}
@@ -1186,6 +1132,8 @@
 {"id":"gbc:4-in-1-8-in-1-4","title":"4 in 1 + 8 in 1","platforms":["gbc"],"games":["gbc:4-in-1-8-in-1-4"]}
 {"id":"gbc:4x4-world-trophy","title":"4x4 World Trophy","platforms":["gbc"],"games":["gbc:4x4-world-trophy"]}
 {"id":"gbc:5-minutes-until-goodbye","title":"5 Minutes until Goodbye","platforms":["gbc"],"games":["gbc:5-minutes-until-goodbye"]}
+{"id":"gbc:007-the-world-is-not-enough","title":"007 - The World Is Not Enough","platforms":["gbc"],"games":["gbc:007-the-world-is-not-enough"]}
+{"id":"gbc:10-pin-bowling","title":"10-Pin Bowling","platforms":["gbc"],"games":["gbc:10-pin-bowling"]}
 {"id":"gbc:20-second-platformer-a","title":"20 Second Platformer, A","platforms":["gbc"],"games":["gbc:20-second-platformer-a"]}
 {"id":"gbc:23-in-1","title":"23 in 1","platforms":["gbc"],"games":["gbc:23-in-1"]}
 {"id":"gbc:31-in-1-mighty-mix","title":"31-in-1 Mighty Mix","platforms":["gbc"],"games":["gbc:31-in-1-mighty-mix"]}
@@ -1194,6 +1142,7 @@
 {"id":"gbc:60-minutes-til-rot","title":"60 Minutes til Rot","platforms":["gbc"],"games":["gbc:60-minutes-til-rot"]}
 {"id":"gbc:102-dalmatians-puppies-to-the-rescue","title":"102 Dalmatians - Puppies to the Rescue","platforms":["gbc"],"games":["gbc:102-dalmatians-puppies-to-the-rescue"]}
 {"id":"gbc:160x128x112","title":"160x128x112","platforms":["gbc"],"games":["gbc:160x128x112"]}
+{"id":"gbc:720-degrees","title":"720 Degrees","platforms":["gbc"],"games":["gbc:720-degrees"]}
 {"id":"gbc:1942","title":"1942","platforms":["gbc"],"games":["gbc:1942"]}
 {"id":"gbc:2001-fatal-fury","title":"2001 Fatal Fury","platforms":["gbc"],"games":["gbc:2001-fatal-fury"]}
 {"id":"gbc:2003-crash-ii-advance","title":"2003 Crash II Advance","platforms":["gbc"],"games":["gbc:2003-crash-ii-advance"]}
@@ -1284,6 +1233,8 @@
 {"id":"j2me:1941-frozen-front-12","title":"1941 Frozen Front","platforms":["j2me"],"games":["j2me:1941-frozen-front-12"]}
 {"id":"leapster:1st-grade","title":"1st Grade","platforms":["leapster"],"games":["leapster:1st-grade"]}
 {"id":"leapster:2nd-grade","title":"2nd Grade","platforms":["leapster"],"games":["leapster:2nd-grade"]}
+{"id":"macintosh:3-d-ultra-pinball","title":"3-D Ultra Pinball","platforms":["macintosh"],"games":["macintosh:3-d-ultra-pinball"]}
+{"id":"macintosh:3-d-ultra-pinball-creep-night","title":"3-D Ultra Pinball - Creep Night","platforms":["macintosh"],"games":["macintosh:3-d-ultra-pinball-creep-night"]}
 {"id":"macintosh:3-d-ultra-pinball-trophy-bass","title":"3-D Ultra Pinball & Trophy Bass","platforms":["macintosh"],"games":["macintosh:3-d-ultra-pinball-trophy-bass"]}
 {"id":"macintosh:3d-bridge-deluxe","title":"3D Bridge Deluxe","platforms":["macintosh"],"games":["macintosh:3d-bridge-deluxe"]}
 {"id":"macintosh:3do-content-library-the","title":"3DO Content Library, The","platforms":["macintosh"],"games":["macintosh:3do-content-library-the"]}
@@ -1293,8 +1244,11 @@
 {"id":"macintosh:3do-portfolio-update-version-1-3","title":"3DO Portfolio Update Version 1.3","platforms":["macintosh"],"games":["macintosh:3do-portfolio-update-version-1-3"]}
 {"id":"macintosh:3do-portfolio-version-1-4","title":"3DO Portfolio Version 1.4","platforms":["macintosh"],"games":["macintosh:3do-portfolio-version-1-4"]}
 {"id":"macintosh:3do-toolkit-update-version-1-3-1","title":"3DO Toolkit Update Version 1.3.1","platforms":["macintosh"],"games":["macintosh:3do-toolkit-update-version-1-3-1"]}
+{"id":"macintosh:4x4-evo","title":"4x4 Evo","platforms":["macintosh"],"games":["macintosh:4x4-evo"]}
 {"id":"macintosh:5-a-day-adventures","title":"5 a Day Adventures","platforms":["macintosh"],"games":["macintosh:5-a-day-adventures"]}
+{"id":"macintosh:7th-guest-the","title":"7th Guest, The","platforms":["macintosh"],"games":["macintosh:7th-guest-the"]}
 {"id":"macintosh:9-big-ones","title":"9 Big Ones","platforms":["macintosh"],"games":["macintosh:9-big-ones"]}
+{"id":"macintosh:11th-hour-the","title":"11th Hour, The","platforms":["macintosh"],"games":["macintosh:11th-hour-the"]}
 {"id":"master-system:2-hap-in-1-moai-ui-bomul-david-ii","title":"2 Hap in 1 - Moai-ui Bomul + David II","platforms":["master-system"],"games":["master-system:2-hap-in-1-moai-ui-bomul-david-ii"]}
 {"id":"master-system:3-in-1-the-best-game-collection-a","title":"3 in 1 - The Best Game Collection (A)","developers":["Sega, Konami"],"platforms":["master-system"],"games":["master-system:3-in-1-the-best-game-collection-a"]}
 {"id":"master-system:3-in-1-the-best-game-collection-b","title":"3 in 1 - The Best Game Collection (B)","developers":["Sega, Konami"],"platforms":["master-system"],"games":["master-system:3-in-1-the-best-game-collection-b"]}
@@ -1317,32 +1271,44 @@
 {"id":"master-system:128-hap","title":"128 Hap","platforms":["master-system"],"games":["master-system:128-hap"]}
 {"id":"master-system:2048","title":"2048","platforms":["master-system"],"games":["master-system:2048"]}
 {"id":"master-system:2048-sms","title":"2048-SMS!","platforms":["master-system"],"games":["master-system:2048-sms"]}
+{"id":"mega-cd:3-ninjas-kick-back","title":"3 Ninjas Kick Back","platforms":["mega-cd"],"games":["mega-cd:3-ninjas-kick-back"]}
 {"id":"mega-cd:240p-test-suite","title":"240p Test Suite","platforms":["mega-cd"],"games":["mega-cd:240p-test-suite"]}
 {"id":"mega-drive:2-ciclopes-e-amigos-fight-game-winner-edition-new-challengers","title":"2 Ciclopes e Amigos - Fight Game - Winner Edition - New Challengers","platforms":["mega-drive"],"games":["mega-drive:2-ciclopes-e-amigos-fight-game-winner-edition-new-challengers"]}
 {"id":"mega-drive:3-block-match","title":"3 Block Match","platforms":["mega-drive"],"games":["mega-drive:3-block-match"]}
+{"id":"mega-drive:3-ninjas-kick-back","title":"3 Ninjas Kick Back","developers":["Malibu Interactive"],"platforms":["mega-drive"],"games":["mega-drive:3-ninjas-kick-back"]}
 {"id":"mega-drive:6-pak","title":"6-Pak","developers":["Sega"],"platforms":["mega-drive"],"games":["mega-drive:6-pak"]}
 {"id":"mega-drive:10-super-jogos","title":"10 Super Jogos","developers":["Sega, Epyx, Sonic Team"],"platforms":["mega-drive"],"games":["mega-drive:10-super-jogos"]}
 {"id":"mega-drive:14-in-1","title":"14-in-1","platforms":["mega-drive"],"games":["mega-drive:14-in-1"]}
+{"id":"mega-drive:16t","title":"16t","developers":["Sega CS1"],"platforms":["mega-drive"],"games":["mega-drive:16t"]}
 {"id":"mega-drive:30-years-of-nintendon-t","title":"30 Years of Nintendon't","platforms":["mega-drive"],"games":["mega-drive:30-years-of-nintendon-t"]}
 {"id":"mega-drive:99-balls","title":"99 Balls","platforms":["mega-drive"],"games":["mega-drive:99-balls"]}
 {"id":"mega-drive:240p-test-suite","title":"240p Test Suite","platforms":["mega-drive"],"games":["mega-drive:240p-test-suite"]}
+{"id":"mega-drive:688-attack-sub","title":"688 Attack Sub","developers":["MicroProse"],"platforms":["mega-drive"],"games":["mega-drive:688-attack-sub"]}
 {"id":"mega-duck:2nd-space","title":"2nd Space","platforms":["mega-duck"],"games":["mega-duck:2nd-space"]}
 {"id":"msx2:1942","title":"1942","platforms":["msx2"],"games":["msx2:1942"]}
 {"id":"msx:3-d-golf-simulation","title":"3-D Golf Simulation","platforms":["msx"],"games":["msx:3-d-golf-simulation"]}
 {"id":"msx:3d-tennis","title":"3D Tennis","platforms":["msx"],"games":["msx:3d-tennis"]}
+{"id":"msx:10-yard-fight","title":"10-Yard Fight","platforms":["msx"],"games":["msx:10-yard-fight"]}
+{"id":"msx:1942","title":"1942","platforms":["msx"],"games":["msx:1942"]}
 {"id":"mz-700:10-plays-for-mz-700","title":"10 Plays for MZ-700","platforms":["mz-700"],"games":["mz-700:10-plays-for-mz-700"]}
 {"id":"mz-700:10-plays-for-mz-700-2","title":"10 Plays for MZ-700","platforms":["mz-700"],"games":["mz-700:10-plays-for-mz-700-2"]}
 {"id":"mz-700:10-plays-for-mz-700-3","title":"10 Plays for MZ-700","platforms":["mz-700"],"games":["mz-700:10-plays-for-mz-700-3"]}
 {"id":"mz-700:10-plays-for-mz-700-4","title":"10 Plays for MZ-700","platforms":["mz-700"],"games":["mz-700:10-plays-for-mz-700-4"]}
 {"id":"n64:3d-model-rgb-test-program","title":"3D Model RGB Test Program","platforms":["n64"],"games":["n64:3d-model-rgb-test-program"]}
 {"id":"n64:007-the-world-is-not-enough","title":"007 - The World Is Not Enough","platforms":["n64"],"games":["n64:007-the-world-is-not-enough"]}
+{"id":"n64:40-winks","title":"40 Winks","platforms":["n64"],"games":["n64:40-winks"]}
+{"id":"n64:64-de-hakken-tamagotchi-minna-de-tamagotchi-world","title":"64 de Hakken!! Tamagotchi - Minna de Tamagotchi World","platforms":["n64"],"games":["n64:64-de-hakken-tamagotchi-minna-de-tamagotchi-world"]}
+{"id":"n64:64-hanafuda-tenshi-no-yakusoku","title":"64 Hanafuda - Tenshi no Yakusoku","platforms":["n64"],"games":["n64:64-hanafuda-tenshi-no-yakusoku"]}
 {"id":"n64:64-oozumou","title":"64 Oozumou","platforms":["n64"],"games":["n64:64-oozumou"]}
 {"id":"n64:64-oozumou-2","title":"64 Oozumou 2","platforms":["n64"],"games":["n64:64-oozumou-2"]}
+{"id":"n64:64-trump-collection-alice-no-wakuwaku-trump-world","title":"64 Trump Collection - Alice no Wakuwaku Trump World","platforms":["n64"],"games":["n64:64-trump-collection-alice-no-wakuwaku-trump-world"]}
 {"id":"n64:64gb-checker","title":"64GB Checker","platforms":["n64"],"games":["n64:64gb-checker"]}
 {"id":"n64:64noid","title":"64Noid","platforms":["n64"],"games":["n64:64noid"]}
 {"id":"n64:77a-special-edition","title":"77a Special Edition","platforms":["n64"],"games":["n64:77a-special-edition"]}
 {"id":"n64:240p-test-suite","title":"240p Test Suite","platforms":["n64"],"games":["n64:240p-test-suite"]}
+{"id":"n64:1080-snowboarding","title":"1080 Snowboarding","platforms":["n64"],"games":["n64:1080-snowboarding"]}
 {"id":"n64:2048","title":"2048","platforms":["n64"],"games":["n64:2048"]}
+{"id":"nds:8ballallstars","title":"8BallAllstars","platforms":["nds"],"games":["nds:8ballallstars"]}
 {"id":"nds:42-all-time-classics-checkers","title":"42 All-Time Classics - Checkers","platforms":["nds"],"games":["nds:42-all-time-classics-checkers"]}
 {"id":"nds:42-all-time-classics-darts","title":"42 All-Time Classics - Darts","platforms":["nds"],"games":["nds:42-all-time-classics-darts"]}
 {"id":"nds:42-all-time-classics-texas-hold-em","title":"42 All-Time Classics - Texas Hold'Em","platforms":["nds"],"games":["nds:42-all-time-classics-texas-hold-em"]}
@@ -1365,6 +1331,7 @@
 {"id":"nes:2-in-1-street-dance-hit-mouse","title":"2-in-1 - Street Dance + Hit Mouse","developers":["Nice Code Software"],"platforms":["nes"],"games":["nes:2-in-1-street-dance-hit-mouse"]}
 {"id":"nes:2-in-1-zhili-pintu-dudu-wawa-da-maoxian","title":"2-in-1 - Zhili Pintu + Dudu Wawa Da Maoxian","platforms":["nes"],"games":["nes:2-in-1-zhili-pintu-dudu-wawa-da-maoxian"]}
 {"id":"nes:2a03-puritans","title":"2A03 Puritans","platforms":["nes"],"games":["nes:2a03-puritans"]}
+{"id":"nes:3-d-worldrunner","title":"3-D WorldRunner","platforms":["nes"],"games":["nes:3-d-worldrunner"]}
 {"id":"nes:3-in-1","title":"3-in-1","developers":["Sugar Softec"],"platforms":["nes"],"games":["nes:3-in-1"]}
 {"id":"nes:3-in-1-2p-pak","title":"3-in-1 2p Pak","platforms":["nes"],"games":["nes:3-in-1-2p-pak"]}
 {"id":"nes:3-in-1-spartan-super-1998","title":"3-in-1 - Spartan Super 1998","platforms":["nes"],"games":["nes:3-in-1-spartan-super-1998"]}
@@ -1376,6 +1343,7 @@
 {"id":"nes:4-in-1-sn-406","title":"4-in-1 (SN 406)","platforms":["nes"],"games":["nes:4-in-1-sn-406"]}
 {"id":"nes:4-in-1-super-game","title":"4-in-1 Super Game","platforms":["nes"],"games":["nes:4-in-1-super-game"]}
 {"id":"nes:4-in-1-unsurpass-air-combat-series","title":"4-in-1 - Unsurpass Air-Combat Series","platforms":["nes"],"games":["nes:4-in-1-unsurpass-air-combat-series"]}
+{"id":"nes:4-nin-uchi-mahjong","title":"4 Nin Uchi Mahjong","platforms":["nes"],"games":["nes:4-nin-uchi-mahjong"]}
 {"id":"nes:4-play","title":"4-Play","platforms":["nes"],"games":["nes:4-play"]}
 {"id":"nes:4hued","title":"4hued","platforms":["nes"],"games":["nes:4hued"]}
 {"id":"nes:5-in-1-1993","title":"5-in-1 (1993)","platforms":["nes"],"games":["nes:5-in-1-1993"]}
@@ -1407,10 +1375,12 @@
 {"id":"nes:8-bit-xmas-2021","title":"8-BIT XMAS 2021","platforms":["nes"],"games":["nes:8-bit-xmas-2021"]}
 {"id":"nes:8-bit-xmas-2022","title":"8-BIT XMAS 2022","platforms":["nes"],"games":["nes:8-bit-xmas-2022"]}
 {"id":"nes:8-bit-xmas-2023","title":"8-BIT XMAS 2023","platforms":["nes"],"games":["nes:8-bit-xmas-2023"]}
+{"id":"nes:8-eyes","title":"8 Eyes","platforms":["nes"],"games":["nes:8-eyes"]}
 {"id":"nes:8bit-brix-design-studio","title":"8Bit Brix Design Studio","platforms":["nes"],"games":["nes:8bit-brix-design-studio"]}
 {"id":"nes:8bit-music-power-encore","title":"8Bit Music Power Encore","platforms":["nes"],"games":["nes:8bit-music-power-encore"]}
 {"id":"nes:8bit-riki-illustrations","title":"8Bit RIKI Illustrations","platforms":["nes"],"games":["nes:8bit-riki-illustrations"]}
 {"id":"nes:8bitpeoples-after-dark","title":"8bitpeoples - After Dark","platforms":["nes"],"games":["nes:8bitpeoples-after-dark"]}
+{"id":"nes:10-yard-fight","title":"10-Yard Fight","platforms":["nes"],"games":["nes:10-yard-fight"]}
 {"id":"nes:11-in-1-nes-musical-pack","title":"11-in-1 NES Musical Pack","platforms":["nes"],"games":["nes:11-in-1-nes-musical-pack"]}
 {"id":"nes:13-spook-hollow-road","title":"13 Spook Hollow Road","platforms":["nes"],"games":["nes:13-spook-hollow-road"]}
 {"id":"nes:15-in-1","title":"15-in-1","platforms":["nes"],"games":["nes:15-in-1"]}
@@ -1451,6 +1421,7 @@
 {"id":"nes:81ex","title":"81ex","platforms":["nes"],"games":["nes:81ex"]}
 {"id":"nes:82-in-1","title":"82-in-1","platforms":["nes"],"games":["nes:82-in-1"]}
 {"id":"nes:88-in-1","title":"88-in-1","platforms":["nes"],"games":["nes:88-in-1"]}
+{"id":"nes:89-dennou-kyuusei-uranai","title":"'89 Dennou Kyuusei Uranai","platforms":["nes"],"games":["nes:89-dennou-kyuusei-uranai"]}
 {"id":"nes:90-in-1-super-standard","title":"90-in-1 Super Standard","platforms":["nes"],"games":["nes:90-in-1-super-standard"]}
 {"id":"nes:93-zuixin-yizhi-chaoji-jinka-4-in-1","title":"'93 Zuixin Yizhi Chaoji Jinka 4-in-1","platforms":["nes"],"games":["nes:93-zuixin-yizhi-chaoji-jinka-4-in-1"]}
 {"id":"nes:99-crystals","title":"99 Crystals","platforms":["nes"],"games":["nes:99-crystals"]}
@@ -1476,11 +1447,14 @@
 {"id":"nes:400-in-1","title":"400-in-1","developers":["NTDEC"],"platforms":["nes"],"games":["nes:400-in-1"]}
 {"id":"nes:500","title":"500","platforms":["nes"],"games":["nes:500"]}
 {"id":"nes:500-in-1-unchained-melody","title":"500-in-1 - Unchained Melody","platforms":["nes"],"games":["nes:500-in-1-unchained-melody"]}
+{"id":"nes:720-degrees","title":"720 Degrees","platforms":["nes"],"games":["nes:720-degrees"]}
 {"id":"nes:777-lucky-bingo","title":"777 Lucky Bingo","developers":["Sachen"],"platforms":["nes"],"games":["nes:777-lucky-bingo"]}
 {"id":"nes:999-in-1","title":"999-in-1","platforms":["nes"],"games":["nes:999-in-1"]}
 {"id":"nes:1000-stars","title":"1000 Stars","platforms":["nes"],"games":["nes:1000-stars"]}
 {"id":"nes:1007-bolts","title":"1007 Bolts","platforms":["nes"],"games":["nes:1007-bolts"]}
 {"id":"nes:1200-in-1","title":"1200-in-1","platforms":["nes"],"games":["nes:1200-in-1"]}
+{"id":"nes:1942","title":"1942","platforms":["nes"],"games":["nes:1942"]}
+{"id":"nes:1943-the-battle-of-midway","title":"1943 - The Battle of Midway","platforms":["nes"],"games":["nes:1943-the-battle-of-midway"]}
 {"id":"nes:1991-du-ma-racing","title":"1991 Du Ma Racing","platforms":["nes"],"games":["nes:1991-du-ma-racing"]}
 {"id":"nes:1992-gaishi-190-in-1-hua-mian-xuan-guan","title":"1992 Gaishi 190-in-1 Hua Mian Xuan Guan","platforms":["nes"],"games":["nes:1992-gaishi-190-in-1-hua-mian-xuan-guan"]}
 {"id":"nes:1992-super-hik-3-in-1","title":"1992 Super HiK 3-in-1","platforms":["nes"],"games":["nes:1992-super-hik-3-in-1"]}
@@ -1490,6 +1464,7 @@
 {"id":"nes:1996-aoyunhui-jingji-ban-24-in-1","title":"1996 Aoyunhui Jingji Ban 24-in-1","platforms":["nes"],"games":["nes:1996-aoyunhui-jingji-ban-24-in-1"]}
 {"id":"nes:1996-yingyu-cai-3-in-1","title":"1996 Yingyu CAI 3-in-1","developers":["Fuzhou Waixing Computer Science & Technology Co. Ltd."],"platforms":["nes"],"games":["nes:1996-yingyu-cai-3-in-1"]}
 {"id":"nes:1997-super-hik-16-in-1","title":"1997 Super HIK 16-in-1","platforms":["nes"],"games":["nes:1997-super-hik-16-in-1"]}
+{"id":"nes:1999-hore-mitakotoka-seikimatsu","title":"1999 - Hore, Mitakotoka! Seikimatsu","platforms":["nes"],"games":["nes:1999-hore-mitakotoka-seikimatsu"]}
 {"id":"nes:2002-61-in-1","title":"2002 61-in-1","platforms":["nes"],"games":["nes:2002-61-in-1"]}
 {"id":"nes:2002-121-in-1","title":"2002 121-in-1","platforms":["nes"],"games":["nes:2002-121-in-1"]}
 {"id":"nes:2048","title":"2048","platforms":["nes"],"games":["nes:2048"]}
@@ -1650,7 +1625,10 @@
 {"id":"panasonic-m2:3do-m2-portfolio-os","title":"3DO M2 Portfolio OS","platforms":["panasonic-m2"],"games":["panasonic-m2:3do-m2-portfolio-os"]}
 {"id":"pc-engine-cd:3x3-eyes-sanjiyan-henjou","title":"3x3 Eyes - Sanjiyan Henjou","platforms":["pc-engine-cd"],"games":["pc-engine-cd:3x3-eyes-sanjiyan-henjou"]}
 {"id":"pc-engine-cd:240p-test-suite","title":"240p Test Suite","platforms":["pc-engine-cd"],"games":["pc-engine-cd:240p-test-suite"]}
+{"id":"pc-engine-cd:1552-tenka-tairan","title":"1552 Tenka Tairan","platforms":["pc-engine-cd"],"games":["pc-engine-cd:1552-tenka-tairan"]}
+{"id":"pc-engine:21-emon-mezase-hotel-ou","title":"21 Emon - Mezase! Hotel Ou","developers":["NEC Home Electronics"],"platforms":["pc-engine"],"games":["pc-engine:21-emon-mezase-hotel-ou"]}
 {"id":"pc-engine:240p-test-suite","title":"240p Test Suite","platforms":["pc-engine"],"games":["pc-engine:240p-test-suite"]}
+{"id":"pc-engine:1943-kai","title":"1943 Kai","developers":["Capcom"],"platforms":["pc-engine"],"games":["pc-engine:1943-kai"]}
 {"id":"pc:1-000-best-windows-games-50-classic-games","title":"1,000 Best Windows Games & 50 Classic Games","platforms":["pc"],"games":["pc:1-000-best-windows-games-50-classic-games"]}
 {"id":"pc:1-000-solitaire-games-pokeringo-bingo","title":"1,000 Solitaire Games & Pokeringo Bingo","platforms":["pc"],"games":["pc:1-000-solitaire-games-pokeringo-bingo"]}
 {"id":"pc:1-1-2-ritter-auf-der-suche-nach-der-hinreissenden-herzelinde","title":"1 1-2 Ritter - Auf der Suche nach der hinreissenden Herzelinde","platforms":["pc"],"games":["pc:1-1-2-ritter-auf-der-suche-nach-der-hinreissenden-herzelinde"]}
@@ -1683,6 +1661,7 @@
 {"id":"pc:3-blind-mice-a-remediation-game-for-improper-children-v3-0-0","title":"3 Blind Mice A Remediation Game for Improper Children (v3.0.0)","platforms":["pc"],"games":["pc:3-blind-mice-a-remediation-game-for-improper-children-v3-0-0"]}
 {"id":"pc:3-d-baukasten-fur-kleine-architekten","title":"3-D Baukasten fur kleine Architekten","platforms":["pc"],"games":["pc:3-d-baukasten-fur-kleine-architekten"]}
 {"id":"pc:3-d-body-adventure","title":"3-D Body Adventure","platforms":["pc"],"games":["pc:3-d-body-adventure"]}
+{"id":"pc:3-d-dinosaur-adventure","title":"3-D Dinosaur Adventure","platforms":["pc"],"games":["pc:3-d-dinosaur-adventure"]}
 {"id":"pc:3-d-hunting-2010","title":"3-D Hunting 2010","platforms":["pc"],"games":["pc:3-d-hunting-2010"]}
 {"id":"pc:3-d-tablesports","title":"3-D TableSports","platforms":["pc"],"games":["pc:3-d-tablesports"]}
 {"id":"pc:3-d-tetrimania","title":"3-D TetriMania","platforms":["pc"],"games":["pc:3-d-tetrimania"]}
@@ -1691,9 +1670,11 @@
 {"id":"pc:3-d-ultra-minigolf","title":"3-D Ultra Minigolf","platforms":["pc"],"games":["pc:3-d-ultra-minigolf"]}
 {"id":"pc:3-d-ultra-minigolf-deluxe","title":"3-D Ultra Minigolf Deluxe","platforms":["pc"],"games":["pc:3-d-ultra-minigolf-deluxe"]}
 {"id":"pc:3-d-ultra-nascar-pinball","title":"3-D Ultra NASCAR Pinball","platforms":["pc"],"games":["pc:3-d-ultra-nascar-pinball"]}
+{"id":"pc:3-d-ultra-pinball","title":"3-D Ultra Pinball","platforms":["pc"],"games":["pc:3-d-ultra-pinball"]}
 {"id":"pc:3-d-ultra-pinball-creep-night","title":"3-D Ultra Pinball - Creep Night","platforms":["pc"],"games":["pc:3-d-ultra-pinball-creep-night"]}
 {"id":"pc:3-d-ultra-pinball-der-vergessene-kontinent","title":"3-D Ultra Pinball - Der vergessene Kontinent","platforms":["pc"],"games":["pc:3-d-ultra-pinball-der-vergessene-kontinent"]}
 {"id":"pc:3-d-ultra-pinball-le-continent-perdu","title":"3-D Ultra Pinball - Le Continent Perdu","platforms":["pc"],"games":["pc:3-d-ultra-pinball-le-continent-perdu"]}
+{"id":"pc:3-d-ultra-pinball-the-lost-continent","title":"3-D Ultra Pinball - The Lost Continent","platforms":["pc"],"games":["pc:3-d-ultra-pinball-the-lost-continent"]}
 {"id":"pc:3-d-ultra-pinball-thrillride","title":"3-D Ultra Pinball - Thrillride","platforms":["pc"],"games":["pc:3-d-ultra-pinball-thrillride"]}
 {"id":"pc:3-d-ultra-pinball-turbo-racing","title":"3-D Ultra Pinball - Turbo Racing","platforms":["pc"],"games":["pc:3-d-ultra-pinball-turbo-racing"]}
 {"id":"pc:3-d-ultra-radio-control-racers","title":"3-D Ultra Radio Control Racers","platforms":["pc"],"games":["pc:3-d-ultra-radio-control-racers"]}
@@ -1704,6 +1685,7 @@
 {"id":"pc:3-mega-games-science-fiction-handbucher","title":"3 Mega Games - Science-Fiction - Handbucher","platforms":["pc"],"games":["pc:3-mega-games-science-fiction-handbucher"]}
 {"id":"pc:3-millennium-das-die-simulation","title":"3. Millennium, Das - Die Simulation","platforms":["pc"],"games":["pc:3-millennium-das-die-simulation"]}
 {"id":"pc:3-notki","title":"3 notki","platforms":["pc"],"games":["pc:3-notki"]}
+{"id":"pc:3-skulls-of-the-toltecs","title":"3 Skulls of the Toltecs","platforms":["pc"],"games":["pc:3-skulls-of-the-toltecs"]}
 {"id":"pc:3-stars-of-destiny","title":"3 Stars of Destiny","platforms":["pc"],"games":["pc:3-stars-of-destiny"]}
 {"id":"pc:3-stars-of-destiny-2","title":"3 Stars of Destiny","platforms":["pc"],"games":["pc:3-stars-of-destiny-2"]}
 {"id":"pc:3-top-egoshooter-games","title":"3 Top Egoshooter Games","platforms":["pc"],"games":["pc:3-top-egoshooter-games"]}
@@ -1741,6 +1723,7 @@
 {"id":"pc:3d-golf","title":"3D Golf","platforms":["pc"],"games":["pc:3d-golf"]}
 {"id":"pc:3d-golf-world-tournament","title":"3D Golf World Tournament","platforms":["pc"],"games":["pc:3d-golf-world-tournament"]}
 {"id":"pc:3d-kicker-die-tischfussball-simulation","title":"3D-Kicker - Die Tischfussball-Simulation","platforms":["pc"],"games":["pc:3d-kicker-die-tischfussball-simulation"]}
+{"id":"pc:3d-lemmings","title":"3D Lemmings","platforms":["pc"],"games":["pc:3d-lemmings"]}
 {"id":"pc:3d-lemmings-cd-teaser","title":"3D Lemmings - CD Teaser","platforms":["pc"],"games":["pc:3d-lemmings-cd-teaser"]}
 {"id":"pc:3d-lemmings-winterland","title":"3D Lemmings Winterland","platforms":["pc"],"games":["pc:3d-lemmings-winterland"]}
 {"id":"pc:3d-mahjongg","title":"3D Mahjongg","platforms":["pc"],"games":["pc:3d-mahjongg"]}
@@ -1789,11 +1772,14 @@
 {"id":"pc:4story","title":"4Story","platforms":["pc"],"games":["pc:4story"]}
 {"id":"pc:4t-robots","title":"4T-Robots","platforms":["pc"],"games":["pc:4t-robots"]}
 {"id":"pc:4th-and-inches-team-construction-disk","title":"4th and Inches - Team Construction Disk","platforms":["pc"],"games":["pc:4th-and-inches-team-construction-disk"]}
+{"id":"pc:4th-inches","title":"4th & Inches","platforms":["pc"],"games":["pc:4th-inches"]}
+{"id":"pc:4th-inches-2","title":"4th & Inches","platforms":["pc"],"games":["pc:4th-inches-2"]}
 {"id":"pc:4th-unit-act-3-the-dual-targets","title":"4th Unit Act. 3, The - Dual Targets","platforms":["pc"],"games":["pc:4th-unit-act-3-the-dual-targets"]}
 {"id":"pc:4th-unit-act-4-the-zero","title":"4th Unit Act. 4, The - Zero","platforms":["pc"],"games":["pc:4th-unit-act-4-the-zero"]}
 {"id":"pc:4th-unit-act-5-the-d-again","title":"4th Unit Act. 5, The - D-Again","platforms":["pc"],"games":["pc:4th-unit-act-5-the-d-again"]}
 {"id":"pc:4x4-challenge","title":"4x4 Challenge","platforms":["pc"],"games":["pc:4x4-challenge"]}
 {"id":"pc:4x4-evo","title":"4x4 Evo","platforms":["pc"],"games":["pc:4x4-evo"]}
+{"id":"pc:4x4-evo-2","title":"4x4 Evo 2","platforms":["pc"],"games":["pc:4x4-evo-2"]}
 {"id":"pc:4x4-evo-limited-edition","title":"4x4 Evo - Limited Edition","platforms":["pc"],"games":["pc:4x4-evo-limited-edition"]}
 {"id":"pc:4x4-hummer","title":"4x4 Hummer","platforms":["pc"],"games":["pc:4x4-hummer"]}
 {"id":"pc:5-days-a-stranger-special-edition","title":"5 Days a Stranger - Special Edition","platforms":["pc"],"games":["pc:5-days-a-stranger-special-edition"]}
@@ -1820,6 +1806,8 @@
 {"id":"pc:7-days-a-skeptic-special-edition","title":"7 Days a Skeptic - Special Edition","platforms":["pc"],"games":["pc:7-days-a-skeptic-special-edition"]}
 {"id":"pc:007-kvant-miloserdiya","title":"007 - Kvant Miloserdiya","platforms":["pc"],"games":["pc:007-kvant-miloserdiya"]}
 {"id":"pc:007-legends","title":"007 Legends","platforms":["pc"],"games":["pc:007-legends"]}
+{"id":"pc:007-nightfire","title":"007 - Nightfire","platforms":["pc"],"games":["pc:007-nightfire"]}
+{"id":"pc:007-quantum-of-solace","title":"007 - Quantum of Solace","platforms":["pc"],"games":["pc:007-quantum-of-solace"]}
 {"id":"pc:7-sins","title":"7 Sins","platforms":["pc"],"games":["pc:7-sins"]}
 {"id":"pc:7-tage-7-nachte","title":"7 Tage 7 Nachte","platforms":["pc"],"games":["pc:7-tage-7-nachte"]}
 {"id":"pc:7-wonders-ancient-alien-makeover","title":"7 Wonders Ancient Alien Makeover","platforms":["pc"],"games":["pc:7-wonders-ancient-alien-makeover"]}
@@ -1884,6 +1872,7 @@
 {"id":"pc:11-minut","title":"11 minut","platforms":["pc"],"games":["pc:11-minut"]}
 {"id":"pc:11gatsu-no-arcadia","title":"11gatsu no Arcadia","platforms":["pc"],"games":["pc:11gatsu-no-arcadia"]}
 {"id":"pc:11gatsu-no-arcadia-2","title":"11gatsu no Arcadia","platforms":["pc"],"games":["pc:11gatsu-no-arcadia-2"]}
+{"id":"pc:11th-hour-the","title":"11th Hour, The","platforms":["pc"],"games":["pc:11th-hour-the"]}
 {"id":"pc:12-game-compendium","title":"12 Game Compendium","platforms":["pc"],"games":["pc:12-game-compendium"]}
 {"id":"pc:12-labours-of-hercules","title":"12 Labours of Hercules","platforms":["pc"],"games":["pc:12-labours-of-hercules"]}
 {"id":"pc:12-labours-of-hercules-2","title":"12 Labours of Hercules","platforms":["pc"],"games":["pc:12-labours-of-hercules-2"]}
@@ -1920,6 +1909,7 @@
 {"id":"pc:18-wheels-of-steel-pedal-to-the-metal","title":"18 Wheels of Steel - Pedal to the Metal","platforms":["pc"],"games":["pc:18-wheels-of-steel-pedal-to-the-metal"]}
 {"id":"pc:20-000-leagues-the-adventure-continues","title":"20,000 Leagues - The Adventure Continues","platforms":["pc"],"games":["pc:20-000-leagues-the-adventure-continues"]}
 {"id":"pc:20-000-leghe-sotto-i-mari","title":"20.000 Leghe Sotto i Mari","platforms":["pc"],"games":["pc:20-000-leghe-sotto-i-mari"]}
+{"id":"pc:20-giant-games","title":"20 Giant Games","platforms":["pc"],"games":["pc:20-giant-games"]}
 {"id":"pc:20-hot-games-volume-1","title":"20 Hot Games Volume 1","platforms":["pc"],"games":["pc:20-hot-games-volume-1"]}
 {"id":"pc:20-juegos-deportivos","title":"20 Juegos Deportivos","platforms":["pc"],"games":["pc:20-juegos-deportivos"]}
 {"id":"pc:20-mega-games","title":"20 Mega Games","platforms":["pc"],"games":["pc:20-mega-games"]}
@@ -1996,6 +1986,7 @@
 {"id":"pc:99-spirits-2","title":"99 Spirits","platforms":["pc"],"games":["pc:99-spirits-2"]}
 {"id":"pc:99-spirits-3","title":"99 Spirits","platforms":["pc"],"games":["pc:99-spirits-3"]}
 {"id":"pc:100-000-games","title":"100,000 Games","platforms":["pc"],"games":["pc:100-000-games"]}
+{"id":"pc:100-000-pyramid-the","title":"$100,000 Pyramid, The","platforms":["pc"],"games":["pc:100-000-pyramid-the"]}
 {"id":"pc:100-action-arcade-games-vol-3","title":"100 Action Arcade Games Vol. 3","platforms":["pc"],"games":["pc:100-action-arcade-games-vol-3"]}
 {"id":"pc:100-action-arcade-games-vol-4","title":"100 Action Arcade Games Vol. 4","platforms":["pc"],"games":["pc:100-action-arcade-games-vol-4"]}
 {"id":"pc:100-amazing-kid-s-games","title":"100 Amazing Kid's Games","platforms":["pc"],"games":["pc:100-amazing-kid-s-games"]}
@@ -2089,6 +2080,7 @@
 {"id":"pc:555-games-xp-championship","title":"555 Games - XP Championship","platforms":["pc"],"games":["pc:555-games-xp-championship"]}
 {"id":"pc:650-mega-game-demos-collection-n-1","title":"650 Mega - Game Demos Collection n. 1","platforms":["pc"],"games":["pc:650-mega-game-demos-collection-n-1"]}
 {"id":"pc:650-mega-game-demos-collection-n-2","title":"650 Mega - Game Demos Collection n. 2","platforms":["pc"],"games":["pc:650-mega-game-demos-collection-n-2"]}
+{"id":"pc:688-attack-sub","title":"688 Attack Sub","platforms":["pc"],"games":["pc:688-attack-sub"]}
 {"id":"pc:700-000-games","title":"700,000 Games","platforms":["pc"],"games":["pc:700-000-games"]}
 {"id":"pc:707-great-games","title":"707 Great Games","platforms":["pc"],"games":["pc:707-great-games"]}
 {"id":"pc:707-legends-of-the-sky-the-simulator-collection","title":"707 Legends of the Sky - The Simulator Collection","platforms":["pc"],"games":["pc:707-legends-of-the-sky-the-simulator-collection"]}
@@ -2123,6 +2115,7 @@
 {"id":"pc:1602-a-d","title":"1602 A.D.","platforms":["pc"],"games":["pc:1602-a-d"]}
 {"id":"pc:1701-a-d","title":"1701 A.D.","platforms":["pc"],"games":["pc:1701-a-d"]}
 {"id":"pc:1701-a-d-the-sunken-dragon","title":"1701 A.D. - The Sunken Dragon","platforms":["pc"],"games":["pc:1701-a-d-the-sunken-dragon"]}
+{"id":"pc:1830-railroads-robber-barons","title":"1830 - Railroads & Robber Barons","platforms":["pc"],"games":["pc:1830-railroads-robber-barons"]}
 {"id":"pc:1849","title":"1849","platforms":["pc"],"games":["pc:1849"]}
 {"id":"pc:1849-2","title":"1849","platforms":["pc"],"games":["pc:1849-2"]}
 {"id":"pc:1849-3","title":"1849","platforms":["pc"],"games":["pc:1849-3"]}
@@ -2135,8 +2128,10 @@
 {"id":"pc:1916-der-unbekannte-krieg","title":"1916 - Der Unbekannte Krieg","platforms":["pc"],"games":["pc:1916-der-unbekannte-krieg"]}
 {"id":"pc:1916-der-unbekannte-krieg-2","title":"1916 - Der Unbekannte Krieg","platforms":["pc"],"games":["pc:1916-der-unbekannte-krieg-2"]}
 {"id":"pc:1942","title":"1942","platforms":["pc"],"games":["pc:1942"]}
+{"id":"pc:1942-the-pacific-air-war","title":"1942 - The Pacific Air War","platforms":["pc"],"games":["pc:1942-the-pacific-air-war"]}
 {"id":"pc:1942-the-pacific-air-war-gold","title":"1942 - The Pacific Air War Gold","platforms":["pc"],"games":["pc:1942-the-pacific-air-war-gold"]}
 {"id":"pc:1942-wing-baron","title":"1942 - Wing Baron","platforms":["pc"],"games":["pc:1942-wing-baron"]}
+{"id":"pc:1944-across-the-rhine","title":"1944 - Across the Rhine","platforms":["pc"],"games":["pc:1944-across-the-rhine"]}
 {"id":"pc:1944-battle-of-the-bulge","title":"1944 - Battle of the Bulge","platforms":["pc"],"games":["pc:1944-battle-of-the-bulge"]}
 {"id":"pc:1944-die-grosse-schlacht-in-den-ardennen","title":"1944 - Die Grosse Schlacht in den Ardennen","platforms":["pc"],"games":["pc:1944-die-grosse-schlacht-in-den-ardennen"]}
 {"id":"pc:1944-winterschlacht-in-den-ardennen","title":"1944 - Winterschlacht in den Ardennen","platforms":["pc"],"games":["pc:1944-winterschlacht-in-den-ardennen"]}
@@ -2156,6 +2151,7 @@
 {"id":"pc:2020-divided-nation","title":"2020 Divided Nation","platforms":["pc"],"games":["pc:2020-divided-nation"]}
 {"id":"pc:2020-divided-nation-2","title":"2020 - Divided Nation","platforms":["pc"],"games":["pc:2020-divided-nation-2"]}
 {"id":"pc:2236-a-d-universal-edition","title":"2236 A.D. - Universal Edition","platforms":["pc"],"games":["pc:2236-a-d-universal-edition"]}
+{"id":"pc:2400-ad","title":"2400 AD","platforms":["pc"],"games":["pc:2400-ad"]}
 {"id":"pc:2630-fourier-analyzer","title":"2630 Fourier Analyzer","platforms":["pc"],"games":["pc:2630-fourier-analyzer"]}
 {"id":"pc:3030-deathwar","title":"3030 Deathwar","platforms":["pc"],"games":["pc:3030-deathwar"]}
 {"id":"pc:3030-deathwar-v1-14","title":"3030 Deathwar (v1.14)","platforms":["pc"],"games":["pc:3030-deathwar-v1-14"]}
@@ -2220,30 +2216,83 @@
 {"id":"ps-mobile:25-invisible-mazes","title":"25 Invisible Mazes","platforms":["ps-mobile"],"games":["ps-mobile:25-invisible-mazes"]}
 {"id":"ps1:0-kara-no-mahjong-mahjong-youchien-tamago-gumi","title":"0 kara no Mahjong - Mahjong Youchien Tamago-gumi","platforms":["ps1"],"games":["ps1:0-kara-no-mahjong-mahjong-youchien-tamago-gumi"]}
 {"id":"ps1:0-kara-no-shougi-shougi-youchien-ayumi-gumi","title":"0 kara no Shougi - Shougi Youchien Ayumi-gumi","platforms":["ps1"],"games":["ps1:0-kara-no-shougi-shougi-youchien-ayumi-gumi"]}
+{"id":"ps1:1-on-1","title":"1 on 1","platforms":["ps1"],"games":["ps1:1-on-1"]}
+{"id":"ps1:1-on-1-2","title":"1 on 1","platforms":["ps1"],"games":["ps1:1-on-1-2"]}
+{"id":"ps1:2xtreme","title":"2Xtreme","platforms":["ps1"],"games":["ps1:2xtreme"]}
+{"id":"ps1:2xtreme-2","title":"2Xtreme","platforms":["ps1"],"games":["ps1:2xtreme-2"]}
+{"id":"ps1:3d-baseball","title":"3D Baseball","platforms":["ps1"],"games":["ps1:3d-baseball"]}
+{"id":"ps1:3d-lemmings","title":"3D Lemmings","platforms":["ps1"],"games":["ps1:3d-lemmings"]}
 {"id":"ps1:3d-shooting-tkool","title":"3D Shooting Tkool","platforms":["ps1"],"games":["ps1:3d-shooting-tkool"]}
+{"id":"ps1:3x3-eyes-kyuusei-koushu","title":"3x3 Eyes - Kyuusei Koushu","platforms":["ps1"],"games":["ps1:3x3-eyes-kyuusei-koushu"]}
 {"id":"ps1:3x3-eyes-tenrin-ou-genmu","title":"3x3 Eyes - Tenrin'ou Genmu","platforms":["ps1"],"games":["ps1:3x3-eyes-tenrin-ou-genmu"]}
+{"id":"ps1:3xtreme","title":"3Xtreme","platforms":["ps1"],"games":["ps1:3xtreme"]}
+{"id":"ps1:4-4-2-soccer","title":"4-4-2 Soccer","platforms":["ps1"],"games":["ps1:4-4-2-soccer"]}
+{"id":"ps1:5-star-racing","title":"5 Star Racing","platforms":["ps1"],"games":["ps1:5-star-racing"]}
+{"id":"ps1:007-racing","title":"007 Racing","platforms":["ps1"],"games":["ps1:007-racing"]}
+{"id":"ps1:007-the-world-is-not-enough","title":"007 - The World Is Not Enough","platforms":["ps1"],"games":["ps1:007-the-world-is-not-enough"]}
+{"id":"ps1:007-tomorrow-never-dies","title":"007 - Tomorrow Never Dies","platforms":["ps1"],"games":["ps1:007-tomorrow-never-dies"]}
 {"id":"ps1:10th-anniversary-memorial-save-data","title":"10th Anniversary Memorial Save Data","platforms":["ps1"],"games":["ps1:10th-anniversary-memorial-save-data"]}
 {"id":"ps1:16-tales-1","title":"16 Tales 1","platforms":["ps1"],"games":["ps1:16-tales-1"]}
 {"id":"ps1:16-tales-2","title":"16 Tales 2","platforms":["ps1"],"games":["ps1:16-tales-2"]}
 {"id":"ps1:16-tales-3","title":"16 Tales 3","platforms":["ps1"],"games":["ps1:16-tales-3"]}
 {"id":"ps1:16-tales-4","title":"16 Tales 4","platforms":["ps1"],"games":["ps1:16-tales-4"]}
 {"id":"ps1:19-ji-03-pun-ueno-hatsu-yakou-ressha","title":"19-ji 03-pun - Ueno-hatsu Yakou Ressha","platforms":["ps1"],"games":["ps1:19-ji-03-pun-ueno-hatsu-yakou-ressha"]}
+{"id":"ps1:40-winks","title":"40 Winks","platforms":["ps1"],"games":["ps1:40-winks"]}
+{"id":"ps1:40-winks-2","title":"40 Winks","platforms":["ps1"],"games":["ps1:40-winks-2"]}
+{"id":"ps1:40-winks-3","title":"40 Winks","platforms":["ps1"],"games":["ps1:40-winks-3"]}
+{"id":"ps1:40-winks-4","title":"40 Winks","platforms":["ps1"],"games":["ps1:40-winks-4"]}
+{"id":"ps1:70-s-robot-anime-geppy-x","title":"70's Robot Anime - Geppy-X","platforms":["ps1"],"games":["ps1:70-s-robot-anime-geppy-x"]}
 {"id":"ps1:70-s-robot-anime-geppy-x-the-super-boosted-armor","title":"70's Robot Anime - Geppy-X - The Super Boosted Armor","platforms":["ps1"],"games":["ps1:70-s-robot-anime-geppy-x-the-super-boosted-armor"]}
+{"id":"ps1:98-koushien","title":"'98 Koushien","platforms":["ps1"],"games":["ps1:98-koushien"]}
+{"id":"ps1:98-koushien-koukou-yakyuu-simulation","title":"'98 Koushien - Koukou Yakyuu Simulation","platforms":["ps1"],"games":["ps1:98-koushien-koukou-yakyuu-simulation"]}
+{"id":"ps1:99-koushien","title":"'99 Koushien","platforms":["ps1"],"games":["ps1:99-koushien"]}
+{"id":"ps1:99-koushien-2","title":"'99 Koushien","platforms":["ps1"],"games":["ps1:99-koushien-2"]}
+{"id":"ps1:100-man-yen-quiz-hunter","title":"100 Man Yen Quiz Hunter","platforms":["ps1"],"games":["ps1:100-man-yen-quiz-hunter"]}
+{"id":"ps1:360-three-sixty","title":"360 Three Sixty","platforms":["ps1"],"games":["ps1:360-three-sixty"]}
 {"id":"ps1:900x-golden-finger","title":"900X Golden Finger","platforms":["ps1"],"games":["ps1:900x-golden-finger"]}
+{"id":"ps1:2002-fifa-world-cup","title":"2002 FIFA World Cup","platforms":["ps1"],"games":["ps1:2002-fifa-world-cup"]}
+{"id":"ps1:10101-will-the-starship","title":"10101 - Will the Starship","platforms":["ps1"],"games":["ps1:10101-will-the-starship"]}
+{"id":"ps2:0-story","title":"0 Story","platforms":["ps2"],"games":["ps2:0-story"]}
+{"id":"ps2:3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate","title":"3-nen B-gumi Kinpachi Sensei - Densetsu no Kyoudan ni Tate!","platforms":["ps2"],"games":["ps2:3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate"]}
+{"id":"ps2:3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban","title":"3-nen B-gumi Kinpachi Sensei - Densetsu no Kyoudan ni Tate! Kanzenban","platforms":["ps2"],"games":["ps2:3-nen-b-gumi-kinpachi-sensei-densetsu-no-kyoudan-ni-tate-kanzenban"]}
 {"id":"ps2:3-title-special-disc-saru-get-you-2-popolocrois-hajimari-no-bouken-boku-no-natsuyasumi-2","title":"3 Title Special Disc - Saru! Get You! 2 & PoPoLoCrois - Hajimari no Bouken & Boku no Natsuyasumi 2","platforms":["ps2"],"games":["ps2:3-title-special-disc-saru-get-you-2-popolocrois-hajimari-no-bouken-boku-no-natsuyasumi-2"]}
 {"id":"ps2:3d-mahjong-janpai-tori","title":"3D Mahjong + Janpai Tori","platforms":["ps2"],"games":["ps2:3d-mahjong-janpai-tori"]}
 {"id":"ps2:3ldk-shiawase-ni-narou-yo","title":"3LDK - Shiawase ni Narou yo","platforms":["ps2"],"games":["ps2:3ldk-shiawase-ni-narou-yo"]}
+{"id":"ps2:4x4-evo","title":"4x4 Evo","platforms":["ps2"],"games":["ps2:4x4-evo"]}
+{"id":"ps2:4x4-evo-2","title":"4x4 Evo 2","platforms":["ps2"],"games":["ps2:4x4-evo-2"]}
+{"id":"ps2:4x4-evo-2-2","title":"4x4 Evo 2","platforms":["ps2"],"games":["ps2:4x4-evo-2-2"]}
 {"id":"ps2:6-gatsu-hatsubai-title-promotion-disc-aconcagua-boku-no-natsuyasumi-tvdj","title":"6-gatsu Hatsubai Title Promotion Disc - Aconcagua & Boku no Natsuyasumi & TVDJ","platforms":["ps2"],"games":["ps2:6-gatsu-hatsubai-title-promotion-disc-aconcagua-boku-no-natsuyasumi-tvdj"]}
 {"id":"ps2:7","title":"7","platforms":["ps2"],"games":["ps2:7"]}
+{"id":"ps2:007-agent-under-fire","title":"007 - Agent Under Fire","platforms":["ps2"],"games":["ps2:007-agent-under-fire"]}
+{"id":"ps2:7-blades","title":"7 Blades","platforms":["ps2"],"games":["ps2:7-blades"]}
+{"id":"ps2:007-everything-or-nothing","title":"007 - Everything or Nothing","platforms":["ps2"],"games":["ps2:007-everything-or-nothing"]}
+{"id":"ps2:007-everything-or-nothing-2","title":"007 - Everything or Nothing","platforms":["ps2"],"games":["ps2:007-everything-or-nothing-2"]}
+{"id":"ps2:007-from-russia-with-love","title":"007 - From Russia with Love","platforms":["ps2"],"games":["ps2:007-from-russia-with-love"]}
+{"id":"ps2:007-from-russia-with-love-2","title":"007 - From Russia with Love","platforms":["ps2"],"games":["ps2:007-from-russia-with-love-2"]}
+{"id":"ps2:007-from-russia-with-love-3","title":"007 - From Russia with Love","platforms":["ps2"],"games":["ps2:007-from-russia-with-love-3"]}
+{"id":"ps2:007-from-russia-with-love-4","title":"007 - From Russia with Love","platforms":["ps2"],"games":["ps2:007-from-russia-with-love-4"]}
+{"id":"ps2:007-nightfire","title":"007 - Nightfire","platforms":["ps2"],"games":["ps2:007-nightfire"]}
+{"id":"ps2:007-quantum-of-solace","title":"007 - Quantum of Solace","platforms":["ps2"],"games":["ps2:007-quantum-of-solace"]}
+{"id":"ps2:7-sins","title":"7 Sins","platforms":["ps2"],"games":["ps2:7-sins"]}
+{"id":"ps2:7-wonders-of-the-ancient-world","title":"7 Wonders of the Ancient World","platforms":["ps2"],"games":["ps2:7-wonders-of-the-ancient-world"]}
+{"id":"ps2:10-000-bullets","title":"10.000 Bullets","platforms":["ps2"],"games":["ps2:10-000-bullets"]}
 {"id":"ps2:10-pin-champions-alley","title":"10 Pin - Champions Alley","platforms":["ps2"],"games":["ps2:10-pin-champions-alley"]}
 {"id":"ps2:10th-anniversary-memorial-save-data","title":"10th Anniversary Memorial Save Data","platforms":["ps2"],"games":["ps2:10th-anniversary-memorial-save-data"]}
+{"id":"ps2:12riven-the-psi-climinal-of-integral","title":"12Riven - The Psi-Climinal of Integral","platforms":["ps2"],"games":["ps2:12riven-the-psi-climinal-of-integral"]}
+{"id":"ps2:18-wheeler-american-pro-trucker","title":"18 Wheeler - American Pro Trucker","platforms":["ps2"],"games":["ps2:18-wheeler-american-pro-trucker"]}
 {"id":"ps2:21-card-games","title":"21 Card Games","platforms":["ps2"],"games":["ps2:21-card-games"]}
+{"id":"ps2:24-the-game","title":"24 - The Game","platforms":["ps2"],"games":["ps2:24-the-game"]}
+{"id":"ps2:24-the-game-2","title":"24 - The Game","platforms":["ps2"],"games":["ps2:24-the-game-2"]}
+{"id":"ps2:25-to-life","title":"25 to Life","platforms":["ps2"],"games":["ps2:25-to-life"]}
+{"id":"ps2:50-cent-bulletproof","title":"50 Cent - Bulletproof","platforms":["ps2"],"games":["ps2:50-cent-bulletproof"]}
 {"id":"ps2:81diver","title":"81diver","platforms":["ps2"],"games":["ps2:81diver"]}
 {"id":"ps2:100-bullets","title":"100 Bullets","platforms":["ps2"],"games":["ps2:100-bullets"]}
 {"id":"ps2:120-yen-no-haru-120-yen-stories","title":"120 Yen no Haru - 120 Yen Stories","platforms":["ps2"],"games":["ps2:120-yen-no-haru-120-yen-stories"]}
+{"id":"ps2:187-ride-or-die","title":"187 - Ride or Die","platforms":["ps2"],"games":["ps2:187-ride-or-die"]}
 {"id":"ps2:989-sports","title":"989 Sports","platforms":["ps2"],"games":["ps2:989-sports"]}
 {"id":"ps2:1945-i-ii","title":"1945 I & II","platforms":["ps2"],"games":["ps2:1945-i-ii"]}
 {"id":"ps2:2000-2001-winter-lineup","title":"2000-2001 Winter Lineup","platforms":["ps2"],"games":["ps2:2000-2001-winter-lineup"]}
+{"id":"ps2:2002-fifa-world-cup","title":"2002 FIFA World Cup","platforms":["ps2"],"games":["ps2:2002-fifa-world-cup"]}
 {"id":"ps2:2002-natsu-no-osusume-soft-otameshi-disc","title":"2002 Natsu no Osusume Soft Otameshi Disc","platforms":["ps2"],"games":["ps2:2002-natsu-no-osusume-soft-otameshi-disc"]}
 {"id":"ps2:2003-nen-kaimaku-ganbare-kyuukai-ou-iwayuru-pro-yakyuu-desu-ne","title":"2003-nen Kaimaku - Ganbare Kyuukai-ou - Iwayuru Pro Yakyuu desu ne","platforms":["ps2"],"games":["ps2:2003-nen-kaimaku-ganbare-kyuukai-ou-iwayuru-pro-yakyuu-desu-ne"]}
 {"id":"ps3:2-unlimited-no-limit","title":"2 Unlimited - No Limit","platforms":["ps3"],"games":["ps3:2-unlimited-no-limit"]}
@@ -2253,20 +2302,37 @@
 {"id":"ps3:3-66-idu-fw","title":"3.66 IDU FW","platforms":["ps3"],"games":["ps3:3-66-idu-fw"]}
 {"id":"ps3:3-on-3-nhl-arcade","title":"3 on 3 NHL Arcade","platforms":["ps3"],"games":["ps3:3-on-3-nhl-arcade"]}
 {"id":"ps3:3d-collection","title":"3D Collection","platforms":["ps3"],"games":["ps3:3d-collection"]}
+{"id":"ps3:3d-dot-game-heroes","title":"3D Dot Game Heroes","platforms":["ps3"],"games":["ps3:3d-dot-game-heroes"]}
+{"id":"ps3:3d-ultra-mini-golf-adventures-2","title":"3D Ultra Mini Golf Adventures 2","platforms":["ps3"],"games":["ps3:3d-ultra-mini-golf-adventures-2"]}
 {"id":"ps3:3t-anything","title":"3T - Anything","platforms":["ps3"],"games":["ps3:3t-anything"]}
 {"id":"ps3:3t-anything-2","title":"3T - Anything","platforms":["ps3"],"games":["ps3:3t-anything-2"]}
 {"id":"ps3:4-elements-hd","title":"4 elements HD","platforms":["ps3"],"games":["ps3:4-elements-hd"]}
 {"id":"ps3:4-non-blondes-what-s-up","title":"4 Non Blondes - What's Up","platforms":["ps3"],"games":["ps3:4-non-blondes-what-s-up"]}
 {"id":"ps3:4-non-blondes-what-s-up-2","title":"4 Non Blondes - What's Up","platforms":["ps3"],"games":["ps3:4-non-blondes-what-s-up-2"]}
+{"id":"ps3:007-blood-stone","title":"007 - Blood Stone","platforms":["ps3"],"games":["ps3:007-blood-stone"]}
+{"id":"ps3:007-legends","title":"007 Legends","platforms":["ps3"],"games":["ps3:007-legends"]}
+{"id":"ps3:007-quantum-of-solace","title":"007 - Quantum of Solace","platforms":["ps3"],"games":["ps3:007-quantum-of-solace"]}
 {"id":"ps3:10cc-dreadlock-holiday","title":"10CC - Dreadlock Holiday","platforms":["ps3"],"games":["ps3:10cc-dreadlock-holiday"]}
 {"id":"ps3:40-principales-los-karaoke-party","title":"40 Principales, Los - Karaoke Party","platforms":["ps3"],"games":["ps3:40-principales-los-karaoke-party"]}
 {"id":"ps3:40-principales-los-karaoke-party-vol-2","title":"40 Principales, Los - Karaoke Party Vol. 2","platforms":["ps3"],"games":["ps3:40-principales-los-karaoke-party-vol-2"]}
+{"id":"ps3:50-cent-blood-on-the-sand","title":"50 Cent - Blood on the Sand","platforms":["ps3"],"games":["ps3:50-cent-blood-on-the-sand"]}
 {"id":"ps3:428-fuusa-sareta-shibuya-de","title":"428 - Fuusa Sareta Shibuya de","platforms":["ps3"],"games":["ps3:428-fuusa-sareta-shibuya-de"]}
 {"id":"ps3:442-come-on-england","title":"442 - Come On England","platforms":["ps3"],"games":["ps3:442-come-on-england"]}
 {"id":"ps3:1942-joint-strike","title":"1942 - Joint Strike","platforms":["ps3"],"games":["ps3:1942-joint-strike"]}
+{"id":"ps3:2010-fifa-world-cup-south-africa","title":"2010 FIFA World Cup South Africa","platforms":["ps3"],"games":["ps3:2010-fifa-world-cup-south-africa"]}
+{"id":"ps3:2014-fifa-world-cup-brazil","title":"2014 FIFA World Cup Brazil","platforms":["ps3"],"games":["ps3:2014-fifa-world-cup-brazil"]}
+{"id":"ps4:2dark","title":"2Dark","platforms":["ps4"],"games":["ps4:2dark"]}
 {"id":"ps4:3d-billiards-billiards-snooker","title":"3D Billiards - Billiards & Snooker","platforms":["ps4"],"games":["ps4:3d-billiards-billiards-snooker"]}
 {"id":"ps4:3d-mini-golf","title":"3D Mini Golf","platforms":["ps4"],"games":["ps4:3d-mini-golf"]}
+{"id":"ps4:7-days-to-die","title":"7 Days to Die","platforms":["ps4"],"games":["ps4:7-days-to-die"]}
 {"id":"ps4:8-bit-adventure-anthology-volume-1","title":"8-Bit Adventure Anthology - Volume 1","platforms":["ps4"],"games":["ps4:8-bit-adventure-anthology-volume-1"]}
+{"id":"ps4:8-bit-armies","title":"8-Bit Armies","platforms":["ps4"],"games":["ps4:8-bit-armies"]}
+{"id":"ps4:8-bit-hordes","title":"8-Bit Hordes","platforms":["ps4"],"games":["ps4:8-bit-hordes"]}
+{"id":"ps4:8-bit-invaders","title":"8-Bit Invaders!","platforms":["ps4"],"games":["ps4:8-bit-invaders"]}
+{"id":"ps4:8-to-glory-official-game-of-the-pbr","title":"8 to Glory - Official Game of the PBR","platforms":["ps4"],"games":["ps4:8-to-glory-official-game-of-the-pbr"]}
+{"id":"ps4:9-monkeys-of-shaolin","title":"9 Monkeys of Shaolin","platforms":["ps4"],"games":["ps4:9-monkeys-of-shaolin"]}
+{"id":"ps4:10-second-ninja-x","title":"10 Second Ninja X","platforms":["ps4"],"games":["ps4:10-second-ninja-x"]}
+{"id":"ps4:13-sentinels-aegis-rim","title":"13 Sentinels - Aegis Rim","platforms":["ps4"],"games":["ps4:13-sentinels-aegis-rim"]}
 {"id":"ps4:17-bit-platinum-pack-galak-z-the-void-skulls-of-the-shogun-bone-a-fide-edition","title":"17 Bit Platinum Pack - Galak-Z - The Void & Skulls of the Shogun - Bone-A-Fide Edition","platforms":["ps4"],"games":["ps4:17-bit-platinum-pack-galak-z-the-void-skulls-of-the-shogun-bone-a-fide-edition"]}
 {"id":"ps4:17bit-platinum-pack-galak-z-the-void-skulls-of-the-shogun-bone-a-fide-edition","title":"17bit Platinum Pack - Galak-Z - The Void & Skulls of The Shogun - Bone-A-Fide Edition","platforms":["ps4"],"games":["ps4:17bit-platinum-pack-galak-z-the-void-skulls-of-the-shogun-bone-a-fide-edition"]}
 {"id":"ps4:18-floors","title":"18 Floors","platforms":["ps4"],"games":["ps4:18-floors"]}
@@ -2274,14 +2340,29 @@
 {"id":"ps4:18-floors-continued","title":"18 Floors - Continued","platforms":["ps4"],"games":["ps4:18-floors-continued"]}
 {"id":"ps4:20xx","title":"20XX","platforms":["ps4"],"games":["ps4:20xx"]}
 {"id":"ps4:20xx-2","title":"20XX","platforms":["ps4"],"games":["ps4:20xx-2"]}
+{"id":"ps4:25th-ward-the-the-silver-case","title":"25th Ward, The - The Silver Case","platforms":["ps4"],"games":["ps4:25th-ward-the-the-silver-case"]}
+{"id":"ps4:88-heroes","title":"88 Heroes","platforms":["ps4"],"games":["ps4:88-heroes"]}
+{"id":"ps4:99vidas","title":"99Vidas","platforms":["ps4"],"games":["ps4:99vidas"]}
 {"id":"ps4:99vidas-the-last-battle-expansion-pack","title":"99Vidas - The Last Battle - Expansion Pack","platforms":["ps4"],"games":["ps4:99vidas-the-last-battle-expansion-pack"]}
+{"id":"ps4:428-shibuya-scramble","title":"428 - Shibuya Scramble","platforms":["ps4"],"games":["ps4:428-shibuya-scramble"]}
+{"id":"ps4:428-shibuya-scramble-2","title":"428 - Shibuya Scramble","platforms":["ps4"],"games":["ps4:428-shibuya-scramble-2"]}
+{"id":"ps4:428-shibuya-scramble-3","title":"428 - Shibuya Scramble","platforms":["ps4"],"games":["ps4:428-shibuya-scramble-3"]}
 {"id":"ps4:2045-tsuki-yori-the-butterfly-dream","title":"2045, Tsuki Yori - The Butterfly Dream","platforms":["ps4"],"games":["ps4:2045-tsuki-yori-the-butterfly-dream"]}
+{"id":"ps4:2064-read-only-memories","title":"2064 - Read Only Memories","platforms":["ps4"],"games":["ps4:2064-read-only-memories"]}
+{"id":"ps4:2064-read-only-memories-2","title":"2064 - Read Only Memories","platforms":["ps4"],"games":["ps4:2064-read-only-memories-2"]}
+{"id":"ps5:3d-billiards-pool-snooker","title":"3D Billiards - Pool & Snooker","platforms":["ps5"],"games":["ps5:3d-billiards-pool-snooker"]}
+{"id":"ps5:007-first-light","title":"007 First Light","platforms":["ps5"],"games":["ps5:007-first-light"]}
 {"id":"ps5:70-nendaifuu-robot-anime-geppy-x","title":"70-nendaifuu Robot Anime Geppy-X","platforms":["ps5"],"games":["ps5:70-nendaifuu-robot-anime-geppy-x"]}
 {"id":"psp:0-ji-no-kane-to-cinderella-halloween-wedding","title":"0-ji no Kane to Cinderella - Halloween Wedding","platforms":["psp"],"games":["psp:0-ji-no-kane-to-cinderella-halloween-wedding"]}
 {"id":"psp:0-ji-no-kane-to-cinderella-halloween-wedding-2","title":"0-Ji no Kane to Cinderella - Halloween Wedding","platforms":["psp"],"games":["psp:0-ji-no-kane-to-cinderella-halloween-wedding-2"]}
 {"id":"psp:2-fast-2-furious","title":"2 Fast 2 Furious","platforms":["psp"],"games":["psp:2-fast-2-furious"]}
 {"id":"psp:2-games-in-1-archer-maclean-s-mercury-mercury-meltdown","title":"2 Games in 1! Archer Maclean's Mercury & Mercury Meltdown","platforms":["psp"],"games":["psp:2-games-in-1-archer-maclean-s-mercury-mercury-meltdown"]}
 {"id":"psp:2-games-in-1-archer-maclean-s-mercury-mercury-meltdown-2","title":"2 Games in 1! - Archer Maclean's Mercury & Mercury Meltdown","platforms":["psp"],"games":["psp:2-games-in-1-archer-maclean-s-mercury-mercury-meltdown-2"]}
+{"id":"psp:2d-adventures-of-rotating-octopus-character-the","title":"2D Adventures of Rotating Octopus Character, The","platforms":["psp"],"games":["psp:2d-adventures-of-rotating-octopus-character-the"]}
+{"id":"psp:2d-adventures-of-rotating-octopus-character-the-2","title":"2D Adventures of Rotating Octopus Character, The","platforms":["psp"],"games":["psp:2d-adventures-of-rotating-octopus-character-the-2"]}
+{"id":"psp:2d-adventures-of-rotating-octopus-character-the-3","title":"2D Adventures of Rotating Octopus Character, The","platforms":["psp"],"games":["psp:2d-adventures-of-rotating-octopus-character-the-3"]}
+{"id":"psp:2d-adventures-of-rotating-octopus-character-the-4","title":"2D Adventures of Rotating Octopus Character, The","platforms":["psp"],"games":["psp:2d-adventures-of-rotating-octopus-character-the-4"]}
+{"id":"psp:2xtreme","title":"2Xtreme","platforms":["psp"],"games":["psp:2xtreme"]}
 {"id":"psp:3-2-1-supercrash","title":"3,2,1... SuperCrash!","platforms":["psp"],"games":["psp:3-2-1-supercrash"]}
 {"id":"psp:3-2-1-supercrash-2","title":"3,2,1... SuperCrash!","platforms":["psp"],"games":["psp:3-2-1-supercrash-2"]}
 {"id":"psp:3-2-1-supercrash-3","title":"3 2 1 - Supercrash!","platforms":["psp"],"games":["psp:3-2-1-supercrash-3"]}
@@ -2292,6 +2373,15 @@
 {"id":"psp:3d-twist-match-3","title":"3D Twist & Match","platforms":["psp"],"games":["psp:3d-twist-match-3"]}
 {"id":"psp:3d-twist-match-4","title":"3D Twist & Match","platforms":["psp"],"games":["psp:3d-twist-match-4"]}
 {"id":"psp:3d-twist-match-5","title":"3D Twist & Match","platforms":["psp"],"games":["psp:3d-twist-match-5"]}
+{"id":"psp:3rd-birthday-the","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the"]}
+{"id":"psp:3rd-birthday-the-2","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-2"]}
+{"id":"psp:3rd-birthday-the-3","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-3"]}
+{"id":"psp:3rd-birthday-the-4","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-4"]}
+{"id":"psp:3rd-birthday-the-5","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-5"]}
+{"id":"psp:3rd-birthday-the-6","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-6"]}
+{"id":"psp:3rd-birthday-the-7","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-7"]}
+{"id":"psp:3rd-birthday-the-8","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-8"]}
+{"id":"psp:3rd-birthday-the-9","title":"3rd Birthday, The","platforms":["psp"],"games":["psp:3rd-birthday-the-9"]}
 {"id":"psp:3xtreme","title":"3Xtreme","platforms":["psp"],"games":["psp:3xtreme"]}
 {"id":"psp:4x4-jam","title":"4x4 Jam","platforms":["psp"],"games":["psp:4x4-jam"]}
 {"id":"psp:4x4-jam-2","title":"4x4 Jam","platforms":["psp"],"games":["psp:4x4-jam-2"]}
@@ -2307,11 +2397,17 @@
 {"id":"psp:5-in-1-solitaire-4","title":"5-in-1 Solitaire","platforms":["psp"],"games":["psp:5-in-1-solitaire-4"]}
 {"id":"psp:7-at-one-stroke","title":"7 at One Stroke","platforms":["psp"],"games":["psp:7-at-one-stroke"]}
 {"id":"psp:7-at-one-stroke-umd-demo-by-sony-dce","title":"7 At One Stroke - UMD Demo by Sony DCE","platforms":["psp"],"games":["psp:7-at-one-stroke-umd-demo-by-sony-dce"]}
+{"id":"psp:007-from-russia-with-love","title":"007 - From Russia with Love","platforms":["psp"],"games":["psp:007-from-russia-with-love"]}
+{"id":"psp:007-from-russia-with-love-2","title":"007 - From Russia with Love","platforms":["psp"],"games":["psp:007-from-russia-with-love-2"]}
 {"id":"psp:007-racing","title":"007 Racing","platforms":["psp"],"games":["psp:007-racing"]}
 {"id":"psp:7-seconds","title":"7 Seconds","platforms":["psp"],"games":["psp:7-seconds"]}
 {"id":"psp:7-seconds-2","title":"7 Seconds","platforms":["psp"],"games":["psp:7-seconds-2"]}
 {"id":"psp:007-the-world-is-not-enough","title":"007 - The World is not Enough","platforms":["psp"],"games":["psp:007-the-world-is-not-enough"]}
 {"id":"psp:007-tomorrow-never-dies","title":"007 - Tomorrow Never Dies","platforms":["psp"],"games":["psp:007-tomorrow-never-dies"]}
+{"id":"psp:7-wonders-of-the-ancient-world","title":"7 Wonders of the Ancient World","platforms":["psp"],"games":["psp:7-wonders-of-the-ancient-world"]}
+{"id":"psp:7-wonders-of-the-ancient-world-2","title":"7 Wonders of the Ancient World","platforms":["psp"],"games":["psp:7-wonders-of-the-ancient-world-2"]}
+{"id":"psp:7-wonders-of-the-ancient-world-3","title":"7 Wonders of the Ancient World","platforms":["psp"],"games":["psp:7-wonders-of-the-ancient-world-3"]}
+{"id":"psp:7-wonders-of-the-ancient-world-4","title":"7 Wonders of the Ancient World","platforms":["psp"],"games":["psp:7-wonders-of-the-ancient-world-4"]}
 {"id":"psp:7th-dragon-2020","title":"7th Dragon 2020","platforms":["psp"],"games":["psp:7th-dragon-2020"]}
 {"id":"psp:7th-dragon-2020-2","title":"7th Dragon 2020","platforms":["psp"],"games":["psp:7th-dragon-2020-2"]}
 {"id":"psp:7th-dragon-2020-3","title":"7th Dragon 2020","platforms":["psp"],"games":["psp:7th-dragon-2020-3"]}
@@ -2346,12 +2442,21 @@
 {"id":"psp:30-days-of-night","title":"30 Days of Night","platforms":["psp"],"games":["psp:30-days-of-night"]}
 {"id":"psp:30-days-of-night-2","title":"30 Days of Night","platforms":["psp"],"games":["psp:30-days-of-night-2"]}
 {"id":"psp:36-quai-des-orfevres","title":"36, Quai des Orfevres","platforms":["psp"],"games":["psp:36-quai-des-orfevres"]}
+{"id":"psp:40-winks","title":"40 Winks","platforms":["psp"],"games":["psp:40-winks"]}
 {"id":"psp:50-cent-bulletproof-g-unit-edition","title":"50 Cent - Bulletproof - G-Unit Edition","platforms":["psp"],"games":["psp:50-cent-bulletproof-g-unit-edition"]}
 {"id":"psp:50-cent-bulletproof-g-unit-edition-2","title":"50 Cent - Bulletproof - G-Unit Edition","platforms":["psp"],"games":["psp:50-cent-bulletproof-g-unit-edition-2"]}
 {"id":"psp:50-cent-the-massacre-special-edition","title":"50 Cent - The Massacre (Special Edition)","platforms":["psp"],"games":["psp:50-cent-the-massacre-special-edition"]}
 {"id":"psp:50-first-dates","title":"50 First Dates","platforms":["psp"],"games":["psp:50-first-dates"]}
 {"id":"psp:77-beyond-the-milky-way","title":"77 - Beyond the Milky Way","platforms":["psp"],"games":["psp:77-beyond-the-milky-way"]}
 {"id":"psp:77-beyond-the-milky-way-2","title":"77 - Beyond the Milky Way","platforms":["psp"],"games":["psp:77-beyond-the-milky-way-2"]}
+{"id":"psp:100-man-ton-no-barabara","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara"]}
+{"id":"psp:100-man-ton-no-barabara-2","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-2"]}
+{"id":"psp:100-man-ton-no-barabara-3","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-3"]}
+{"id":"psp:100-man-ton-no-barabara-4","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-4"]}
+{"id":"psp:100-man-ton-no-barabara-5","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-5"]}
+{"id":"psp:100-man-ton-no-barabara-6","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-6"]}
+{"id":"psp:100-man-ton-no-barabara-7","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-7"]}
+{"id":"psp:100-man-ton-no-barabara-8","title":"100-Man Ton no Barabara","platforms":["psp"],"games":["psp:100-man-ton-no-barabara-8"]}
 {"id":"psp:101-in-1-megamix","title":"101 in 1 Megamix","platforms":["psp"],"games":["psp:101-in-1-megamix"]}
 {"id":"psp:101-in-1-megamix-2","title":"101 in 1 Megamix","platforms":["psp"],"games":["psp:101-in-1-megamix-2"]}
 {"id":"psp:101-in-1-megamix-3","title":"101 in 1 Megamix","platforms":["psp"],"games":["psp:101-in-1-megamix-3"]}
@@ -2360,21 +2465,47 @@
 {"id":"psp:101-in-1-megamix-6","title":"101 in 1 Megamix","platforms":["psp"],"games":["psp:101-in-1-megamix-6"]}
 {"id":"psp:250-classic-goals","title":"250 Classic Goals","platforms":["psp"],"games":["psp:250-classic-goals"]}
 {"id":"psp:300","title":"300","platforms":["psp"],"games":["psp:300"]}
+{"id":"psp:300-march-to-glory","title":"300 - March to Glory","platforms":["psp"],"games":["psp:300-march-to-glory"]}
+{"id":"psp:300-march-to-glory-2","title":"300 - March to Glory","platforms":["psp"],"games":["psp:300-march-to-glory-2"]}
+{"id":"psp:300-march-to-glory-3","title":"300 - March to Glory","platforms":["psp"],"games":["psp:300-march-to-glory-3"]}
+{"id":"psp:300-march-to-glory-4","title":"300 - March to Glory","platforms":["psp"],"games":["psp:300-march-to-glory-4"]}
 {"id":"psp:428-fuusa-sareta-shibuya-de","title":"428 - Fuusa Sareta Shibuya de","platforms":["psp"],"games":["psp:428-fuusa-sareta-shibuya-de"]}
 {"id":"psp:428-fuusa-sareta-shibuya-de-2","title":"428 - Fuusa Sareta Shibuya de","platforms":["psp"],"games":["psp:428-fuusa-sareta-shibuya-de-2"]}
 {"id":"psp:428-fuusa-sareta-shibuya-de-3","title":"428 - Fuusa Sareta Shibuya de","platforms":["psp"],"games":["psp:428-fuusa-sareta-shibuya-de-3"]}
 {"id":"psp:428-fuusa-sareta-shibuya-de-4","title":"428 - Fuusa Sareta Shibuya de","platforms":["psp"],"games":["psp:428-fuusa-sareta-shibuya-de-4"]}
+{"id":"psp:1000-tiny-claws","title":"1000 Tiny Claws","platforms":["psp"],"games":["psp:1000-tiny-claws"]}
+{"id":"psp:1000-tiny-claws-2","title":"1000 Tiny Claws","platforms":["psp"],"games":["psp:1000-tiny-claws-2"]}
+{"id":"psp:1000-tiny-claws-3","title":"1000 Tiny Claws","platforms":["psp"],"games":["psp:1000-tiny-claws-3"]}
+{"id":"psp:1000-tiny-claws-4","title":"1000 Tiny Claws","platforms":["psp"],"games":["psp:1000-tiny-claws-4"]}
+{"id":"psp:2010-fifa-world-cup-south-africa","title":"2010 FIFA World Cup South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-2","title":"2010 FIFA World Cup - South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-2"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-3","title":"2010 FIFA World Cup South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-3"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-4","title":"2010 FIFA World Cup South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-4"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-5","title":"2010 FIFA World Cup South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-5"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-6","title":"2010 FIFA World Cup South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-6"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-7","title":"2010 FIFA World Cup - South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-7"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-8","title":"2010 FIFA World Cup - South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-8"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-9","title":"2010 FIFA World Cup - South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-9"]}
+{"id":"psp:2010-fifa-world-cup-south-africa-10","title":"2010 FIFA World Cup - South Africa","platforms":["psp"],"games":["psp:2010-fifa-world-cup-south-africa-10"]}
 {"id":"satellaview:3-ji-no-wide-shou-5-gatsugou","title":"3-ji no Wide Shou - 5 Gatsugou","platforms":["satellaview"],"games":["satellaview:3-ji-no-wide-shou-5-gatsugou"]}
 {"id":"satellaview:3-ji-no-wide-shou-6-gatsugou","title":"3-ji no Wide Shou - 6 Gatsugou","platforms":["satellaview"],"games":["satellaview:3-ji-no-wide-shou-6-gatsugou"]}
 {"id":"satellaview:3-ji-no-wide-shou-11-gatsugou","title":"3-ji no Wide Shou - 11 Gatsugou","platforms":["satellaview"],"games":["satellaview:3-ji-no-wide-shou-11-gatsugou"]}
 {"id":"saturn:2do-aru-koto-wa-sando-r","title":"2do Aru Koto wa Sando R","platforms":["saturn"],"games":["saturn:2do-aru-koto-wa-sando-r"]}
+{"id":"saturn:2tax-gold","title":"2Tax Gold","platforms":["saturn"],"games":["saturn:2tax-gold"]}
+{"id":"saturn:3d-baseball","title":"3D Baseball","platforms":["saturn"],"games":["saturn:3d-baseball"]}
+{"id":"saturn:3d-lemmings","title":"3D Lemmings","platforms":["saturn"],"games":["saturn:3d-lemmings"]}
+{"id":"saturn:3x3-eyes-kyuusei-koushu-s","title":"3x3 Eyes - Kyuusei Koushu S","platforms":["saturn"],"games":["saturn:3x3-eyes-kyuusei-koushu-s"]}
+{"id":"saturn:6-inch-my-darling","title":"6 Inch My Darling","platforms":["saturn"],"games":["saturn:6-inch-my-darling"]}
 {"id":"sg-1000:007-james-bond","title":"007 James Bond","platforms":["sg-1000"],"games":["sg-1000:007-james-bond"]}
+{"id":"snes:3-ninjas-kick-back","title":"3 Ninjas Kick Back","developers":["Malibu Interactive"],"platforms":["snes"],"games":["snes:3-ninjas-kick-back"]}
 {"id":"snes:3x3-eyes-juuma-houkan","title":"3x3 Eyes - Juuma Houkan","developers":["System Supply N-Tech"],"platforms":["snes"],"games":["snes:3x3-eyes-juuma-houkan"]}
 {"id":"snes:3x3-eyes-seima-kourinden","title":"3x3 Eyes - Seima Kourinden","developers":["Nova Games"],"platforms":["snes"],"games":["snes:3x3-eyes-seima-kourinden"]}
 {"id":"snes:4-nin-shougi","title":"4-nin Shougi","developers":["Planning Office Wada"],"platforms":["snes"],"games":["snes:4-nin-shougi"]}
+{"id":"snes:7th-saga-the","title":"7th Saga, The","developers":["Produce"],"platforms":["snes"],"games":["snes:7th-saga-the"]}
 {"id":"snes:16-bit-xmas-2011-christmas-craze","title":"16 BIT XMAS 2011 - Christmas Craze","platforms":["snes"],"games":["snes:16-bit-xmas-2011-christmas-craze"]}
 {"id":"snes:16-bit-xmas-2012-snowball-fight","title":"16 BIT XMAS 2012 - Snowball Fight","platforms":["snes"],"games":["snes:16-bit-xmas-2012-snowball-fight"]}
 {"id":"snes:16-zhang-mahjong-ii-xingzuo-nulang-pian","title":"16 Zhang Mahjong II - Xingzuo Nulang Pian","platforms":["snes"],"games":["snes:16-zhang-mahjong-ii-xingzuo-nulang-pian"]}
+{"id":"snes:90-minutes-european-prime-goal","title":"90 Minutes - European Prime Goal","developers":["Namco"],"platforms":["snes"],"games":["snes:90-minutes-european-prime-goal"]}
 {"id":"snes:96-zenkoku-koukou-soccer-senshuken","title":"'96 Zenkoku Koukou Soccer Senshuken","developers":["Magical Company"],"platforms":["snes"],"games":["snes:96-zenkoku-koukou-soccer-senshuken"]}
 {"id":"snes:240p-test-suite","title":"240p Test Suite","platforms":["snes"],"games":["snes:240p-test-suite"]}
 {"id":"snes:2048","title":"2048","platforms":["snes"],"games":["snes:2048"]}
@@ -2390,7 +2521,13 @@
 {"id":"vg-scans:71213-fun-pack-bad-cop-instructions","title":"71213 Fun Pack - Bad Cop - Instructions","platforms":["vg-scans"],"games":["vg-scans:71213-fun-pack-bad-cop-instructions"]}
 {"id":"virtual-boy:3-d-battlesnake","title":"3-D BattleSnake","developers":["DogP"],"platforms":["virtual-boy"],"games":["virtual-boy:3-d-battlesnake"]}
 {"id":"virtual-boy:3d-crosswords","title":"3D Crosswords","developers":["VirtualChris"],"platforms":["virtual-boy"],"games":["virtual-boy:3d-crosswords"]}
+{"id":"wii-u:3-souls","title":"3 Souls","platforms":["wii-u"],"games":["wii-u:3-souls"]}
+{"id":"wii-u:007-legends","title":"007 Legends","platforms":["wii-u"],"games":["wii-u:007-legends"]}
+{"id":"wii-u:99moves","title":"99Moves","platforms":["wii-u"],"games":["wii-u:99moves"]}
+{"id":"wii-u:140","title":"140","platforms":["wii-u"],"games":["wii-u:140"]}
+{"id":"wii-u:360-breakout","title":"360 Breakout","platforms":["wii-u"],"games":["wii-u:360-breakout"]}
 {"id":"wii-u:1080-teneighty-snowboarding","title":"1080 TenEighty Snowboarding","platforms":["wii-u"],"games":["wii-u:1080-teneighty-snowboarding"]}
+{"id":"wii-u:6180-the-moon","title":"6180 - The Moon","platforms":["wii-u"],"games":["wii-u:6180-the-moon"]}
 {"id":"wii-u:79883-disc-cat-i-rtl-jan-13-usa","title":"79883 - DISC, CAT-I RTL JAN '13 USA","platforms":["wii-u"],"games":["wii-u:79883-disc-cat-i-rtl-jan-13-usa"]}
 {"id":"wii-u:81641-disc-cat-i-pikmin-3-eventrtlcanusa","title":"81641 - DISC, CAT-I PIKMIN 3 EVENTRTLCANUSA","platforms":["wii-u"],"games":["wii-u:81641-disc-cat-i-pikmin-3-eventrtlcanusa"]}
 {"id":"wii-u:81642-disc-cat-i-pikmin-3-post-rtl","title":"81642 - DISC, CAT-I PIKMIN 3 POST RTL","platforms":["wii-u"],"games":["wii-u:81642-disc-cat-i-pikmin-3-post-rtl"]}
@@ -2410,13 +2547,19 @@
 {"id":"wii-u:0103771-disc-cat-i-rtl-mar-16-usa-pt","title":"0103771 - DISC, CAT-I RTL MAR '16 USA-PT","platforms":["wii-u"],"games":["wii-u:0103771-disc-cat-i-rtl-mar-16-usa-pt"]}
 {"id":"wii-u:0103794-disc-cat-i-rtl-mar-16-1-2-ltn-fl","title":"0103794 - DISC, CAT-I RTL MAR '16 #1-2 LTN-FL","platforms":["wii-u"],"games":["wii-u:0103794-disc-cat-i-rtl-mar-16-1-2-ltn-fl"]}
 {"id":"wii-u:104571-disc-cat-i-rtl-oct-16-usa-pt","title":"104571 - Disc, CAT-I RTL OCT '16 USA-PT","platforms":["wii-u"],"games":["wii-u:104571-disc-cat-i-rtl-oct-16-usa-pt"]}
+{"id":"wii:1-000-000-pyramid-the","title":"$1,000,000 Pyramid, The","platforms":["wii"],"games":["wii:1-000-000-pyramid-the"]}
 {"id":"wii:2-in-1-meine-tierpension-meine-tiersprechstunde","title":"2 in 1 - Meine Tierpension + Meine Tiersprechstunde","platforms":["wii"],"games":["wii:2-in-1-meine-tierpension-meine-tiersprechstunde"]}
 {"id":"wii:2-in-1-pony-friends-2-my-riding-stables-life-with-horses","title":"2 in 1 - Pony Friends 2 + My Riding Stables - Life with Horses","platforms":["wii"],"games":["wii:2-in-1-pony-friends-2-my-riding-stables-life-with-horses"]}
+{"id":"wii:007-quantum-of-solace","title":"007 - Quantum of Solace","platforms":["wii"],"games":["wii:007-quantum-of-solace"]}
+{"id":"wii:10-minute-solution","title":"10 Minute Solution","platforms":["wii"],"games":["wii:10-minute-solution"]}
 {"id":"wii:40-principales-los-karaoke-party","title":"40 Principales, Los - Karaoke Party","platforms":["wii"],"games":["wii:40-principales-los-karaoke-party"]}
 {"id":"wii:40-principales-los-karaoke-party-vol-2","title":"40 Principales, Los - Karaoke Party Vol. 2","platforms":["wii"],"games":["wii:40-principales-los-karaoke-party-vol-2"]}
+{"id":"wii:101-in-1-party-megamix","title":"101-in-1 Party Megamix","platforms":["wii"],"games":["wii:101-in-1-party-megamix"]}
+{"id":"wii:101-in-1-sports-party-megamix","title":"101-in-1 Sports Party Megamix","platforms":["wii"],"games":["wii:101-in-1-sports-party-megamix"]}
 {"id":"wii:428-fuusa-sareta-shibuya-de","title":"428 - Fuusa Sareta Shibuya de","platforms":["wii"],"games":["wii:428-fuusa-sareta-shibuya-de"]}
 {"id":"wii:428-fuusa-sareta-shibuya-de-2","title":"428 - Fuusa Sareta Shibuya de","platforms":["wii"],"games":["wii:428-fuusa-sareta-shibuya-de-2"]}
 {"id":"wii:428-fuusa-sareta-shibuya-de-3","title":"428 - Fuusa Sareta Shibuya de","platforms":["wii"],"games":["wii:428-fuusa-sareta-shibuya-de-3"]}
+{"id":"wii:2010-fifa-world-cup-south-africa","title":"2010 FIFA World Cup South Africa","platforms":["wii"],"games":["wii:2010-fifa-world-cup-south-africa"]}
 {"id":"wonderswan-color:3d-othello","title":"3D Othello","platforms":["wonderswan-color"],"games":["wonderswan-color:3d-othello"]}
 {"id":"wonderswan-color:4-koma-tv","title":"4 Koma TV","platforms":["wonderswan-color"],"games":["wonderswan-color:4-koma-tv"]}
 {"id":"wonderswan-color:12-dots-text-viewer","title":"12 Dots Text Viewer","platforms":["wonderswan-color"],"games":["wonderswan-color:12-dots-text-viewer"]}
@@ -2426,6 +2569,7 @@
 {"id":"wonderswan:15-puzzle","title":"15 Puzzle","platforms":["wonderswan"],"games":["wonderswan:15-puzzle"]}
 {"id":"wonderswan:15-puzzle-for-ww","title":"15 Puzzle for WW","platforms":["wonderswan"],"games":["wonderswan:15-puzzle-for-ww"]}
 {"id":"wonderswan:50-oto-nyouryoku","title":"50 Oto Nyouryoku","platforms":["wonderswan"],"games":["wonderswan:50-oto-nyouryoku"]}
+{"id":"xbox-360:0-d-beat-drop","title":"0-D Beat Drop","platforms":["xbox-360"],"games":["xbox-360:0-d-beat-drop"]}
 {"id":"xbox-360:0-d-beat-drop-blazblue-special-skin-bgm-pack","title":"0-D Beat Drop - BlazBlue Special Skin & BGM Pack","platforms":["xbox-360"],"games":["xbox-360:0-d-beat-drop-blazblue-special-skin-bgm-pack"]}
 {"id":"xbox-360:0-day-attack-on-earth","title":"0 Day Attack on Earth","platforms":["xbox-360"],"games":["xbox-360:0-day-attack-on-earth"]}
 {"id":"xbox-360:0-day-attack-on-earth-2","title":"0 Day Attack on Earth","platforms":["xbox-360"],"games":["xbox-360:0-day-attack-on-earth-2"]}
@@ -2434,6 +2578,11 @@
 {"id":"xbox-360:0-day-attack-on-earth-night-missions-map-pack","title":"0 Day Attack on Earth - Night Missions Map Pack","platforms":["xbox-360"],"games":["xbox-360:0-day-attack-on-earth-night-missions-map-pack"]}
 {"id":"xbox-360:0-gravity-y3030","title":"0 Gravity Y3030","platforms":["xbox-360"],"games":["xbox-360:0-gravity-y3030"]}
 {"id":"xbox-360:1-can-gold-gas-mask","title":"1 Can Gold Gas Mask","platforms":["xbox-360"],"games":["xbox-360:1-can-gold-gas-mask"]}
+{"id":"xbox-360:1-vs-100","title":"1 vs 100","platforms":["xbox-360"],"games":["xbox-360:1-vs-100"]}
+{"id":"xbox-360:1-vs-100-2","title":"1 vs 100","platforms":["xbox-360"],"games":["xbox-360:1-vs-100-2"]}
+{"id":"xbox-360:1-vs-100-3","title":"1 vs 100","platforms":["xbox-360"],"games":["xbox-360:1-vs-100-3"]}
+{"id":"xbox-360:1-vs-100-4","title":"1 vs. 100","platforms":["xbox-360"],"games":["xbox-360:1-vs-100-4"]}
+{"id":"xbox-360:1-vs-100-5","title":"1 vs. 100","platforms":["xbox-360"],"games":["xbox-360:1-vs-100-5"]}
 {"id":"xbox-360:1-zombie-game-the","title":"$1 Zombie Game, The","platforms":["xbox-360"],"games":["xbox-360:1-zombie-game-the"]}
 {"id":"xbox-360:1on1-basketball","title":"1on1 Basketball","platforms":["xbox-360"],"games":["xbox-360:1on1-basketball"]}
 {"id":"xbox-360:1on1-soccer","title":"1on1 Soccer","platforms":["xbox-360"],"games":["xbox-360:1on1-soccer"]}
@@ -2448,6 +2597,7 @@
 {"id":"xbox-360:2win-ghost","title":"2win Ghost","platforms":["xbox-360"],"games":["xbox-360:2win-ghost"]}
 {"id":"xbox-360:3-days-of-nurse-fanny","title":"3 Days of Nurse Fanny","platforms":["xbox-360"],"games":["xbox-360:3-days-of-nurse-fanny"]}
 {"id":"xbox-360:3-in-1-game-compilation","title":"3-in-1 Game Compilation","platforms":["xbox-360"],"games":["xbox-360:3-in-1-game-compilation"]}
+{"id":"xbox-360:3-on-3-nhl-arcade","title":"3 on 3 NHL Arcade","platforms":["xbox-360"],"games":["xbox-360:3-on-3-nhl-arcade"]}
 {"id":"xbox-360:3d-germany-soccer-skull-shirt","title":"3d Germany Soccer Skull Shirt","platforms":["xbox-360"],"games":["xbox-360:3d-germany-soccer-skull-shirt"]}
 {"id":"xbox-360:3d-infinity","title":"3D Infinity","platforms":["xbox-360"],"games":["xbox-360:3d-infinity"]}
 {"id":"xbox-360:3d-maneuvering-device-20","title":"3D Maneuvering Device 20","platforms":["xbox-360"],"games":["xbox-360:3d-maneuvering-device-20"]}
@@ -2458,6 +2608,8 @@
 {"id":"xbox-360:3d-stereo-studio","title":"3D Stereo Studio","platforms":["xbox-360"],"games":["xbox-360:3d-stereo-studio"]}
 {"id":"xbox-360:3d-struction","title":"3D-struction","platforms":["xbox-360"],"games":["xbox-360:3d-struction"]}
 {"id":"xbox-360:3d-uk-soccer-skull-shirt","title":"3d UK Soccer Skull Shirt","platforms":["xbox-360"],"games":["xbox-360:3d-uk-soccer-skull-shirt"]}
+{"id":"xbox-360:3d-ultra-minigolf-adventures","title":"3D Ultra Minigolf Adventures","platforms":["xbox-360"],"games":["xbox-360:3d-ultra-minigolf-adventures"]}
+{"id":"xbox-360:3d-ultra-minigolf-adventures-2","title":"3D Ultra Minigolf Adventures 2","platforms":["xbox-360"],"games":["xbox-360:3d-ultra-minigolf-adventures-2"]}
 {"id":"xbox-360:3d-ultra-minigolf-adventures-2-fairy-tales-expansion","title":"3D Ultra Minigolf Adventures 2 - Fairy Tales Expansion","platforms":["xbox-360"],"games":["xbox-360:3d-ultra-minigolf-adventures-2-fairy-tales-expansion"]}
 {"id":"xbox-360:3d-ultra-minigolf-adventures-lost-island-expansion","title":"3D Ultra Minigolf Adventures - Lost Island Expansion","platforms":["xbox-360"],"games":["xbox-360:3d-ultra-minigolf-adventures-lost-island-expansion"]}
 {"id":"xbox-360:3d-usa-soccer-skull-shirt","title":"3d USA Soccer Skull Shirt","platforms":["xbox-360"],"games":["xbox-360:3d-usa-soccer-skull-shirt"]}
@@ -2468,10 +2620,13 @@
 {"id":"xbox-360:4p-ping-pong","title":"4P Ping-Pong","platforms":["xbox-360"],"games":["xbox-360:4p-ping-pong"]}
 {"id":"xbox-360:4th-wall-the","title":"4th Wall, The","platforms":["xbox-360"],"games":["xbox-360:4th-wall-the"]}
 {"id":"xbox-360:5minrpg","title":"5MinRPG","platforms":["xbox-360"],"games":["xbox-360:5minrpg"]}
+{"id":"xbox-360:007-blood-stone","title":"007 - Blood Stone","platforms":["xbox-360"],"games":["xbox-360:007-blood-stone"]}
 {"id":"xbox-360:7-gunfighters","title":"7 Gunfighters","platforms":["xbox-360"],"games":["xbox-360:7-gunfighters"]}
+{"id":"xbox-360:007-legends","title":"007 Legends","platforms":["xbox-360"],"games":["xbox-360:007-legends"]}
 {"id":"xbox-360:007-legends-eve-character-skin","title":"007 Legends - Eve Character Skin","platforms":["xbox-360"],"games":["xbox-360:007-legends-eve-character-skin"]}
 {"id":"xbox-360:007-legends-patrice-character-skin","title":"007 Legends - Patrice Character Skin","platforms":["xbox-360"],"games":["xbox-360:007-legends-patrice-character-skin"]}
 {"id":"xbox-360:007-legends-skyfall-content-pack","title":"007 Legends - Skyfall Content Pack","platforms":["xbox-360"],"games":["xbox-360:007-legends-skyfall-content-pack"]}
+{"id":"xbox-360:007-quantum-of-solace","title":"007 - Quantum of Solace","platforms":["xbox-360"],"games":["xbox-360:007-quantum-of-solace"]}
 {"id":"xbox-360:007-quantum-of-solace-camille-map-pack","title":"007 - Quantum of Solace - Camille Map Pack","platforms":["xbox-360"],"games":["xbox-360:007-quantum-of-solace-camille-map-pack"]}
 {"id":"xbox-360:7-quests-of-the-hero","title":"7 Quests of the Hero","platforms":["xbox-360"],"games":["xbox-360:7-quests-of-the-hero"]}
 {"id":"xbox-360:7-strains-the-infectious","title":"7 Strains - The Infectious","platforms":["xbox-360"],"games":["xbox-360:7-strains-the-infectious"]}
@@ -2494,6 +2649,7 @@
 {"id":"xbox-360:27-ball-funky-pool","title":"27 Ball Funky Pool","platforms":["xbox-360"],"games":["xbox-360:27-ball-funky-pool"]}
 {"id":"xbox-360:37-days-to-die","title":"37 Days to Die","platforms":["xbox-360"],"games":["xbox-360:37-days-to-die"]}
 {"id":"xbox-360:48-chambers","title":"48 Chambers","platforms":["xbox-360"],"games":["xbox-360:48-chambers"]}
+{"id":"xbox-360:50-cent-blood-on-the-sand","title":"50 Cent - Blood on the Sand","platforms":["xbox-360"],"games":["xbox-360:50-cent-blood-on-the-sand"]}
 {"id":"xbox-360:60-seconds-to-park","title":"60 Seconds to Park","platforms":["xbox-360"],"games":["xbox-360:60-seconds-to-park"]}
 {"id":"xbox-360:80-s-modern","title":"80's Modern","platforms":["xbox-360"],"games":["xbox-360:80-s-modern"]}
 {"id":"xbox-360:100-black-chest-tattoo","title":"100 Black Chest Tattoo","platforms":["xbox-360"],"games":["xbox-360:100-black-chest-tattoo"]}
@@ -2505,13 +2661,17 @@
 {"id":"xbox-360:360-mega-pack-hd-remix","title":"360 Mega Pack HD Remix","platforms":["xbox-360"],"games":["xbox-360:360-mega-pack-hd-remix"]}
 {"id":"xbox-360:360-video-poker","title":"360 Video Poker","platforms":["xbox-360"],"games":["xbox-360:360-video-poker"]}
 {"id":"xbox-360:1337-ship-deathmatch","title":"1337 Ship Deathmatch","platforms":["xbox-360"],"games":["xbox-360:1337-ship-deathmatch"]}
+{"id":"xbox-360:1942-joint-strike","title":"1942 - Joint Strike","platforms":["xbox-360"],"games":["xbox-360:1942-joint-strike"]}
 {"id":"xbox-360:2010-a-new-threat","title":"2010 - A New Threat","platforms":["xbox-360"],"games":["xbox-360:2010-a-new-threat"]}
+{"id":"xbox-360:2010-fifa-world-cup-south-africa","title":"2010 FIFA World Cup South Africa","platforms":["xbox-360"],"games":["xbox-360:2010-fifa-world-cup-south-africa"]}
 {"id":"xbox-360:2010-fifa-world-cup-south-africa-adboards","title":"2010 FIFA World Cup South Africa - Adboards","platforms":["xbox-360"],"games":["xbox-360:2010-fifa-world-cup-south-africa-adboards"]}
 {"id":"xbox-360:2010-fifa-world-cup-south-africa-flag-themed-ball-updates","title":"2010 FIFA World Cup South Africa - Flag Themed Ball Updates","platforms":["xbox-360"],"games":["xbox-360:2010-fifa-world-cup-south-africa-flag-themed-ball-updates"]}
 {"id":"xbox-360:2010-fifa-world-cup-south-africa-official-kits-update","title":"2010 FIFA World Cup South Africa - Official Kits Update","platforms":["xbox-360"],"games":["xbox-360:2010-fifa-world-cup-south-africa-official-kits-update"]}
 {"id":"xbox-360:2010-fifa-world-cup-south-africa-squad-update","title":"2010 FIFA World Cup South Africa - Squad Update","platforms":["xbox-360"],"games":["xbox-360:2010-fifa-world-cup-south-africa-squad-update"]}
 {"id":"xbox-360:2012","title":"2012","platforms":["xbox-360"],"games":["xbox-360:2012"]}
 {"id":"xbox-360:2012-athletics-tournament","title":"2012 Athletics Tournament","platforms":["xbox-360"],"games":["xbox-360:2012-athletics-tournament"]}
+{"id":"xbox-360:2014-fifa-world-cup-brazil","title":"2014 FIFA World Cup Brazil","platforms":["xbox-360"],"games":["xbox-360:2014-fifa-world-cup-brazil"]}
+{"id":"xbox-360:2014-fifa-world-cup-brazil-2","title":"2014 FIFA World Cup Brazil","platforms":["xbox-360"],"games":["xbox-360:2014-fifa-world-cup-brazil-2"]}
 {"id":"xbox-360:2014-fifa-world-cup-brazil-assets","title":"2014 FIFA World Cup Brazil - Assets","platforms":["xbox-360"],"games":["xbox-360:2014-fifa-world-cup-brazil-assets"]}
 {"id":"xbox-360:2014-fifa-world-cup-brazil-squads","title":"2014 FIFA World Cup Brazil - Squads","platforms":["xbox-360"],"games":["xbox-360:2014-fifa-world-cup-brazil-squads"]}
 {"id":"xbox-360:2015-nissan-gt-r-nismo-black","title":"2015 Nissan GT R Nismo Black","platforms":["xbox-360"],"games":["xbox-360:2015-nissan-gt-r-nismo-black"]}
@@ -2621,6 +2781,7 @@
 {"id":"xbox-one:2d2b60bd-us-1-1-1-0-x64-fc7h7ec1dwtc0","title":"2D2B60BD-US_1.1.1.0_x64__fc7h7ec1dwtc0","platforms":["xbox-one"],"games":["xbox-one:2d2b60bd-us-1-1-1-0-x64-fc7h7ec1dwtc0"]}
 {"id":"xbox-one:2d2b60bd-us-1-2-0-0-x64-fc7h7ec1dwtc0","title":"2D2B60BD-US_1.2.0.0_x64__fc7h7ec1dwtc0","platforms":["xbox-one"],"games":["xbox-one:2d2b60bd-us-1-2-0-0-x64-fc7h7ec1dwtc0"]}
 {"id":"xbox-one:2d2b60bd-us-1-6-0-0-x64-fc7h7ec1dwtc0","title":"2D2B60BD-US_1.6.0.0_x64__fc7h7ec1dwtc0","platforms":["xbox-one"],"games":["xbox-one:2d2b60bd-us-1-6-0-0-x64-fc7h7ec1dwtc0"]}
+{"id":"xbox-one:2dark","title":"2Dark","platforms":["xbox-one"],"games":["xbox-one:2dark"]}
 {"id":"xbox-one:02f29e4d-24aa-4954-b07a-98424d6e4ce1-1-0-1-0-x64-08yjgm9dzfx2r","title":"02F29E4D-24AA-4954-B07A-98424D6E4CE1_1.0.1.0_x64__08yjgm9dzfx2r","platforms":["xbox-one"],"games":["xbox-one:02f29e4d-24aa-4954-b07a-98424d6e4ce1-1-0-1-0-x64-08yjgm9dzfx2r"]}
 {"id":"xbox-one:2k-carnivalgames-1-0-0-2-neutral-mna39bk2p9xg2","title":"2K.CarnivalGames_1.0.0.2_neutral__mna39bk2p9xg2","platforms":["xbox-one"],"games":["xbox-one:2k-carnivalgames-1-0-0-2-neutral-mna39bk2p9xg2"]}
 {"id":"xbox-one:2k-gearbox-borderlands3-1-0-0-28-neutral-5c2m1mad6jpnr","title":"2K-Gearbox.Borderlands3_1.0.0.28_neutral__5c2m1mad6jpnr","platforms":["xbox-one"],"games":["xbox-one:2k-gearbox-borderlands3-1-0-0-28-neutral-5c2m1mad6jpnr"]}
@@ -2663,6 +2824,7 @@
 {"id":"xbox-one:06f6fb3f-eu-1-4-0-1-x64-fc7h7ec1dwtc0","title":"06F6FB3F-EU_1.4.0.1_x64__fc7h7ec1dwtc0","platforms":["xbox-one"],"games":["xbox-one:06f6fb3f-eu-1-4-0-1-x64-fc7h7ec1dwtc0"]}
 {"id":"xbox-one:06f6fb3f-us-1-4-0-1-x64-fc7h7ec1dwtc0","title":"06F6FB3F-US_1.4.0.1_x64__fc7h7ec1dwtc0","platforms":["xbox-one"],"games":["xbox-one:06f6fb3f-us-1-4-0-1-x64-fc7h7ec1dwtc0"]}
 {"id":"xbox-one:6ff3ffa7-2edc-4737-bb80-2aa7ef8c9eae-1-0-0-0-neutral-zjr0dfhgjwvde","title":"6ff3ffa7-2edc-4737-bb80-2aa7ef8c9eae_1.0.0.0_neutral__zjr0dfhgjwvde","platforms":["xbox-one"],"games":["xbox-one:6ff3ffa7-2edc-4737-bb80-2aa7ef8c9eae-1-0-0-0-neutral-zjr0dfhgjwvde"]}
+{"id":"xbox-one:7-days-to-die","title":"7 Days to Die","platforms":["xbox-one"],"games":["xbox-one:7-days-to-die"]}
 {"id":"xbox-one:7agames-marspowerindustries-1-0-2-0-neutral-1ays35j8te7jy","title":"7AGames.MarsPowerIndustries_1.0.2.0_neutral__1ays35j8te7jy","platforms":["xbox-one"],"games":["xbox-one:7agames-marspowerindustries-1-0-2-0-neutral-1ays35j8te7jy"]}
 {"id":"xbox-one:7c22a23b-bb8c-402b-94b0-84f99a54bcf3-1-0-0-0-neutral-zjr0dfhgjwvde","title":"7c22a23b-bb8c-402b-94b0-84f99a54bcf3_1.0.0.0_neutral__zjr0dfhgjwvde","platforms":["xbox-one"],"games":["xbox-one:7c22a23b-bb8c-402b-94b0-84f99a54bcf3-1-0-0-0-neutral-zjr0dfhgjwvde"]}
 {"id":"xbox-one:7daystodie-1-0-18-0-neutral-sx1phmepp9tf6","title":"7DaysToDie_1.0.18.0_neutral__sx1phmepp9tf6","platforms":["xbox-one"],"games":["xbox-one:7daystodie-1-0-18-0-neutral-sx1phmepp9tf6"]}
@@ -2672,6 +2834,8 @@
 {"id":"xbox-one:7daystodie-walkingdeadskins000-1-0-0-0-neutral-sx1phmepp9tf6","title":"7DaysToDie.WalkingDeadSkins000_1.0.0.0_neutral__sx1phmepp9tf6","platforms":["xbox-one"],"games":["xbox-one:7daystodie-walkingdeadskins000-1-0-0-0-neutral-sx1phmepp9tf6"]}
 {"id":"xbox-one:7e0fa99c-bcfd-49e2-90c3-d17d2e566b49-1-0-0-1-x64-0ygzwnwk70gy4","title":"7e0fa99c-bcfd-49e2-90c3-d17d2e566b49_1.0.0.1_x64__0ygzwnwk70gy4","platforms":["xbox-one"],"games":["xbox-one:7e0fa99c-bcfd-49e2-90c3-d17d2e566b49-1-0-0-1-x64-0ygzwnwk70gy4"]}
 {"id":"xbox-one:7levels-jetkaveadventure-1-0-0-0-neutral-d8y5de2k7dm6a","title":"7Levels.JetKaveAdventure_1.0.0.0_neutral__d8y5de2k7dm6a","platforms":["xbox-one"],"games":["xbox-one:7levels-jetkaveadventure-1-0-0-0-neutral-d8y5de2k7dm6a"]}
+{"id":"xbox-one:8-bit-armies","title":"8-Bit Armies","platforms":["xbox-one"],"games":["xbox-one:8-bit-armies"]}
+{"id":"xbox-one:8-to-glory-the-official-game-of-the-pbr","title":"8 to Glory - The Official Game of the PBR","platforms":["xbox-one"],"games":["xbox-one:8-to-glory-the-official-game-of-the-pbr"]}
 {"id":"xbox-one:8a163a9f-a682-4292-93e6-6f090c899f0a-1-0-24-0-x64-zph8pnx224h38","title":"8a163a9f-a682-4292-93e6-6f090c899f0a_1.0.24.0_x64__zph8pnx224h38","platforms":["xbox-one"],"games":["xbox-one:8a163a9f-a682-4292-93e6-6f090c899f0a-1-0-24-0-x64-zph8pnx224h38"]}
 {"id":"xbox-one:8fcf0369-be9e-45dc-be0e-a9feeaec7a06-1-0-0-0-x64-0ygzwnwk70gy4","title":"8fcf0369-be9e-45dc-be0e-a9feeaec7a06_1.0.0.0_x64__0ygzwnwk70gy4","platforms":["xbox-one"],"games":["xbox-one:8fcf0369-be9e-45dc-be0e-a9feeaec7a06-1-0-0-0-x64-0ygzwnwk70gy4"]}
 {"id":"xbox-one:8floor-daydthroughtime-1-0-0-0-neutral-40z0fnwab8drp","title":"8Floor.DayDThroughTime_1.0.0.0_neutral__40z0fnwab8drp","platforms":["xbox-one"],"games":["xbox-one:8floor-daydthroughtime-1-0-0-0-neutral-40z0fnwab8drp"]}
@@ -2965,6 +3129,19 @@
 {"id":"xbox-one:68598516-0ec3-4868-9faa-13bdd1529011-1-0-0-3-x64-y8nr88nkng696","title":"68598516-0EC3-4868-9FAA-13BDD1529011_1.0.0.3_x64__y8nr88nkng696","platforms":["xbox-one"],"games":["xbox-one:68598516-0ec3-4868-9faa-13bdd1529011-1-0-0-3-x64-y8nr88nkng696"]}
 {"id":"xbox-one:72108471d9f9-1-0-7-0-x64-vxgwtv1eabg84","title":"72108471D9F9_1.0.7.0_x64__vxgwtv1eabg84","platforms":["xbox-one"],"games":["xbox-one:72108471d9f9-1-0-7-0-x64-vxgwtv1eabg84"]}
 {"id":"xbox-one:99432557-e9d3-4d1f-8bfc-b257f05e9c0e-1-0-0-9-neutral-ww-zjr0dfhgjwvde","title":"99432557-e9d3-4d1f-8bfc-b257f05e9c0e_1.0.0.9_neutral_WW_zjr0dfhgjwvde","platforms":["xbox-one"],"games":["xbox-one:99432557-e9d3-4d1f-8bfc-b257f05e9c0e-1-0-0-9-neutral-ww-zjr0dfhgjwvde"]}
+{"id":"xbox-series:007-first-light","title":"007 First Light","platforms":["xbox-series"],"games":["xbox-series:007-first-light"]}
+{"id":"xbox:4x4-evo-2","title":"4x4 Evo 2","platforms":["xbox"],"games":["xbox:4x4-evo-2"]}
+{"id":"xbox:007-agent-under-fire","title":"007 - Agent Under Fire","platforms":["xbox"],"games":["xbox:007-agent-under-fire"]}
+{"id":"xbox:007-everything-or-nothing","title":"007 - Everything or Nothing","platforms":["xbox"],"games":["xbox:007-everything-or-nothing"]}
+{"id":"xbox:007-everything-or-nothing-2","title":"007 - Everything or Nothing","platforms":["xbox"],"games":["xbox:007-everything-or-nothing-2"]}
+{"id":"xbox:007-from-russia-with-love","title":"007 - From Russia with Love","platforms":["xbox"],"games":["xbox:007-from-russia-with-love"]}
+{"id":"xbox:007-from-russia-with-love-2","title":"007 - From Russia with Love","platforms":["xbox"],"games":["xbox:007-from-russia-with-love-2"]}
+{"id":"xbox:007-nightfire","title":"007 - Nightfire","platforms":["xbox"],"games":["xbox:007-nightfire"]}
+{"id":"xbox:007-nightfire-2","title":"007 - Nightfire","platforms":["xbox"],"games":["xbox:007-nightfire-2"]}
 {"id":"xbox:20-best-xbox-action-games-game-disc-the","title":"20 Best Xbox Action Games Game Disc, The","platforms":["xbox"],"games":["xbox:20-best-xbox-action-games-game-disc-the"]}
+{"id":"xbox:25-to-life","title":"25 to Life","platforms":["xbox"],"games":["xbox:25-to-life"]}
+{"id":"xbox:50-cent-bulletproof","title":"50 Cent - Bulletproof","platforms":["xbox"],"games":["xbox:50-cent-bulletproof"]}
 {"id":"xbox:100-best-xbox-games-game-disc-the","title":"100 Best Xbox Games Game Disc, The","platforms":["xbox"],"games":["xbox:100-best-xbox-games-game-disc-the"]}
 {"id":"xbox:100-bullets","title":"100 Bullets","platforms":["xbox"],"games":["xbox:100-bullets"]}
+{"id":"xbox:187-ride-or-die","title":"187 - Ride or Die","platforms":["xbox"],"games":["xbox:187-ride-or-die"]}
+{"id":"xbox:2002-fifa-world-cup","title":"2002 FIFA World Cup","platforms":["xbox"],"games":["xbox:2002-fifa-world-cup"]}

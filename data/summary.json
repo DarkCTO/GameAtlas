@@ -1,17 +1,17 @@
 {
-  "releases": 271468,
-  "games": 185860,
-  "works": 166882,
-  "works_wikidata": 19571,
+  "releases": 271474,
+  "games": 185862,
+  "works": 185343,
+  "works_wikidata": 1225,
   "works_igdb": 0,
   "games_undumped": 0,
   "decisions": 5,
   "conflicts": {
-    "developer/open": 833,
+    "developer/open": 33,
     "grouping/open": 312,
     "languages/decided": 5,
     "languages/open": 1,
-    "link/open": 695,
-    "year/open": 87
+    "link/open": 7,
+    "year/open": 6
   }
 }
