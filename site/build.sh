@@ -44,6 +44,37 @@ jq -n -c \
     '{generated: $generated, repo: $repo, summary: $summary[0],
       platforms: [$platforms[0][] | {id, name, kind, maker, releases, games, games_undumped, conflicts_open}],
       open: $open, decisions: $decisions, history: $history}' >"$out/site.json"
+# The game browser: one search index of every game, and one file per
+# platform with its games and their releases (names, regions, languages,
+# status, files with size, CRC32 and SHA-1), fetched when opened.
+rm -rf "$out/p"; mkdir -p "$out/p"
+if [ -d "$data/games" ]; then
+    find "$data/games" -name '*.jsonl' -exec cat {} + |
+        jq -n -c 'reduce inputs as $g ({}; .[$g.platform] += [[$g.title, ($g.year // 0 | tonumber? // 0), ($g.releases | length), $g.id[($g.platform | length) + 1:]]])' > "$out/search.json"
+    jq -r '.[] | select(.games > 0) | .id' "$tmp/platforms.json" | while IFS= read -r pid; do
+        jq -n -c --slurpfile g <(find "$data/games" -path "$data/games/$pid.jsonl" -o -path "$data/games/$pid/*.jsonl" | xargs -r cat) \
+            --slurpfile r <(find "$data/releases" -path "$data/releases/$pid.jsonl" -o -path "$data/releases/$pid/*.jsonl" | xargs -r cat) '
+            ($r | map({key: .id, value: ({n: .name, r: .regions, l: .languages, s: .status, v: .version, ra: .retroachievements,
+                f: [.files[]? | {n: (.name // ("." + (.ext // "?"))), s: .size, c: .crc32, h: .sha1}]}
+                | with_entries(select(.value != null and .value != [])))}) | from_entries) as $R
+            | [$g[] | {id, t: .title, tl: .title_local, y: .year, d: .developer, p: .publisher, w: .wikidata, ig: .igdb, wk: .work,
+                du: (.dumped // true), rel: [.releases[] | $R[.] // empty]} | with_entries(select(.value != null)) ]
+            | sort_by(.t | ascii_downcase)' > "$out/p/$pid.json"
+        # Over 2 MB: one file per initial of the game id (a-z, 0, _), as in data/.
+        if [ "$(stat -c %s "$out/p/$pid.json")" -gt 2000000 ]; then
+            mkdir -p "$out/p/$pid"
+            jq -c --arg pid "$pid" 'group_by(.id[($pid | length) + 1:][0:1] | if test("[a-z]") then . elif test("[0-9]") then "0" else "_" end)
+                | .[] | [(.[0].id[($pid | length) + 1:][0:1] | if test("[a-z]") then . elif test("[0-9]") then "0" else "_" end), .]' "$out/p/$pid.json" |
+                while IFS= read -r line; do
+                    jq -c '.[1]' <<< "$line" > "$out/p/$pid/$(jq -r '.[0]' <<< "$line").json"
+                done
+            echo '{"split":true}' > "$out/p/$pid.json"
+        fi
+    done
+else
+    echo '[]' > "$out/search.json"
+fi
+
 touch "$out/.nojekyll"
 echo "site: $out ($(jq '.platforms | length' "$out/site.json") platforms, $(jq '.open | length' "$out/site.json") open conflicts)"
 # The page carries its data, so it renders without a second request.

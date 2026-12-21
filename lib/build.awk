@@ -307,11 +307,13 @@ function game(pid, gid, key, lead, title,    tl0, n, m, k, r, regs, langs, cats,
         if (RWD[r] != "") wdc = uniq_add(wdc, RWD[r])
         if (RSRC[r] == "rd") rdi = rdi " " RNUM[r]
         if (RRA[r]) ra = 1
-        if (tl == "" && RTLOC[r] != "") tl = RTLOC[r]
+        if (tl == "" && RTLOC[r] != "" && RSTAT[r] == "") tl = RTLOC[r]
         if (r == lead && RTLOC[r] != "") tl0 = RTLOC[r]
         titles = uniq_add(titles, RTITLE[r] "\037" RTLOC[r] "\037" RGROUP[r], "\037")
-        if (RDEV[r] != "") _dev[RDEV[r]]++
-        if (RPUB[r] != "") _pub[RPUB[r]]++
+        # Developer and publisher: the lead's, else the most common among
+        # clean releases (a pirate cart's publisher isn't the game's).
+        if (RDEV[r] != "" && RSTAT[r] !~ /pirate/) { _dev[RDEV[r]] += (r == lead) ? 1000 : (RSTAT[r] == "") ? 10 : 1 }
+        if (RPUB[r] != "" && RSTAT[r] !~ /pirate/) { _pub[RPUB[r]] += (r == lead) ? 1000 : (RSTAT[r] == "") ? 10 : 1 }
     }
     dev = most(_dev); pub = most(_pub)
     if (tl0 != "") tl = tl0
