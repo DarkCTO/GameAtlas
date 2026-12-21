@@ -47,7 +47,7 @@ T == "wd_items" {   # qid label label_ja aliases(\037) date redump devs(\037) ig
 T == "wd_platform" { WP[$1] = WP[$1] " " $2; next }
 T == "igdb_platforms" { if ($4 == 1 && !($2 in NEWP)) NEWP[$2] = $3 "\t" $5; next }   # igdb id, pid, name, new, kind, slug
 T == "igdb_games" {   # id slug name alternative-names(\037) year pids devs(\037) porting(\037) media json type status parent
-    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGM[$1] = $9; IGJ[$1] = $10; IGT[$1] = $11; IGST[$1] = $12; if ($13 != "") IGPAR[$1] = $13; IGBYSLUG[$2] = $1
+    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGM[$1] = $9; IGJ[$1] = $10; IGT[$1] = $11; IGST[$1] = $12; if ($13 != "") IGPAR[$1] = $13; if ($14 != "") IGANY[$1] = $14; IGBYSLUG[$2] = $1
     n = split($6, s, " "); for (i = 1; i <= n; i++) { IGP[s[i]] = IGP[s[i]] " " $1; IGPLAT[s[i]] = 1 }
     next
 }
@@ -349,7 +349,7 @@ function most(arr,    k, best, bn) { best = ""; bn = 0; for (k in arr) if (arr[k
 # item's IGDB ID, else a unique title match on the platform). The work is
 # the Wikidata item, else the IGDB game, else the game alone. IGDB games
 # with no dump on the platform become games without releases.
-function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, nh, q, c, claims, link, wy, iy, ey, gy, mine, theirs, cl, wa, ig, igl, xi, nih, total, path, gid, base, js) {
+function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, nh, q, c, claims, link, wy, iy, ey, gy, mine, theirs, cl, wa, ig, igl, xi, xport, nih, total, path, gid, base, js) {
     delete KEYQ; delete KEYI; delete IGUSED
     n = split(WP[pid], qs, " ")
     for (i = 1; i <= n; i++) {
@@ -363,6 +363,10 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
         nt = split(IGN[ig] "\037" IGA[ig], ts, "\037")
         for (k = 1; k <= nt; k++) if (ts[k] != "") { key = match_key(ts[k]); if (index(KEYI[key] " ", " " ig " ") == 0) KEYI[key] = KEYI[key] " " ig }
     }
+    # This platform's IGDB game for each original (its own port entry),
+    # when there is exactly one.
+    delete ROOTON; n = split(IGP[pid], qs, " ")
+    for (i = 1; i <= n; i++) { k = igroot(qs[i]); ROOTON[k] = (k in ROOTON) ? "" : qs[i] }
     NOUT = 0; delete OUT_ID; delete OUT_JS; delete DUMPKEY; delete ALSO
     for (i = 1; i <= NG; i++) {
         # Wikidata
@@ -389,8 +393,14 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
         # IGDB
         c = "igdb:" G_ID[i]; ig = ""; igl = ""
         xi = (q != "" && WIG[q] in IGBYSLUG) ? IGBYSLUG[WIG[q]] : ""
+        # Wikidata names the original; IGDB keeps the port on this platform
+        # as a game of its own: that port.
+        if (xi != "" && index(" " IGP[pid] " ", " " xi " ") == 0 && ROOTON[igroot(xi)] != "") { xi = ROOTON[igroot(xi)]; xport = 1 } else xport = 0
+        # Or names a remake (or the original) of the game this platform has:
+        # the title match on this platform, when IGDB relates the two.
+        if (xi != "" && !xport && nih == 1 && index(" " IGP[pid] " ", " " xi " ") == 0) { for (k in IHITS) ; if (related(xi, k)) { xi = k; xport = 2 } }
         if (c in DEC) { ig = DEC[c]; gsub(/^"|"$/, "", ig); if (ig == "null") ig = ""; igl = "decision" }
-        else if (xi != "") { ig = xi; igl = "wikidata" }
+        else if (xi != "") { ig = xi; igl = xport == 1 ? "wikidata-port" : xport == 2 ? "wikidata-related" : "wikidata" }
         else if (nih == 1) { for (ig in IHITS) ; igl = "title" }
         if (xi != "" && nih == 1 && !(xi in IHITS) && index(" " IGP[pid] " ", " " xi " ") == 0) {
             for (k in IHITS) ;
@@ -612,3 +622,9 @@ function write_works(    w, i, r, f, n, js, ig, t, nl, ni, nm, tk, k, p, np, FID
 }
 
 function shares(a, b,    n, p, i) { n = split(a, p, " "); for (i = 1; i <= n; i++) if (p[i] != "" && index(b, " " p[i] " ")) return 1; return 0 }
+# Whether IGDB relates two games: one remakes, remasters or ports the other
+# (or its original).
+function related(a, b,    ra, rb) {
+    ra = igroot(a); rb = igroot(b)
+    return ra == rb || IGANY[a] == b || IGANY[b] == a || IGANY[ra] == rb || IGANY[rb] == ra || IGANY[a] == rb || IGANY[b] == ra
+}
