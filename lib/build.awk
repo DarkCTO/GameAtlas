@@ -399,8 +399,12 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
         # Or names a remake (or the original) of the game this platform has:
         # the title match on this platform, when IGDB relates the two.
         if (xi != "" && !xport && nih == 1 && index(" " IGP[pid] " ", " " xi " ") == 0) { for (k in IHITS) ; if (related(xi, k)) { xi = k; xport = 2 } }
+        # Or names an IGDB game off this platform while IGDB has this game's
+        # title on it: that entry (520 reviewed cases went this way, see
+        # decisions/igdb.jsonl). Matches by another name stay conflicts.
+        if (xi != "" && !xport && nih == 1 && index(" " IGP[pid] " ", " " xi " ") == 0) { for (k in IHITS) ; if (match_key(IGN[k]) == match_key(G_TITLE[i])) { xi = k; xport = 3; NTOP++ } }
         if (c in DEC) { ig = DEC[c]; gsub(/^"|"$/, "", ig); if (ig == "null") ig = ""; igl = "decision" }
-        else if (xi != "") { ig = xi; igl = xport == 1 ? "wikidata-port" : xport == 2 ? "wikidata-related" : "wikidata" }
+        else if (xi != "") { ig = xi; igl = xport == 1 ? "wikidata-port" : xport == 2 ? "wikidata-related" : xport == 3 ? "title-on-platform" : "wikidata" }
         else if (nih == 1) { for (ig in IHITS) ; igl = "title" }
         if (xi != "" && nih == 1 && !(xi in IHITS) && index(" " IGP[pid] " ", " " xi " ") == 0) {
             for (k in IHITS) ;
@@ -617,6 +621,7 @@ function write_works(    w, i, r, f, n, js, ig, t, nl, ni, nm, tk, k, p, np, FID
     printf "summary\treleases\t%d\nsummary\tworks\t%d\nsummary\tworks_wikidata\t%d\nsummary\tworks_igdb\t%d\nsummary\tgames_undumped\t%d\n", TOTAL_R, n, nl, ni, NUNDUMPED > stats
     printf "summary\tigdb_same_as_dumped\t%d\nsummary\tgames_mods\t%d\nsummary\tgames_cancelled\t%d\n", NALSO, NMOD, NCANC > stats
     printf "summary\tworks_joined\t%d\nsummary\tworks_joined_by_title\t%d\n", nm, NTJ > stats
+    printf "summary\tigdb_title_on_platform\t%d\n", NTOP > stats
     for (k in CK) { split(k, p, SUBSEP); printf "conflicts\t%s/%s\t%d\n", p[1], p[2], CK[k] > stats }
     for (np in NEWP) if (np in GAMES) printf "newplatform\t%s\t%s\n", np, NEWP[np] > stats
 }
