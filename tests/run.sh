@@ -125,7 +125,7 @@ EOF
 cat > "$C/wikidata/Q10677.json" << 'EOF'
 {"qid": "Q10677", "fetched": "2026-01-01", "items": [
  {"id": "Q900002", "label": "Disc Saga", "label_ja": null, "aliases": [], "platforms": ["Q10677"], "date": "1999",
-  "redump": ["70001"], "igdb": null, "mobygames": null, "retroachievements": null, "screenscraper": null,
+  "redump": ["70001"], "igdb": "disc-saga-arcade", "mobygames": null, "retroachievements": null, "screenscraper": null,
   "developers": [], "publishers": [], "genres": [], "series": []}]}
 EOF
 echo '{"Q900100": "Other Studio"}' > "$C/wikidata/labels.json"
@@ -144,6 +144,8 @@ cat > games.jsonl << 'EOF'
 {"id":5003,"name":"Phone Only","slug":"phone-only","platforms":[39],"genres":[8]}
 {"id":5004,"name":"Never Dumped","slug":"never-dumped--1","game_type":11,"parent_game":5002,"platforms":[7]}
 {"id":5005,"name":"Disc Saga","slug":"disc-saga","first_release_date":1420070400,"platforms":[39]}
+{"id":5006,"name":"Disc Saga","slug":"disc-saga-arcade","platforms":[]}
+{"id":5007,"name":"Disc Saga","slug":"disc-saga--1","game_type":11,"parent_game":5006,"platforms":[7]}
 EOF
 printf '%s\n' '{"id":70,"name":"Fictional Soft"}' '{"id":72,"name":"Other Studio"}' > companies.jsonl
 echo '{"id":8,"name":"Puzzle"}' > genres.jsonl
@@ -179,6 +181,8 @@ jqt "Wikidata link by No-Intro's ID" "$D/games/nes.jsonl" '.[] | select(.id == "
 jqt "Wikidata link by Redump ID" "$D/games/ps1.jsonl" '.[] | select(.id == "ps1:disc-saga") | .wikidata == "Q900002"'
 jqt "IGDB media IDs" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .media == {cover: "cotest1", screenshots: ["sctest1"], videos: [{id: "yt0000001", name: "Trailer"}]}'
 jqt "IGDB through Wikidata" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-quest") | .igdb == 5001 and .igdb_link == "wikidata"'
+jqt "Wikidata names the original, the platform has its port" "$D/games/ps1.jsonl" 'any(.id == "ps1:disc-saga" and .igdb == 5007 and .igdb_link == "wikidata-port")'
+jqt "no conflict for a port" "$D/conflicts/ps1.jsonl" 'all(.kind != "igdb")'
 jqt "year conflict (1985 here, 1989 elsewhere)" "$D/conflicts/nes.jsonl" 'any(.id == "year:nes:test-quest")'
 jqt "developer conflict" "$D/conflicts/nes.jsonl" 'any(.id == "developer:nes:test-quest")'
 jqt "undumped IGDB game on a tracked platform" "$D/games/nes.jsonl" 'any(.id == "nes:never-dumped" and .dumped == false and .releases == [])'

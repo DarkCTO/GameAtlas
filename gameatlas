@@ -177,7 +177,9 @@ igdb_tables() {
            ((.game_status // null) | if . then ($gs[0][tostring] // "") else "" end),
            # The game this one is a version of: an edition, or a port or
            # expanded release of it (remakes and remasters are works of their own).
-           ((.game_type // 0) as $t | .version_parent // (if [10, 11] | index($t) then .parent_game else null end) // "")
+           ((.game_type // 0) as $t | .version_parent // (if [10, 11] | index($t) then .parent_game else null end) // ""),
+           # Any parent: a remake or remaster names the game it remakes.
+           (.parent_game // "")
           ] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$d/games.jsonl" > "$out/igdb_games.tsv"
 }
 
