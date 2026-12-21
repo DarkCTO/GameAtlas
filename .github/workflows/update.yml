@@ -25,16 +25,26 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -y -q gawk zip
       - name: Tests
         run: bash tests/run.sh
-      - name: Restore the Wikidata and IGDB caches
+      - name: Restore the source caches
         uses: actions/cache/restore@v4
         with:
           path: |
             ${{ env.GAMEATLAS_CACHE }}/wikidata
             ${{ env.GAMEATLAS_CACHE }}/igdb
+            ${{ env.GAMEATLAS_CACHE }}/nointro
+            ${{ env.GAMEATLAS_CACHE }}/redump
           key: slow-sources-${{ github.run_id }}
           restore-keys: slow-sources-
       - name: Fetch No-Intro, Redump and the Retool data
-        run: ./gameatlas fetch nointro redump retool
+        # A source that is down keeps its last copy (from the cache); only a
+        # source with no copy at all stops the run.
+        run: |
+          for s in nointro redump retool; do
+            if ./gameatlas fetch "$s"; then continue; fi
+            d=$s; [ "$s" = retool ] && d=retool-data
+            if [ -n "$(ls -A "$GAMEATLAS_CACHE/$d" 2> /dev/null)" ]; then echo "::warning::$s is unreachable; using the cached copy"
+            else echo "::error::$s is unreachable and there is no cached copy"; exit 1; fi
+          done
       - name: Fetch Wikidata and IGDB (Sundays, on request, or with no cache)
         continue-on-error: true
         env:
@@ -46,13 +56,15 @@ jobs:
           if [ "$refresh" = true ]; then ./gameatlas fetch wikidata
           else GAMEATLAS_WIKIDATA_MISSING=1 ./gameatlas fetch wikidata; fi   # platforms missing from the cache
           if [ "$refresh" = true ] || [ ! -s "$GAMEATLAS_CACHE/igdb/games.jsonl" ]; then ./gameatlas fetch igdb; fi
-      - name: Save the Wikidata and IGDB caches
+      - name: Save the source caches
         if: always()
         uses: actions/cache/save@v4
         with:
           path: |
             ${{ env.GAMEATLAS_CACHE }}/wikidata
             ${{ env.GAMEATLAS_CACHE }}/igdb
+            ${{ env.GAMEATLAS_CACHE }}/nointro
+            ${{ env.GAMEATLAS_CACHE }}/redump
           key: slow-sources-${{ github.run_id }}
       - name: Build
         run: ./gameatlas build
