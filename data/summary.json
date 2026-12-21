@@ -1,17 +1,23 @@
 {
-  "releases": 271474,
-  "games": 185862,
-  "works": 185343,
-  "works_wikidata": 1225,
-  "works_igdb": 0,
-  "games_undumped": 0,
+  "releases": 271475,
+  "games": 626958,
+  "works": 394620,
+  "works_wikidata": 30182,
+  "works_igdb": 288654,
+  "games_undumped": 427551,
+  "igdb_same_as_dumped": 12704,
+  "games_mods": 11075,
+  "games_cancelled": 2470,
+  "works_joined": 14990,
+  "works_joined_by_title": 7066,
   "decisions": 5,
   "conflicts": {
-    "developer/open": 33,
+    "developer/open": 671,
     "grouping/open": 312,
+    "igdb/open": 3161,
     "languages/decided": 5,
     "languages/open": 1,
-    "link/open": 7,
-    "year/open": 6
+    "link/open": 695,
+    "year/open": 64
   }
 }

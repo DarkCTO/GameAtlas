@@ -1,5 +1,15 @@
 [
   {
+    "id": "1292-advanced-programmable-video-system",
+    "kind": "console",
+    "name": "1292 Advanced Programmable Video System",
+    "source": "igdb",
+    "releases": 0,
+    "games": 20,
+    "conflicts_open": 0,
+    "games_undumped": 20
+  },
+  {
     "id": "32x",
     "kind": "console",
     "name": "Sega 32X",
@@ -11,9 +21,9 @@
       "Sega - 32X"
     ],
     "releases": 228,
-    "games": 62,
-    "conflicts_open": 11,
-    "games_undumped": 0
+    "games": 82,
+    "conflicts_open": 10,
+    "games_undumped": 8
   },
   {
     "id": "3do",
@@ -28,9 +38,9 @@
       "Panasonic - 3DO Interactive Multiplayer"
     ],
     "releases": 690,
-    "games": 424,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 487,
+    "conflicts_open": 15,
+    "games_undumped": 59
   },
   {
     "id": "3ds",
@@ -44,9 +54,9 @@
       "Nintendo - Nintendo 3DS"
     ],
     "releases": 5994,
-    "games": 4421,
-    "conflicts_open": 7,
-    "games_undumped": 0
+    "games": 5264,
+    "conflicts_open": 137,
+    "games_undumped": 769
   },
   {
     "id": "64dd",
@@ -60,9 +70,9 @@
       "Nintendo - Nintendo 64DD"
     ],
     "releases": 35,
-    "games": 14,
+    "games": 60,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 15
   },
   {
     "id": "abc-800",
@@ -93,9 +103,9 @@
       "Acorn RISC OS - Flash Media"
     ],
     "releases": 387,
-    "games": 343,
-    "conflicts_open": 1,
-    "games_undumped": 0
+    "games": 386,
+    "conflicts_open": 15,
+    "games_undumped": 43
   },
   {
     "id": "acorn-atom",
@@ -112,6 +122,16 @@
     "games_undumped": 0
   },
   {
+    "id": "acorn-electron",
+    "kind": "computer",
+    "name": "Acorn Electron",
+    "source": "igdb",
+    "releases": 0,
+    "games": 183,
+    "conflicts_open": 0,
+    "games_undumped": 183
+  },
+  {
     "id": "adventure-vision",
     "kind": "console",
     "name": "Entex Adventure Vision",
@@ -124,6 +144,16 @@
     "games": 5,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "airconsole",
+    "kind": "other",
+    "name": "AirConsole",
+    "source": "igdb",
+    "releases": 0,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 7
   },
   {
     "id": "aleck64",
@@ -151,9 +181,9 @@
       "Commodore - Amiga"
     ],
     "releases": 3229,
-    "games": 3229,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 3989,
+    "conflicts_open": 143,
+    "games_undumped": 750
   },
   {
     "id": "amiga-cd",
@@ -181,9 +211,9 @@
       "Commodore - Amiga CD32"
     ],
     "releases": 215,
-    "games": 191,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 241,
+    "conflicts_open": 5,
+    "games_undumped": 47
   },
   {
     "id": "amiga-cdtv",
@@ -197,9 +227,9 @@
       "Commodore - Amiga CDTV"
     ],
     "releases": 66,
-    "games": 59,
+    "games": 67,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 8
   },
   {
     "id": "amiibo",
@@ -227,9 +257,39 @@
       "Amstrad - CPC"
     ],
     "releases": 11,
-    "games": 11,
+    "games": 1864,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 1849
+  },
+  {
+    "id": "analogueelectronics",
+    "kind": "other",
+    "name": "Analogue electronics",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 2
+  },
+  {
+    "id": "android",
+    "kind": "operating-system",
+    "name": "Android",
+    "source": "igdb",
+    "releases": 0,
+    "games": 21455,
+    "conflicts_open": 0,
+    "games_undumped": 21296
+  },
+  {
+    "id": "apcw",
+    "kind": "computer",
+    "name": "Amstrad PCW",
+    "source": "igdb",
+    "releases": 0,
+    "games": 61,
+    "conflicts_open": 0,
+    "games_undumped": 61
   },
   {
     "id": "apf-imagination-machine",
@@ -289,9 +349,9 @@
       "Apple - IIe"
     ],
     "releases": 477,
-    "games": 477,
+    "games": 1682,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 1203
   },
   {
     "id": "apple-2gs",
@@ -305,9 +365,9 @@
       "Apple - IIGS"
     ],
     "releases": 249,
-    "games": 249,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 316,
+    "conflicts_open": 16,
+    "games_undumped": 66
   },
   {
     "id": "apricot-pc-xi",
@@ -322,6 +382,16 @@
     "games": 11,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "arcade",
+    "kind": "arcade",
+    "name": "Arcade",
+    "source": "igdb",
+    "releases": 0,
+    "games": 4562,
+    "conflicts_open": 0,
+    "games_undumped": 4470
   },
   {
     "id": "arcade-3do",
@@ -784,9 +854,9 @@
       "Emerson - Arcadia 2001"
     ],
     "releases": 48,
-    "games": 48,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 61,
+    "conflicts_open": 1,
+    "games_undumped": 12
   },
   {
     "id": "arduboy",
@@ -798,9 +868,9 @@
       "Arduboy Inc - Arduboy"
     ],
     "releases": 532,
-    "games": 531,
+    "games": 556,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 24
   },
   {
     "id": "atari-2600",
@@ -814,9 +884,9 @@
       "Atari - Atari 2600"
     ],
     "releases": 926,
-    "games": 731,
-    "conflicts_open": 52,
-    "games_undumped": 0
+    "games": 975,
+    "conflicts_open": 135,
+    "games_undumped": 230
   },
   {
     "id": "atari-5200",
@@ -830,9 +900,9 @@
       "Atari - Atari 5200"
     ],
     "releases": 215,
-    "games": 119,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 144,
+    "conflicts_open": 32,
+    "games_undumped": 24
   },
   {
     "id": "atari-7800",
@@ -846,9 +916,9 @@
       "Atari - Atari 7800"
     ],
     "releases": 252,
-    "games": 152,
-    "conflicts_open": 2,
-    "games_undumped": 0
+    "games": 176,
+    "conflicts_open": 23,
+    "games_undumped": 23
   },
   {
     "id": "atari-8bit",
@@ -862,9 +932,9 @@
       "Atari - 8-bit Family"
     ],
     "releases": 46,
-    "games": 46,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1044,
+    "conflicts_open": 2,
+    "games_undumped": 995
   },
   {
     "id": "atari-jaguar",
@@ -878,9 +948,9 @@
       "Atari - Atari Jaguar"
     ],
     "releases": 286,
-    "games": 220,
-    "conflicts_open": 1,
-    "games_undumped": 0
+    "games": 250,
+    "conflicts_open": 5,
+    "games_undumped": 25
   },
   {
     "id": "atari-jaguar-cd",
@@ -894,9 +964,9 @@
       "Atari - Jaguar CD Interactive Multimedia System"
     ],
     "releases": 59,
-    "games": 48,
+    "games": 61,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 11
   },
   {
     "id": "atari-lynx",
@@ -910,9 +980,9 @@
       "Atari - Atari Lynx"
     ],
     "releases": 438,
-    "games": 307,
-    "conflicts_open": 23,
-    "games_undumped": 0
+    "games": 327,
+    "conflicts_open": 39,
+    "games_undumped": 18
   },
   {
     "id": "atari-st",
@@ -927,9 +997,9 @@
       "Atari - ST series"
     ],
     "releases": 412,
-    "games": 412,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1625,
+    "conflicts_open": 24,
+    "games_undumped": 1211
   },
   {
     "id": "audio-cd",
@@ -946,6 +1016,76 @@
     "games_undumped": 0
   },
   {
+    "id": "ay-3-8500",
+    "kind": "computer",
+    "name": "AY-3-8500",
+    "source": "igdb",
+    "releases": 0,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 5
+  },
+  {
+    "id": "ay-3-8603",
+    "kind": "console",
+    "name": "AY-3-8603",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "ay-3-8605",
+    "kind": "console",
+    "name": "AY-3-8605",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "ay-3-8606",
+    "kind": "console",
+    "name": "AY-3-8606",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 2
+  },
+  {
+    "id": "ay-3-8607",
+    "kind": "console",
+    "name": "AY-3-8607",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "ay-3-8610",
+    "kind": "computer",
+    "name": "AY-3-8610",
+    "source": "igdb",
+    "releases": 0,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 5
+  },
+  {
+    "id": "ay-3-8760",
+    "kind": "console",
+    "name": "AY-3-8760",
+    "source": "igdb",
+    "releases": 0,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 4
+  },
+  {
     "id": "bally-astrocade",
     "kind": "console",
     "name": "Bally Astrocade",
@@ -955,9 +1095,9 @@
       "Bally - Astrocade"
     ],
     "releases": 79,
-    "games": 79,
+    "games": 93,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 14
   },
   {
     "id": "bandai-design-master",
@@ -988,6 +1128,16 @@
     "games_undumped": 0
   },
   {
+    "id": "bbcmicro",
+    "kind": "computer",
+    "name": "BBC Microcomputer System",
+    "source": "igdb",
+    "releases": 0,
+    "games": 553,
+    "conflicts_open": 0,
+    "games_undumped": 549
+  },
+  {
     "id": "bd-video",
     "kind": "media",
     "name": "BD-Video",
@@ -1011,9 +1161,39 @@
       "Sega - Beena"
     ],
     "releases": 58,
-    "games": 57,
+    "games": 74,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 17
+  },
+  {
+    "id": "blackberry",
+    "kind": "operating-system",
+    "name": "BlackBerry OS",
+    "source": "igdb",
+    "releases": 0,
+    "games": 128,
+    "conflicts_open": 0,
+    "games_undumped": 128
+  },
+  {
+    "id": "blu-ray-player",
+    "kind": "console",
+    "name": "Blu-ray Player",
+    "source": "igdb",
+    "releases": 0,
+    "games": 15,
+    "conflicts_open": 0,
+    "games_undumped": 15
+  },
+  {
+    "id": "browser",
+    "kind": "other",
+    "name": "Web browser",
+    "source": "igdb",
+    "releases": 0,
+    "games": 17188,
+    "conflicts_open": 0,
+    "games_undumped": 17067
   },
   {
     "id": "c-plus4",
@@ -1028,9 +1208,19 @@
       "Commodore - Plus-4"
     ],
     "releases": 18,
-    "games": 18,
+    "games": 137,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 119
+  },
+  {
+    "id": "c16",
+    "kind": "computer",
+    "name": "Commodore 16",
+    "source": "igdb",
+    "releases": 0,
+    "games": 204,
+    "conflicts_open": 0,
+    "games_undumped": 204
   },
   {
     "id": "c64",
@@ -1044,9 +1234,19 @@
       "Commodore - Commodore 64"
     ],
     "releases": 3702,
-    "games": 3691,
+    "games": 5343,
+    "conflicts_open": 228,
+    "games_undumped": 1648
+  },
+  {
+    "id": "call-a-computer",
+    "kind": "computer",
+    "name": "Call-A-Computer time-shared mainframe computer system",
+    "source": "igdb",
+    "releases": 0,
+    "games": 8,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 8
   },
   {
     "id": "casio-loopy",
@@ -1058,9 +1258,9 @@
       "Casio - Loopy"
     ],
     "releases": 12,
-    "games": 12,
+    "games": 14,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 2
   },
   {
     "id": "casio-pv1000",
@@ -1090,9 +1290,9 @@
       "Philips - CD-i"
     ],
     "releases": 2683,
-    "games": 1903,
-    "conflicts_open": 1,
-    "games_undumped": 0
+    "games": 1931,
+    "conflicts_open": 9,
+    "games_undumped": 25
   },
   {
     "id": "cd-rom",
@@ -1109,6 +1309,16 @@
     "games_undumped": 0
   },
   {
+    "id": "cdccyber70",
+    "kind": "computer",
+    "name": "CDC Cyber 70",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 2
+  },
+  {
     "id": "channel-f",
     "kind": "console",
     "name": "Fairchild Channel F",
@@ -1120,9 +1330,9 @@
       "Fairchild - Channel F"
     ],
     "releases": 37,
-    "games": 30,
+    "games": 71,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 41
   },
   {
     "id": "colecovision",
@@ -1136,9 +1346,9 @@
       "Coleco - ColecoVision"
     ],
     "releases": 201,
-    "games": 172,
-    "conflicts_open": 7,
-    "games_undumped": 0
+    "games": 223,
+    "conflicts_open": 24,
+    "games_undumped": 50
   },
   {
     "id": "compis",
@@ -1169,6 +1379,16 @@
     "games_undumped": 0
   },
   {
+    "id": "cpet",
+    "kind": "computer",
+    "name": "Commodore PET",
+    "source": "igdb",
+    "releases": 0,
+    "games": 88,
+    "conflicts_open": 0,
+    "games_undumped": 88
+  },
+  {
     "id": "creativision",
     "kind": "console",
     "name": "VTech CreatiVision",
@@ -1197,6 +1417,46 @@
     "games_undumped": 0
   },
   {
+    "id": "daydream",
+    "kind": "other",
+    "name": "Daydream",
+    "source": "igdb",
+    "releases": 0,
+    "games": 24,
+    "conflicts_open": 0,
+    "games_undumped": 22
+  },
+  {
+    "id": "digiblast",
+    "kind": "handheld",
+    "name": "Digiblast",
+    "source": "igdb",
+    "releases": 0,
+    "games": 25,
+    "conflicts_open": 0,
+    "games_undumped": 25
+  },
+  {
+    "id": "donner30",
+    "kind": "computer",
+    "name": "Donner Model 30",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "dragon-32-slash-64",
+    "kind": "computer",
+    "name": "Dragon 32/64",
+    "source": "igdb",
+    "releases": 0,
+    "games": 109,
+    "conflicts_open": 0,
+    "games_undumped": 109
+  },
+  {
     "id": "dreamcast",
     "kind": "console",
     "name": "Dreamcast",
@@ -1209,9 +1469,9 @@
       "Sega - DreamCast"
     ],
     "releases": 1647,
-    "games": 979,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1142,
+    "conflicts_open": 36,
+    "games_undumped": 130
   },
   {
     "id": "dsi",
@@ -1226,9 +1486,19 @@
       "Nintendo - Nintendo DSi"
     ],
     "releases": 2864,
-    "games": 1607,
+    "games": 1670,
+    "conflicts_open": 6,
+    "games_undumped": 59
+  },
+  {
+    "id": "dvd-player",
+    "kind": "console",
+    "name": "DVD Player",
+    "source": "igdb",
+    "releases": 0,
+    "games": 151,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 150
   },
   {
     "id": "dvd-rom",
@@ -1259,6 +1529,36 @@
     "games_undumped": 0
   },
   {
+    "id": "e-reader-slash-card-e-reader",
+    "kind": "handheld",
+    "name": "e-Reader / Card-e Reader",
+    "source": "igdb",
+    "releases": 0,
+    "games": 221,
+    "conflicts_open": 0,
+    "games_undumped": 212
+  },
+  {
+    "id": "edsac--1",
+    "kind": "computer",
+    "name": "EDSAC",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 2
+  },
+  {
+    "id": "elektor-tv-games-computer",
+    "kind": "computer",
+    "name": "Elektor TV Games Computer",
+    "source": "igdb",
+    "releases": 0,
+    "games": 37,
+    "conflicts_open": 0,
+    "games_undumped": 37
+  },
+  {
     "id": "enhanced-cd",
     "kind": "media",
     "name": "Enhanced CD",
@@ -1273,6 +1573,16 @@
     "games_undumped": 0
   },
   {
+    "id": "epoch-cassette-vision",
+    "kind": "console",
+    "name": "Epoch Cassette Vision",
+    "source": "igdb",
+    "releases": 0,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 11
+  },
+  {
     "id": "evercade",
     "kind": "console",
     "name": "Evercade",
@@ -1282,9 +1592,19 @@
       "Blaze Entertainment - Evercade"
     ],
     "releases": 110,
-    "games": 110,
+    "games": 167,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 56
+  },
+  {
+    "id": "exidy-sorcerer",
+    "kind": "computer",
+    "name": "Exidy Sorcerer",
+    "source": "igdb",
+    "releases": 0,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 5
   },
   {
     "id": "famicom-network",
@@ -1326,9 +1646,9 @@
       "Nintendo - Family Computer Disk System"
     ],
     "releases": 408,
-    "games": 307,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 356,
+    "conflicts_open": 27,
+    "games_undumped": 41
   },
   {
     "id": "firecore",
@@ -1343,6 +1663,16 @@
     "games": 2,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "firetv",
+    "kind": "other",
+    "name": "Amazon Fire TV",
+    "source": "igdb",
+    "releases": 0,
+    "games": 88,
+    "conflicts_open": 0,
+    "games_undumped": 86
   },
   {
     "id": "fisher-price-ixl",
@@ -1370,9 +1700,9 @@
       "Fujitsu - FM-7"
     ],
     "releases": 335,
-    "games": 335,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 544,
+    "conflicts_open": 6,
+    "games_undumped": 209
   },
   {
     "id": "fm-towns",
@@ -1387,9 +1717,9 @@
       "Fujitsu - FM Towns series"
     ],
     "releases": 1188,
-    "games": 1077,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1150,
+    "conflicts_open": 6,
+    "games_undumped": 73
   },
   {
     "id": "fmr50",
@@ -1415,9 +1745,9 @@
       "Bit Corporation - Gamate"
     ],
     "releases": 64,
-    "games": 62,
+    "games": 80,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 18
   },
   {
     "id": "game-and-watch",
@@ -1431,9 +1761,9 @@
       "Nintendo - Game & Watch"
     ],
     "releases": 53,
-    "games": 51,
-    "conflicts_open": 4,
-    "games_undumped": 0
+    "games": 60,
+    "conflicts_open": 6,
+    "games_undumped": 7
   },
   {
     "id": "game-com",
@@ -1445,9 +1775,9 @@
       "Tiger - Game.com"
     ],
     "releases": 25,
-    "games": 25,
+    "games": 35,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 8
   },
   {
     "id": "game-gear",
@@ -1461,9 +1791,9 @@
       "Sega - Game Gear"
     ],
     "releases": 928,
-    "games": 474,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 517,
+    "conflicts_open": 128,
+    "games_undumped": 33
   },
   {
     "id": "game-master",
@@ -1520,9 +1850,9 @@
       "Nintendo - Nintendo GameCube"
     ],
     "releases": 2167,
-    "games": 964,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1241,
+    "conflicts_open": 60,
+    "games_undumped": 90
   },
   {
     "id": "gameking",
@@ -1551,9 +1881,9 @@
       "Nintendo - Game Boy"
     ],
     "releases": 2371,
-    "games": 1482,
-    "conflicts_open": 15,
-    "games_undumped": 0
+    "games": 1951,
+    "conflicts_open": 166,
+    "games_undumped": 411
   },
   {
     "id": "gba",
@@ -1567,9 +1897,9 @@
       "Nintendo - Game Boy Advance"
     ],
     "releases": 7331,
-    "games": 5417,
-    "conflicts_open": 18,
-    "games_undumped": 0
+    "games": 6174,
+    "conflicts_open": 266,
+    "games_undumped": 348
   },
   {
     "id": "gbc",
@@ -1583,9 +1913,19 @@
       "Nintendo - Game Boy Color"
     ],
     "releases": 2707,
-    "games": 1651,
-    "conflicts_open": 11,
-    "games_undumped": 0
+    "games": 2104,
+    "conflicts_open": 79,
+    "games_undumped": 339
+  },
+  {
+    "id": "gear-vr",
+    "kind": "console",
+    "name": "Gear VR",
+    "source": "igdb",
+    "releases": 0,
+    "games": 20,
+    "conflicts_open": 0,
+    "games_undumped": 19
   },
   {
     "id": "gizmondo",
@@ -1599,9 +1939,9 @@
       "Tiger - Gizmondo"
     ],
     "releases": 27,
-    "games": 27,
+    "games": 35,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 6
   },
   {
     "id": "gp2x",
@@ -1634,6 +1974,36 @@
     "games_undumped": 0
   },
   {
+    "id": "gt40",
+    "kind": "other",
+    "name": "DEC GT40",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "gx4000",
+    "kind": "console",
+    "name": "Amstrad GX4000",
+    "source": "igdb",
+    "releases": 0,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 4
+  },
+  {
+    "id": "handheld",
+    "kind": "handheld",
+    "name": "Handheld Electronic LCD",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2226,
+    "conflicts_open": 0,
+    "games_undumped": 2217
+  },
+  {
     "id": "hd-dvd-video",
     "kind": "media",
     "name": "HD DVD-Video",
@@ -1662,6 +2032,36 @@
     "games_undumped": 0
   },
   {
+    "id": "hp2100",
+    "kind": "computer",
+    "name": "HP 2100",
+    "source": "igdb",
+    "releases": 0,
+    "games": 5,
+    "conflicts_open": 0,
+    "games_undumped": 5
+  },
+  {
+    "id": "hp3000",
+    "kind": "computer",
+    "name": "HP 3000",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "hyper-neo-geo-64",
+    "kind": "arcade",
+    "name": "Hyper Neo Geo 64",
+    "source": "igdb",
+    "releases": 0,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 7
+  },
+  {
     "id": "hyperscan",
     "kind": "console",
     "name": "Mattel HyperScan",
@@ -1671,9 +2071,19 @@
       "Mattel - HyperScan"
     ],
     "releases": 8,
-    "games": 5,
+    "games": 8,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 1
+  },
+  {
+    "id": "imlac-pds1",
+    "kind": "other",
+    "name": "Imlac PDS-1",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 2
   },
   {
     "id": "intellivision",
@@ -1687,9 +2097,19 @@
       "Mattel - Intellivision"
     ],
     "releases": 265,
-    "games": 222,
-    "conflicts_open": 1,
-    "games_undumped": 0
+    "games": 253,
+    "conflicts_open": 9,
+    "games_undumped": 27
+  },
+  {
+    "id": "intellivision-amico",
+    "kind": "console",
+    "name": "Intellivision Amico",
+    "source": "igdb",
+    "releases": 0,
+    "games": 24,
+    "conflicts_open": 0,
+    "games_undumped": 23
   },
   {
     "id": "ion",
@@ -1704,6 +2124,16 @@
     "games": 9,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "ios",
+    "kind": "operating-system",
+    "name": "iOS",
+    "source": "igdb",
+    "releases": 0,
+    "games": 21488,
+    "conflicts_open": 0,
+    "games_undumped": 21387
   },
   {
     "id": "ique",
@@ -1766,6 +2196,16 @@
     "games_undumped": 0
   },
   {
+    "id": "laseractive",
+    "kind": "console",
+    "name": "LaserActive",
+    "source": "igdb",
+    "releases": 0,
+    "games": 25,
+    "conflicts_open": 0,
+    "games_undumped": 23
+  },
+  {
     "id": "leapfrog-explorer",
     "kind": "handheld",
     "name": "LeapFrog Explorer",
@@ -1775,9 +2215,9 @@
       "LeapFrog - Explorer"
     ],
     "releases": 88,
-    "games": 77,
+    "games": 100,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 23
   },
   {
     "id": "leappad",
@@ -1804,9 +2244,39 @@
       "LeapFrog - Leapster"
     ],
     "releases": 169,
-    "games": 87,
+    "games": 111,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 24
+  },
+  {
+    "id": "leaptv",
+    "kind": "console",
+    "name": "LeapTV",
+    "source": "igdb",
+    "releases": 0,
+    "games": 17,
+    "conflicts_open": 0,
+    "games_undumped": 17
+  },
+  {
+    "id": "legacy-computer",
+    "kind": "computer",
+    "name": "Legacy Computer",
+    "source": "igdb",
+    "releases": 0,
+    "games": 160,
+    "conflicts_open": 0,
+    "games_undumped": 159
+  },
+  {
+    "id": "linux",
+    "kind": "operating-system",
+    "name": "Linux",
+    "source": "igdb",
+    "releases": 0,
+    "games": 24490,
+    "conflicts_open": 0,
+    "games_undumped": 23989
   },
   {
     "id": "little-jammer",
@@ -1836,9 +2306,9 @@
       "Apple - Macintosh"
     ],
     "releases": 2459,
-    "games": 2010,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 37579,
+    "conflicts_open": 24,
+    "games_undumped": 35073
   },
   {
     "id": "master-system",
@@ -1852,9 +2322,9 @@
       "Sega - Master System - Mark III"
     ],
     "releases": 1249,
-    "games": 780,
-    "conflicts_open": 2,
-    "games_undumped": 0
+    "games": 936,
+    "conflicts_open": 152,
+    "games_undumped": 99
   },
   {
     "id": "mbc-550",
@@ -1883,9 +2353,9 @@
       "Sega - Sega Mega CD + Sega CD"
     ],
     "releases": 591,
-    "games": 273,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 313,
+    "conflicts_open": 19,
+    "games_undumped": 27
   },
   {
     "id": "mega-drive",
@@ -1899,9 +2369,9 @@
       "Sega - Mega Drive - Genesis"
     ],
     "releases": 3946,
-    "games": 1801,
-    "conflicts_open": 33,
-    "games_undumped": 0
+    "games": 2278,
+    "conflicts_open": 384,
+    "games_undumped": 272
   },
   {
     "id": "mega-duck",
@@ -1913,9 +2383,49 @@
       "Welback - Mega Duck"
     ],
     "releases": 26,
-    "games": 26,
+    "games": 49,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 22
+  },
+  {
+    "id": "meta-quest-2",
+    "kind": "console",
+    "name": "Meta Quest 2",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1190,
+    "conflicts_open": 0,
+    "games_undumped": 1186
+  },
+  {
+    "id": "meta-quest-3",
+    "kind": "console",
+    "name": "Meta Quest 3",
+    "source": "igdb",
+    "releases": 0,
+    "games": 511,
+    "conflicts_open": 0,
+    "games_undumped": 504
+  },
+  {
+    "id": "microcomputer--1",
+    "kind": "other",
+    "name": "Microcomputer",
+    "source": "igdb",
+    "releases": 0,
+    "games": 6,
+    "conflicts_open": 0,
+    "games_undumped": 6
+  },
+  {
+    "id": "microvision--1",
+    "kind": "handheld",
+    "name": "Microvision",
+    "source": "igdb",
+    "releases": 0,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 11
   },
   {
     "id": "mobigo",
@@ -1930,6 +2440,16 @@
     "games": 46,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "mobile",
+    "kind": "handheld",
+    "name": "Legacy Mobile Device",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1803,
+    "conflicts_open": 0,
+    "games_undumped": 1798
   },
   {
     "id": "mp3-disc",
@@ -1958,9 +2478,9 @@
       "Microsoft - MSX"
     ],
     "releases": 954,
-    "games": 624,
-    "conflicts_open": 6,
-    "games_undumped": 0
+    "games": 1456,
+    "conflicts_open": 38,
+    "games_undumped": 830
   },
   {
     "id": "msx2",
@@ -1974,9 +2494,9 @@
       "Microsoft - MSX2"
     ],
     "releases": 202,
-    "games": 158,
-    "conflicts_open": 1,
-    "games_undumped": 0
+    "games": 361,
+    "conflicts_open": 3,
+    "games_undumped": 202
   },
   {
     "id": "my-vision",
@@ -2002,9 +2522,9 @@
       "Sharp - MZ-2200"
     ],
     "releases": 9,
-    "games": 9,
+    "games": 69,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 60
   },
   {
     "id": "mz-700",
@@ -2035,9 +2555,9 @@
       "Nokia - N-Gage"
     ],
     "releases": 1,
-    "games": 1,
+    "games": 79,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 72
   },
   {
     "id": "n64",
@@ -2051,9 +2571,9 @@
       "Nintendo - Nintendo 64"
     ],
     "releases": 1268,
-    "games": 511,
-    "conflicts_open": 2,
-    "games_undumped": 0
+    "games": 1349,
+    "conflicts_open": 32,
+    "games_undumped": 71
   },
   {
     "id": "naviken",
@@ -2081,9 +2601,19 @@
       "Nintendo - Nintendo DS"
     ],
     "releases": 700,
-    "games": 691,
+    "games": 3944,
+    "conflicts_open": 46,
+    "games_undumped": 3036
+  },
+  {
+    "id": "nec-pc-6000-series",
+    "kind": "computer",
+    "name": "NEC PC-6000 Series",
+    "source": "igdb",
+    "releases": 0,
+    "games": 114,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 114
   },
   {
     "id": "neo-geo-cd",
@@ -2097,9 +2627,29 @@
       "SNK - Neo Geo CD"
     ],
     "releases": 113,
-    "games": 102,
+    "games": 151,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 47
+  },
+  {
+    "id": "neogeoaes",
+    "kind": "console",
+    "name": "Neo Geo AES",
+    "source": "igdb",
+    "releases": 0,
+    "games": 170,
+    "conflicts_open": 0,
+    "games_undumped": 169
+  },
+  {
+    "id": "neogeomvs",
+    "kind": "arcade",
+    "name": "Neo Geo MVS",
+    "source": "igdb",
+    "releases": 0,
+    "games": 121,
+    "conflicts_open": 0,
+    "games_undumped": 120
   },
   {
     "id": "nes",
@@ -2114,9 +2664,9 @@
       "Nintendo - Nintendo Entertainment System"
     ],
     "releases": 7752,
-    "games": 3799,
-    "conflicts_open": 67,
-    "games_undumped": 0
+    "games": 4647,
+    "conflicts_open": 332,
+    "games_undumped": 460
   },
   {
     "id": "new-3ds",
@@ -2130,9 +2680,9 @@
       "Nintendo - New Nintendo 3DS"
     ],
     "releases": 136,
-    "games": 122,
+    "games": 171,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 47
   },
   {
     "id": "newton",
@@ -2160,9 +2710,9 @@
       "SNK - NeoGeo Pocket"
     ],
     "releases": 13,
-    "games": 12,
+    "games": 25,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 12
   },
   {
     "id": "ngpc",
@@ -2176,9 +2726,19 @@
       "SNK - NeoGeo Pocket Color"
     ],
     "releases": 128,
-    "games": 76,
-    "conflicts_open": 1,
-    "games_undumped": 0
+    "games": 106,
+    "conflicts_open": 2,
+    "games_undumped": 30
+  },
+  {
+    "id": "nimrod",
+    "kind": "computer",
+    "name": "Ferranti Nimrod Computer",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
   },
   {
     "id": "nintendo-kiosk",
@@ -2222,9 +2782,9 @@
       "VM Labs - Nuon"
     ],
     "releases": 45,
-    "games": 41,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 43,
+    "conflicts_open": 1,
+    "games_undumped": 2
   },
   {
     "id": "obscure-gamers",
@@ -2241,6 +2801,56 @@
     "games_undumped": 0
   },
   {
+    "id": "oculus-go",
+    "kind": "console",
+    "name": "Oculus Go",
+    "source": "igdb",
+    "releases": 0,
+    "games": 23,
+    "conflicts_open": 0,
+    "games_undumped": 23
+  },
+  {
+    "id": "oculus-quest",
+    "kind": "console",
+    "name": "Oculus Quest",
+    "source": "igdb",
+    "releases": 0,
+    "games": 459,
+    "conflicts_open": 0,
+    "games_undumped": 455
+  },
+  {
+    "id": "oculus-rift",
+    "kind": "console",
+    "name": "Oculus Rift",
+    "source": "igdb",
+    "releases": 0,
+    "games": 397,
+    "conflicts_open": 0,
+    "games_undumped": 395
+  },
+  {
+    "id": "oculus-vr",
+    "kind": "other",
+    "name": "Oculus VR",
+    "source": "igdb",
+    "releases": 0,
+    "games": 350,
+    "conflicts_open": 0,
+    "games_undumped": 350
+  },
+  {
+    "id": "odyssey--1",
+    "kind": "console",
+    "name": "Odyssey",
+    "source": "igdb",
+    "releases": 0,
+    "games": 39,
+    "conflicts_open": 0,
+    "games_undumped": 39
+  },
+  {
     "id": "odyssey2",
     "kind": "console",
     "name": "Magnavox Odyssey 2",
@@ -2252,9 +2862,9 @@
       "Magnavox - Odyssey 2"
     ],
     "releases": 133,
-    "games": 84,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 117,
+    "conflicts_open": 4,
+    "games_undumped": 33
   },
   {
     "id": "omni",
@@ -2271,6 +2881,26 @@
     "games_undumped": 0
   },
   {
+    "id": "onlive",
+    "kind": "other",
+    "name": "OnLive Game System",
+    "source": "igdb",
+    "releases": 0,
+    "games": 18,
+    "conflicts_open": 0,
+    "games_undumped": 18
+  },
+  {
+    "id": "ooparts",
+    "kind": "other",
+    "name": "OOParts",
+    "source": "igdb",
+    "releases": 0,
+    "games": 26,
+    "conflicts_open": 0,
+    "games_undumped": 26
+  },
+  {
     "id": "ouya",
     "kind": "console",
     "name": "Ouya",
@@ -2282,9 +2912,9 @@
       "Ouya - Ouya"
     ],
     "releases": 1782,
-    "games": 1782,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1827,
+    "conflicts_open": 1,
+    "games_undumped": 43
   },
   {
     "id": "palm-os",
@@ -2299,7 +2929,17 @@
       "Mobile - Palm OS"
     ],
     "releases": 781,
-    "games": 521,
+    "games": 544,
+    "conflicts_open": 0,
+    "games_undumped": 23
+  },
+  {
+    "id": "panasonic-jungle",
+    "kind": "handheld",
+    "name": "Panasonic Jungle",
+    "source": "igdb",
+    "releases": 0,
+    "games": 3,
     "conflicts_open": 0,
     "games_undumped": 0
   },
@@ -2313,9 +2953,9 @@
       "Panasonic - M2"
     ],
     "releases": 6,
-    "games": 6,
+    "games": 16,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 7
   },
   {
     "id": "pasopia",
@@ -2352,9 +2992,19 @@
       "IBM - PC compatible"
     ],
     "releases": 71890,
-    "games": 41330,
+    "games": 228356,
+    "conflicts_open": 99,
+    "games_undumped": 180011
+  },
+  {
+    "id": "pc-50x-family",
+    "kind": "console",
+    "name": "PC-50X Family",
+    "source": "igdb",
+    "releases": 0,
+    "games": 12,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 12
   },
   {
     "id": "pc-88",
@@ -2369,9 +3019,9 @@
       "NEC - PC-88 series"
     ],
     "releases": 8,
-    "games": 7,
+    "games": 572,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 563
   },
   {
     "id": "pc-98",
@@ -2387,9 +3037,9 @@
       "NEC - PC-98 series"
     ],
     "releases": 198,
-    "games": 192,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1122,
+    "conflicts_open": 4,
+    "games_undumped": 928
   },
   {
     "id": "pc-engine",
@@ -2403,9 +3053,9 @@
       "NEC - PC Engine - TurboGrafx-16"
     ],
     "releases": 510,
-    "games": 364,
-    "conflicts_open": 7,
-    "games_undumped": 0
+    "games": 458,
+    "conflicts_open": 109,
+    "games_undumped": 94
   },
   {
     "id": "pc-engine-cd",
@@ -2420,9 +3070,9 @@
       "NEC - PC Engine CD + TurboGrafx CD"
     ],
     "releases": 564,
-    "games": 447,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 499,
+    "conflicts_open": 10,
+    "games_undumped": 51
   },
   {
     "id": "pc-fx",
@@ -2436,9 +3086,59 @@
       "NEC - PC-FX & PC-FXGA"
     ],
     "releases": 79,
-    "games": 70,
+    "games": 78,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 8
+  },
+  {
+    "id": "pdp-7--1",
+    "kind": "other",
+    "name": "PDP-7",
+    "source": "igdb",
+    "releases": 0,
+    "games": 2,
+    "conflicts_open": 0,
+    "games_undumped": 2
+  },
+  {
+    "id": "pdp-8--1",
+    "kind": "computer",
+    "name": "PDP-8",
+    "source": "igdb",
+    "releases": 0,
+    "games": 3,
+    "conflicts_open": 0,
+    "games_undumped": 3
+  },
+  {
+    "id": "pdp1",
+    "kind": "computer",
+    "name": "PDP-1",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
+    "conflicts_open": 0,
+    "games_undumped": 1
+  },
+  {
+    "id": "pdp10",
+    "kind": "computer",
+    "name": "PDP-10",
+    "source": "igdb",
+    "releases": 0,
+    "games": 15,
+    "conflicts_open": 0,
+    "games_undumped": 15
+  },
+  {
+    "id": "pdp11",
+    "kind": "computer",
+    "name": "PDP-11",
+    "source": "igdb",
+    "releases": 0,
+    "games": 10,
+    "conflicts_open": 0,
+    "games_undumped": 10
   },
   {
     "id": "photo-cd",
@@ -2466,9 +3166,9 @@
       "Sega - PICO"
     ],
     "releases": 439,
-    "games": 249,
+    "games": 267,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 17
   },
   {
     "id": "pippin",
@@ -2483,9 +3183,29 @@
       "Apple-Bandai - Pippin"
     ],
     "releases": 121,
-    "games": 117,
+    "games": 141,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 24
+  },
+  {
+    "id": "plato--1",
+    "kind": "computer",
+    "name": "PLATO",
+    "source": "igdb",
+    "releases": 0,
+    "games": 15,
+    "conflicts_open": 0,
+    "games_undumped": 15
+  },
+  {
+    "id": "playdate",
+    "kind": "handheld",
+    "name": "Playdate",
+    "source": "igdb",
+    "releases": 0,
+    "games": 990,
+    "conflicts_open": 0,
+    "games_undumped": 986
   },
   {
     "id": "playdia",
@@ -2497,9 +3217,19 @@
       "Bandai - Playdia Quick Interactive System"
     ],
     "releases": 39,
-    "games": 39,
+    "games": 54,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 15
+  },
+  {
+    "id": "plug-and-play",
+    "kind": "other",
+    "name": "Plug & Play",
+    "source": "igdb",
+    "releases": 0,
+    "games": 800,
+    "conflicts_open": 0,
+    "games_undumped": 787
   },
   {
     "id": "pocket-challenge-v2",
@@ -2543,9 +3273,19 @@
       "Mobile - Pocket PC"
     ],
     "releases": 533,
-    "games": 184,
+    "games": 276,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 90
+  },
+  {
+    "id": "pocketstation",
+    "kind": "handheld",
+    "name": "PocketStation",
+    "source": "igdb",
+    "releases": 0,
+    "games": 12,
+    "conflicts_open": 0,
+    "games_undumped": 12
   },
   {
     "id": "pokemon-mini",
@@ -2559,9 +3299,9 @@
       "Nintendo - Pokemon Mini"
     ],
     "releases": 46,
-    "games": 22,
+    "games": 53,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 31
   },
   {
     "id": "polymega",
@@ -2573,9 +3313,9 @@
       "Playmaji - Polymega"
     ],
     "releases": 3,
-    "games": 3,
+    "games": 23,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 20
   },
   {
     "id": "project-egg",
@@ -2631,9 +3371,9 @@
       "Sony - PlayStation Vita"
     ],
     "releases": 51,
-    "games": 51,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 2168,
+    "conflicts_open": 2,
+    "games_undumped": 2100
   },
   {
     "id": "ps1",
@@ -2646,10 +3386,10 @@
     "source_names": [
       "Sony - PlayStation"
     ],
-    "releases": 12786,
-    "games": 7211,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "releases": 12787,
+    "games": 7851,
+    "conflicts_open": 270,
+    "games_undumped": 542
   },
   {
     "id": "ps2",
@@ -2663,9 +3403,9 @@
       "Sony - PlayStation 2"
     ],
     "releases": 12245,
-    "games": 5829,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 6503,
+    "conflicts_open": 207,
+    "games_undumped": 554
   },
   {
     "id": "ps3",
@@ -2679,9 +3419,9 @@
       "Sony - PlayStation 3"
     ],
     "releases": 5556,
-    "games": 2900,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 5661,
+    "conflicts_open": 50,
+    "games_undumped": 2651
   },
   {
     "id": "ps4",
@@ -2695,9 +3435,9 @@
       "Sony - PlayStation 4"
     ],
     "releases": 11057,
-    "games": 9613,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 24102,
+    "conflicts_open": 126,
+    "games_undumped": 14428
   },
   {
     "id": "ps5",
@@ -2711,9 +3451,9 @@
       "Sony - PlayStation 5"
     ],
     "releases": 604,
-    "games": 495,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 12085,
+    "conflicts_open": 6,
+    "games_undumped": 11555
   },
   {
     "id": "psion",
@@ -2742,9 +3482,29 @@
       "Sony - PlayStation Portable"
     ],
     "releases": 15812,
-    "games": 12598,
+    "games": 13724,
+    "conflicts_open": 425,
+    "games_undumped": 1095
+  },
+  {
+    "id": "psvr",
+    "kind": "console",
+    "name": "PlayStation VR",
+    "source": "igdb",
+    "releases": 0,
+    "games": 598,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 597
+  },
+  {
+    "id": "psvr2",
+    "kind": "console",
+    "name": "PlayStation VR2",
+    "source": "igdb",
+    "releases": 0,
+    "games": 466,
+    "conflicts_open": 0,
+    "games_undumped": 464
   },
   {
     "id": "psx-cheat-updates",
@@ -2761,6 +3521,16 @@
     "games_undumped": 0
   },
   {
+    "id": "r-zone",
+    "kind": "handheld",
+    "name": "R-Zone",
+    "source": "igdb",
+    "releases": 0,
+    "games": 30,
+    "conflicts_open": 0,
+    "games_undumped": 30
+  },
+  {
     "id": "satellaview",
     "kind": "console",
     "name": "Satellaview",
@@ -2772,9 +3542,9 @@
       "Nintendo - Satellaview"
     ],
     "releases": 622,
-    "games": 619,
+    "games": 856,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 236
   },
   {
     "id": "saturn",
@@ -2789,9 +3559,29 @@
       "Sega - Sega Saturn"
     ],
     "releases": 2529,
-    "games": 1321,
+    "games": 1531,
+    "conflicts_open": 40,
+    "games_undumped": 189
+  },
+  {
+    "id": "sdssigma7",
+    "kind": "computer",
+    "name": "SDS Sigma 7",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 1
+  },
+  {
+    "id": "sega-cd-32x",
+    "kind": "console",
+    "name": "Sega CD 32X",
+    "source": "igdb",
+    "releases": 0,
+    "games": 9,
+    "conflicts_open": 0,
+    "games_undumped": 8
   },
   {
     "id": "sg-1000",
@@ -2806,9 +3596,9 @@
       "Sega - SG-1000 - SC-3000"
     ],
     "releases": 247,
-    "games": 124,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 155,
+    "conflicts_open": 15,
+    "games_undumped": 31
   },
   {
     "id": "sgi-indigo",
@@ -2825,6 +3615,26 @@
     "games_undumped": 0
   },
   {
+    "id": "sinclair-ql",
+    "kind": "computer",
+    "name": "Sinclair QL",
+    "source": "igdb",
+    "releases": 0,
+    "games": 6,
+    "conflicts_open": 0,
+    "games_undumped": 6
+  },
+  {
+    "id": "sinclair-zx81",
+    "kind": "computer",
+    "name": "Sinclair ZX81",
+    "source": "igdb",
+    "releases": 0,
+    "games": 153,
+    "conflicts_open": 0,
+    "games_undumped": 153
+  },
+  {
     "id": "snes",
     "kind": "console",
     "name": "Super Nintendo Entertainment System",
@@ -2836,9 +3646,19 @@
       "Nintendo - Super Nintendo Entertainment System"
     ],
     "releases": 4406,
-    "games": 2026,
-    "conflicts_open": 20,
-    "games_undumped": 0
+    "games": 3265,
+    "conflicts_open": 379,
+    "games_undumped": 247
+  },
+  {
+    "id": "sol-20",
+    "kind": "computer",
+    "name": "Sol-20",
+    "source": "igdb",
+    "releases": 0,
+    "games": 15,
+    "conflicts_open": 0,
+    "games_undumped": 15
   },
   {
     "id": "sony-ebook",
@@ -2868,6 +3688,26 @@
     "games": 28,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "stadia",
+    "kind": "other",
+    "name": "Google Stadia",
+    "source": "igdb",
+    "releases": 0,
+    "games": 374,
+    "conflicts_open": 0,
+    "games_undumped": 372
+  },
+  {
+    "id": "steam-vr",
+    "kind": "other",
+    "name": "SteamVR",
+    "source": "igdb",
+    "releases": 0,
+    "games": 3152,
+    "conflicts_open": 0,
+    "games_undumped": 3131
   },
   {
     "id": "studio-2",
@@ -2935,7 +3775,7 @@
       "Funtech - Super Acan"
     ],
     "releases": 12,
-    "games": 12,
+    "games": 23,
     "conflicts_open": 0,
     "games_undumped": 0
   },
@@ -2951,9 +3791,9 @@
       "Epoch - Super Cassette Vision"
     ],
     "releases": 34,
-    "games": 32,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 41,
+    "conflicts_open": 6,
+    "games_undumped": 9
   },
   {
     "id": "super-mario-maker",
@@ -2970,6 +3810,16 @@
     "games_undumped": 0
   },
   {
+    "id": "super-nes-cd-rom-system",
+    "kind": "console",
+    "name": "Super NES CD-ROM System",
+    "source": "igdb",
+    "releases": 0,
+    "games": 7,
+    "conflicts_open": 0,
+    "games_undumped": 6
+  },
+  {
     "id": "supergrafx",
     "kind": "console",
     "name": "PC Engine SuperGrafx",
@@ -2981,9 +3831,9 @@
       "NEC - PC Engine SuperGrafx"
     ],
     "releases": 7,
-    "games": 7,
+    "games": 13,
     "conflicts_open": 1,
-    "games_undumped": 0
+    "games_undumped": 5
   },
   {
     "id": "supervision",
@@ -2995,9 +3845,29 @@
       "Watara - Supervision"
     ],
     "releases": 74,
-    "games": 70,
+    "games": 88,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 18
+  },
+  {
+    "id": "switch",
+    "kind": "console",
+    "name": "Nintendo Switch",
+    "source": "igdb",
+    "releases": 0,
+    "games": 25692,
+    "conflicts_open": 0,
+    "games_undumped": 25503
+  },
+  {
+    "id": "switch-2",
+    "kind": "console",
+    "name": "Nintendo Switch 2",
+    "source": "igdb",
+    "releases": 0,
+    "games": 1303,
+    "conflicts_open": 0,
+    "games_undumped": 1302
   },
   {
     "id": "symbian",
@@ -3017,6 +3887,36 @@
     "games_undumped": 0
   },
   {
+    "id": "tatung-einstein",
+    "kind": "computer",
+    "name": "Tatung Einstein",
+    "source": "igdb",
+    "releases": 0,
+    "games": 16,
+    "conflicts_open": 0,
+    "games_undumped": 16
+  },
+  {
+    "id": "terebikko-slash-see-n-say-video-phone",
+    "kind": "console",
+    "name": "Terebikko / See 'n Say Video Phone",
+    "source": "igdb",
+    "releases": 0,
+    "games": 29,
+    "conflicts_open": 0,
+    "games_undumped": 29
+  },
+  {
+    "id": "thomson-mo5",
+    "kind": "computer",
+    "name": "Thomson MO5",
+    "source": "igdb",
+    "releases": 0,
+    "games": 20,
+    "conflicts_open": 0,
+    "games_undumped": 20
+  },
+  {
     "id": "ti-99-4a",
     "kind": "computer",
     "name": "TI-99/4A",
@@ -3028,9 +3928,9 @@
       "Texas Instruments - TI-99-4A"
     ],
     "releases": 9,
-    "games": 9,
+    "games": 283,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 272
   },
   {
     "id": "ti-calculators",
@@ -3045,6 +3945,46 @@
     "games": 3,
     "conflicts_open": 0,
     "games_undumped": 0
+  },
+  {
+    "id": "tomy-tutor-slash-pyuta-slash-grandstand-tutor",
+    "kind": "computer",
+    "name": "Tomy Tutor / Pyuta / Grandstand Tutor",
+    "source": "igdb",
+    "releases": 0,
+    "games": 30,
+    "conflicts_open": 0,
+    "games_undumped": 30
+  },
+  {
+    "id": "trs-80",
+    "kind": "computer",
+    "name": "TRS-80",
+    "source": "igdb",
+    "releases": 0,
+    "games": 235,
+    "conflicts_open": 0,
+    "games_undumped": 234
+  },
+  {
+    "id": "trs-80-color-computer",
+    "kind": "computer",
+    "name": "TRS-80 Color Computer",
+    "source": "igdb",
+    "releases": 0,
+    "games": 143,
+    "conflicts_open": 0,
+    "games_undumped": 143
+  },
+  {
+    "id": "uzebox",
+    "kind": "console",
+    "name": "Uzebox",
+    "source": "igdb",
+    "releases": 0,
+    "games": 87,
+    "conflicts_open": 0,
+    "games_undumped": 84
   },
   {
     "id": "v-flash",
@@ -3070,9 +4010,9 @@
       "VTech - V.Smile"
     ],
     "releases": 463,
-    "games": 85,
+    "games": 89,
     "conflicts_open": 22,
-    "games_undumped": 0
+    "games_undumped": 4
   },
   {
     "id": "vc4000",
@@ -3084,9 +4024,9 @@
       "Interton - VC 4000"
     ],
     "releases": 57,
-    "games": 57,
+    "games": 83,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 26
   },
   {
     "id": "vectrex",
@@ -3100,9 +4040,9 @@
       "GCE - Vectrex"
     ],
     "releases": 48,
-    "games": 39,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 104,
+    "conflicts_open": 2,
+    "games_undumped": 65
   },
   {
     "id": "vg-documents",
@@ -3186,9 +4126,9 @@
       "Commodore - VIC-20"
     ],
     "releases": 293,
-    "games": 293,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 433,
+    "conflicts_open": 9,
+    "games_undumped": 139
   },
   {
     "id": "video-cd",
@@ -3247,9 +4187,9 @@
       "Nintendo - Virtual Boy"
     ],
     "releases": 81,
-    "games": 54,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 91,
+    "conflicts_open": 2,
+    "games_undumped": 11
   },
   {
     "id": "vis",
@@ -3280,6 +4220,26 @@
     "games_undumped": 0
   },
   {
+    "id": "visionos",
+    "kind": "operating-system",
+    "name": "visionOS",
+    "source": "igdb",
+    "releases": 0,
+    "games": 67,
+    "conflicts_open": 0,
+    "games_undumped": 67
+  },
+  {
+    "id": "visual-memory-unit-slash-visual-memory-system",
+    "kind": "handheld",
+    "name": "Visual Memory Unit / Visual Memory System",
+    "source": "igdb",
+    "releases": 0,
+    "games": 4,
+    "conflicts_open": 0,
+    "games_undumped": 4
+  },
+  {
     "id": "vtech-laptop",
     "kind": "computer",
     "name": "VTech Learning Laptop",
@@ -3306,9 +4266,9 @@
       "Nintendo - Wii"
     ],
     "releases": 4031,
-    "games": 1913,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 3487,
+    "conflicts_open": 127,
+    "games_undumped": 1386
   },
   {
     "id": "wii-u",
@@ -3322,9 +4282,29 @@
       "Nintendo - Wii U"
     ],
     "releases": 691,
-    "games": 398,
+    "games": 1620,
+    "conflicts_open": 16,
+    "games_undumped": 1133
+  },
+  {
+    "id": "windows-mixed-reality",
+    "kind": "other",
+    "name": "Windows Mixed Reality",
+    "source": "igdb",
+    "releases": 0,
+    "games": 148,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 145
+  },
+  {
+    "id": "winphone",
+    "kind": "operating-system",
+    "name": "Windows Phone",
+    "source": "igdb",
+    "releases": 0,
+    "games": 600,
+    "conflicts_open": 0,
+    "games_undumped": 598
   },
   {
     "id": "wonderswan",
@@ -3338,9 +4318,9 @@
       "Bandai - WonderSwan"
     ],
     "releases": 257,
-    "games": 228,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 250,
+    "conflicts_open": 5,
+    "games_undumped": 22
   },
   {
     "id": "wonderswan-color",
@@ -3354,9 +4334,9 @@
       "Bandai - WonderSwan Color"
     ],
     "releases": 254,
-    "games": 217,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 248,
+    "conflicts_open": 3,
+    "games_undumped": 31
   },
   {
     "id": "x1",
@@ -3370,9 +4350,9 @@
       "Sharp - X1"
     ],
     "releases": 8,
-    "games": 8,
+    "games": 256,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 247
   },
   {
     "id": "x68000",
@@ -3386,9 +4366,9 @@
       "Sharp - X68000"
     ],
     "releases": 35,
-    "games": 31,
+    "games": 428,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 394
   },
   {
     "id": "xbox",
@@ -3402,9 +4382,9 @@
       "Microsoft - Xbox"
     ],
     "releases": 2716,
-    "games": 1252,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 1411,
+    "conflicts_open": 64,
+    "games_undumped": 100
   },
   {
     "id": "xbox-360",
@@ -3418,9 +4398,9 @@
       "Microsoft - Xbox 360"
     ],
     "releases": 22811,
-    "games": 20887,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 21580,
+    "conflicts_open": 134,
+    "games_undumped": 591
   },
   {
     "id": "xbox-one",
@@ -3434,9 +4414,9 @@
       "Microsoft - Xbox One"
     ],
     "releases": 8767,
-    "games": 8552,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 20469,
+    "conflicts_open": 18,
+    "games_undumped": 11865
   },
   {
     "id": "xbox-series",
@@ -3450,9 +4430,9 @@
       "Microsoft - Xbox Series X"
     ],
     "releases": 167,
-    "games": 143,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 9183,
+    "conflicts_open": 2,
+    "games_undumped": 9007
   },
   {
     "id": "zaurus",
@@ -3481,9 +4461,19 @@
       "Zeebo - Zeebo"
     ],
     "releases": 61,
-    "games": 61,
+    "games": 65,
+    "conflicts_open": 1,
+    "games_undumped": 3
+  },
+  {
+    "id": "zod",
+    "kind": "handheld",
+    "name": "Tapwave Zodiac",
+    "source": "igdb",
+    "releases": 0,
+    "games": 18,
     "conflicts_open": 0,
-    "games_undumped": 0
+    "games_undumped": 18
   },
   {
     "id": "zx-spectrum",
@@ -3497,8 +4487,8 @@
       "Sinclair - ZX Spectrum +3"
     ],
     "releases": 130,
-    "games": 130,
-    "conflicts_open": 0,
-    "games_undumped": 0
+    "games": 2537,
+    "conflicts_open": 11,
+    "games_undumped": 2399
   }
 ]
