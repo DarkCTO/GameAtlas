@@ -85,8 +85,10 @@ wd_query() {
 }
 
 wd_games() {   # wd_games <qid> > items JSON array
-    local q="$1" a b
-    a="$(wd_query "SELECT ?g (SAMPLE(?en) AS ?le) (SAMPLE(?mul) AS ?lm) (SAMPLE(?ja) AS ?lj)
+    # Results go through files: a big platform's JSON is over the limit of a
+    # command-line argument.
+    local q="$1" a="$GA_TMP/wd.$1.a" b="$GA_TMP/wd.$1.b"
+    wd_query "SELECT ?g (SAMPLE(?en) AS ?le) (SAMPLE(?mul) AS ?lm) (SAMPLE(?ja) AS ?lj)
   (GROUP_CONCAT(DISTINCT ?alias; separator=\"\\u001f\") AS ?aliases)
   (GROUP_CONCAT(DISTINCT STRAFTER(STR(?p), \"entity/\"); separator=\" \") AS ?platforms)
   (MIN(?date) AS ?d) (GROUP_CONCAT(DISTINCT ?rd; separator=\" \") AS ?redump)
@@ -99,12 +101,12 @@ WHERE {
   OPTIONAL { ?g skos:altLabel ?alias FILTER(LANG(?alias) IN (\"en\", \"mul\")) }
   OPTIONAL { ?g wdt:P577 ?date } OPTIONAL { ?g wdt:P5290 ?rd } OPTIONAL { ?g wdt:P5794 ?igdb }
   OPTIONAL { ?g wdt:P11688 ?moby } OPTIONAL { ?g wdt:P11393 ?ra } OPTIONAL { ?g wdt:P7756 ?ss }
-} GROUP BY ?g")" || return 1
-    b="$(wd_query "SELECT ?g ?prop ?v WHERE {
+} GROUP BY ?g" > "$a" || return 1
+    wd_query "SELECT ?g ?prop ?v WHERE {
   VALUES ?t { $WD_TYPES } ?g wdt:P31 ?t; wdt:P400 wd:$q.
   { ?g wdt:P178 ?v. BIND(\"developers\" AS ?prop) } UNION { ?g wdt:P123 ?v. BIND(\"publishers\" AS ?prop) } UNION
-  { ?g wdt:P136 ?v. BIND(\"genres\" AS ?prop) } UNION { ?g wdt:P179 ?v. BIND(\"series\" AS ?prop) } }")" || return 1
-    jq -n --argjson a "$a" --argjson b "$b" '
+  { ?g wdt:P136 ?v. BIND(\"genres\" AS ?prop) } UNION { ?g wdt:P179 ?v. BIND(\"series\" AS ?prop) } }" > "$b" || return 1
+    jq -n --slurpfile A "$a" --slurpfile B "$b" '$A[0] as $a | $B[0] as $b |
       def v($k): .[$k].value // null;
       def q: if . then split("/")[-1] else null end;
       ($b.results.bindings | map({g: (v("g") | q), p: v("prop"), v: (v("v") | q)}) | group_by(.g)
@@ -124,10 +126,12 @@ fetch_wikidata() {
     local dir="$GA_CACHE/wikidata" qid pid items failed=0 todo
     mkdir -p "$dir"
     while IFS=$'\t' read -r pid qid; do
-        if items="$(wd_games "$qid")"; then
-            jq -n --arg q "$qid" --arg d "$(date -u +%F)" --argjson i "$items" '{qid: $q, fetched: $d, items: $i}' > "$dir/$qid.json.tmp" \
+        # GAMEATLAS_WIKIDATA_MISSING=1: only platforms not in the cache yet.
+        [ -n "${GAMEATLAS_WIKIDATA_MISSING:-}" ] && [ -s "$dir/$qid.json" ] && continue
+        if wd_games "$qid" > "$GA_TMP/wd.items" && [ -s "$GA_TMP/wd.items" ]; then
+            jq -n --arg q "$qid" --arg d "$(date -u +%F)" --slurpfile i "$GA_TMP/wd.items" '{qid: $q, fetched: $d, items: $i[0]}' > "$dir/$qid.json.tmp" \
                 && mv -f "$dir/$qid.json.tmp" "$dir/$qid.json"
-            log "  Wikidata $qid ($pid): $(jq length <<< "$items") games"
+            log "  Wikidata $qid ($pid): $(jq length "$GA_TMP/wd.items") games"
         else
             log "  Wikidata $qid ($pid): failed, keeping the cached copy"; failed=1
         fi
@@ -140,9 +144,9 @@ fetch_wikidata() {
         printf '%s\n' "$todo" | split -l 400 - "$GA_TMP/wdl."
         local f out
         for f in "$GA_TMP"/wdl.*; do
-            out="$(wd_query "SELECT ?v (SAMPLE(?l) AS ?label) WHERE { VALUES ?v { $(sed 's/^/wd:/' "$f" | tr '\n' ' ') }
-  ?v rdfs:label ?l FILTER(LANG(?l) IN (\"en\", \"mul\")) } GROUP BY ?v")" || { failed=1; continue; }
-            jq --argjson r "$out" '. + ($r.results.bindings | map({key: (.v.value | split("/")[-1]), value: .label.value}) | from_entries)' \
+            wd_query "SELECT ?v (SAMPLE(?l) AS ?label) WHERE { VALUES ?v { $(sed 's/^/wd:/' "$f" | tr '\n' ' ') }
+  ?v rdfs:label ?l FILTER(LANG(?l) IN (\"en\", \"mul\")) } GROUP BY ?v" > "$GA_TMP/wd.labels" || { failed=1; continue; }
+            jq --slurpfile R "$GA_TMP/wd.labels" '$R[0] as $r | . + ($r.results.bindings | map({key: (.v.value | split("/")[-1]), value: .label.value}) | from_entries)' \
                 "$dir/labels.json" > "$dir/labels.json.tmp" && mv -f "$dir/labels.json.tmp" "$dir/labels.json"
         done
     fi

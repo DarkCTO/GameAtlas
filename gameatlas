@@ -155,6 +155,9 @@ igdb_tables() {
            ([.platforms[]? | tostring | $pid[0][.] // empty] | unique | join(" ")),
            ($dev | join("\u001f")),
            ([$ic[] | select(.porting) | .company] | names($co) | join("\u001f")),
+           ({cover: .cover.image_id?, screenshots: [.screenshots[]?.image_id | select(.)], artworks: [.artworks[]?.image_id | select(.)],
+             videos: [.videos[]? | select(.video_id) | {id: .video_id, name}]} | with_entries(select(.value != null and .value != []))
+             | if . == {} then "" else tojson end),
            ({id: .id, slug: .slug, name: .name, url: .url, type: ((.game_type // null) | if . then ($gt[0][tostring] // tostring) else null end),
              first_release_date: (.first_release_date | day), parent_game: .parent_game, version_parent: .version_parent,
              version_title: .version_title, developers: $dev,

@@ -54,10 +54,10 @@ if [ -d "$data/games" ]; then
     jq -r '.[] | select(.games > 0) | .id' "$tmp/platforms.json" | while IFS= read -r pid; do
         jq -n -c --slurpfile g <(find "$data/games" -path "$data/games/$pid.jsonl" -o -path "$data/games/$pid/*.jsonl" | xargs -r cat) \
             --slurpfile r <(find "$data/releases" -path "$data/releases/$pid.jsonl" -o -path "$data/releases/$pid/*.jsonl" | xargs -r cat) '
-            ($r | map({key: .id, value: ({n: .name, r: .regions, l: .languages, s: .status, v: .version, ra: .retroachievements,
+            ($r | map({key: .id, value: ({id: .id, n: .name, sy: .system, r: .regions, l: .languages, s: .status, v: .version, ra: .retroachievements,
                 f: [.files[]? | {n: (.name // ("." + (.ext // "?"))), s: .size, c: .crc32, h: .sha1}]}
                 | with_entries(select(.value != null and .value != [])))}) | from_entries) as $R
-            | [$g[] | {id, t: .title, tl: .title_local, y: .year, d: .developer, p: .publisher, w: .wikidata, ig: .igdb, wk: .work,
+            | [$g[] | {id, t: .title, tl: .title_local, y: .year, d: .developer, p: .publisher, w: .wikidata, ig: .igdb, m: .media, ld: .lead, wk: .work,
                 du: (.dumped // true), rel: [.releases[] | $R[.] // empty]} | with_entries(select(.value != null)) ]
             | sort_by(.t | ascii_downcase)' > "$out/p/$pid.json"
         # Over 2 MB: one file per initial of the game id (a-z, 0, _), as in data/.
