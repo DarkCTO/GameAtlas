@@ -89,7 +89,8 @@ jobs:
             echo "No changes"
           else
             git commit -q -m "Data: $(date -u +%Y-%m-%d)" -m "$(jq . data/summary.json)"
-            git push
+            # Commits pushed during the run (decisions, code) go under this one.
+            git pull -q --rebase origin main && git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Publish the SQLite file
