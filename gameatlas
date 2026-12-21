@@ -128,7 +128,7 @@ igdb_tables() {
         }
         {   # IGDB platform: id slug name abbreviation alternative type
             kind = ($6 == 1) ? "console" : ($6 == 2) ? "arcade" : ($6 == 4) ? "operating-system" : ($6 == 5) ? "handheld" : ($6 == 6) ? "computer" : "other"
-            if ($2 in OVER) pid = OVER[$2]
+            if ($2 in OVER) { if (OVER[$2] == "-") next; pid = OVER[$2]; if (!(pid in PID)) { print $1, pid, $3, 1, kind, $2; next } }
             else if ($2 in PID) pid = $2
             else if (match_key($3) in K) pid = K[match_key($3)]
             else if ($5 != "" && match_key($5) in K) pid = K[match_key($5)]
@@ -136,16 +136,19 @@ igdb_tables() {
             print $1, (pid != "" ? pid : $2), $3, (pid == "" ? 1 : 0), kind, $2
         }' "$GA_ROOT/curated/igdb-platforms.tsv" "$GA_ROOT/curated/platforms.tsv" "$out/igdb_platforms.raw" > "$out/igdb_platforms.tsv"
     # Names of companies, genres, franchises, collections, game types, regions.
-    jq -n -c '[inputs | {key: (.id | tostring), value: (.name // .type // .region)}] | from_entries' "$d/companies.jsonl" > "$out/igdb_companies.json"
+    jq -n -c '[inputs | {key: (.id | tostring), value: (.name // .type // .region // .status)}] | from_entries' "$d/companies.jsonl" > "$out/igdb_companies.json"
     local f
-    for f in genres franchises collections game_types release_date_regions; do
-        if [ -s "$d/$f.jsonl" ]; then jq -n -c '[inputs | {key: (.id | tostring), value: (.name // .type // .region)}] | from_entries' "$d/$f.jsonl"; else echo '{}'; fi > "$out/igdb_$f.json"
+    for f in genres franchises collections game_types game_statuses release_date_regions; do
+        if [ -s "$d/$f.jsonl" ]; then jq -n -c '[inputs | {key: (.id | tostring), value: (.name // .type // .region // .status)}] | from_entries' "$d/$f.jsonl"; else echo '{}'; fi > "$out/igdb_$f.json"
     done
     "${AWK[@]}" -F'\t' '{ printf "%s%s:%s", (NR > 1 ? "," : "{"), "\"" $1 "\"", "\"" $2 "\"" } END { print (NR ? "}" : "{}") }' "$out/igdb_platforms.tsv" > "$out/igdb_pids.json"
     jq -r --slurpfile co "$out/igdb_companies.json" --slurpfile ge "$out/igdb_genres.json" --slurpfile fr "$out/igdb_franchises.json" \
         --slurpfile cl "$out/igdb_collections.json" --slurpfile gt "$out/igdb_game_types.json" --slurpfile rr "$out/igdb_release_date_regions.json" \
+        --slurpfile gs "$out/igdb_game_statuses.json" \
         --slurpfile pid "$out/igdb_pids.json" '
         def names($m): map(tostring | $m[0][.] // empty) | unique;
+        # DLC, packs and add-ons, updates and seasons are not games of their own.
+        select((.game_type // 0) as $t | [1, 13, 14, 7] | index($t) | not) |
         def day: if . then (todate | .[0:10]) else null end;
         (.involved_companies // []) as $ic
         | ([$ic[] | select(.developer) | .company] | names($co)) as $dev
@@ -169,7 +172,12 @@ igdb_tables() {
              release_dates: ([.release_dates[]? | select(.date) | {platform: ($pid[0][.platform | tostring] // null),
                  date: (.date | day), region: ((.release_region // null) | if . then ($rr[0][tostring] // tostring) else null end)}
                  | with_entries(select(.value != null))] | unique)}
-            | with_entries(select(.value != null and .value != [])) | tojson)
+            | with_entries(select(.value != null and .value != [])) | tojson),
+           (if (.game_type // 0) == 0 then "Main Game" else ($gt[0][.game_type | tostring] // "") end),
+           ((.game_status // null) | if . then ($gs[0][tostring] // "") else "" end),
+           # The game this one is a version of: an edition, or a port or
+           # expanded release of it (remakes and remasters are works of their own).
+           ((.game_type // 0) as $t | .version_parent // (if [10, 11] | index($t) then .parent_game else null end) // "")
           ] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$d/games.jsonl" > "$out/igdb_games.tsv"
 }
 
@@ -224,7 +232,7 @@ cmd_build() {
     clone_regexes "$t"
     grep -v '^#' "$GA_ROOT/curated/platforms.tsv" > "$t/platforms.tsv"
     log "build: $(wc -l < "$t/releases.tsv") releases, grouping and linking ($((SECONDS - start))s)"
-    "${AWK[@]}" -v stats="$t/stats.tsv" -f "$GA_ROOT/lib/json.awk" -f "$GA_ROOT/lib/names.awk" -f "$GA_ROOT/lib/build.awk" \
+    "${AWK[@]}" -v stats="$t/stats.tsv" -v wmap="$t/workmap.tsv" -f "$GA_ROOT/lib/json.awk" -f "$GA_ROOT/lib/names.awk" -f "$GA_ROOT/lib/build.awk" \
         "$t/platforms.tsv" "$t/clonelists.tsv" "$t/clonelists_rx.tsv" "$t/metadata.tsv" "$t/annotations.tsv" "$t/ra.tsv" "$t/mia.tsv" \
         "$t/decisions.tsv" "$t/wd_items.tsv" "$t/wd_platform.tsv" "$t/igdb_platforms.tsv" "$t/igdb_games.tsv" "$t/releases.tsv" > "$t/out.tsv"
     log "build: writing $out ($((SECONDS - start))s)"
@@ -241,10 +249,14 @@ write_data() {
     for sub in releases games conflicts; do rm -rf "${out:?}/$sub"; done
     rm -rf "$out/works" "$out/works.jsonl"
     LC_ALL=C sort -t$'\t' -k1,1 -k2,2 -S 25% "$t/out.tsv" |
-        "${AWK[@]}" -F'\t' -v out="$out" '
+        "${AWK[@]}" -F'\t' -v out="$out" -v wmap="$t/workmap.tsv" '
+            # Games name their work by the key they started in: the work it ended in.
+            BEGIN { while ((getline l < wmap) > 0) { i = index(l, "\t"); W[substr(l, 1, i - 1)] = substr(l, i + 1) } }
             $1 != path { if (path != "") close(f); path = $1; f = out "/" path; d = f; sub(/\/[^\/]*$/, "", d)
                          if (!(d in made)) { system("mkdir -p \"" d "\""); made[d] = 1 } }
-            { i = index($0, "\t"); j = index(substr($0, i + 1), "\t"); print substr($0, i + j + 1) > f }'
+            { i = index($0, "\t"); j = index(substr($0, i + 1), "\t"); s = substr($0, i + j + 1)
+              while ((i = index(s, "\"@W@")) > 0) { j = index(substr(s, i + 4), "@\""); s = substr(s, 1, i - 1) W[substr(s, i + 4, j - 1)] substr(s, i + j + 5) }
+              print s > f }'
     # platforms.json and summary.json from the statistics.
     jq -n -R --rawfile pt "$t/platforms.tsv" --rawfile st "$t/stats.tsv" '
         ($st | split("\n") | map(select(length > 0) | split("\t"))) as $s

@@ -94,6 +94,10 @@ cat > "$T/rd/Sony - PlayStation - Datfile (2) (2026-01-01).dat" << 'EOF'
 		<category>Games</category>
 		<rom name="Disc Saga (Europe) (En,Fr) (Disc 1).bin" size="100" crc="0000000c" md5="0000000000000000000000000000000c" sha1="000000000000000000000000000000000000000c"/>
 	</game>
+	<game name="Test Quest (USA)" id="70004">
+		<category>Games</category>
+		<rom name="Test Quest (USA).bin" size="100" crc="0000000d" md5="0000000000000000000000000000000d" sha1="000000000000000000000000000000000000000d"/>
+	</game>
 </datafile>
 EOF
 mkzip "$C/redump/PSX.zip" "$T/rd"
@@ -138,6 +142,8 @@ cat > games.jsonl << 'EOF'
 {"id":5001,"name":"Test Quest","slug":"test-quest","first_release_date":612662400,"platforms":[18],"cover":{"id":1,"image_id":"cotest1"},"screenshots":[{"id":2,"image_id":"sctest1"}],"videos":[{"id":3,"video_id":"yt0000001","name":"Trailer"}],"involved_companies":[{"id":1,"company":72,"developer":true}]}
 {"id":5002,"name":"Never Dumped","slug":"never-dumped","first_release_date":631152000,"platforms":[18,39],"alternative_names":[{"id":2,"name":"Nie Gedumpt"}]}
 {"id":5003,"name":"Phone Only","slug":"phone-only","platforms":[39],"genres":[8]}
+{"id":5004,"name":"Never Dumped","slug":"never-dumped--1","game_type":11,"parent_game":5002,"platforms":[7]}
+{"id":5005,"name":"Disc Saga","slug":"disc-saga","first_release_date":1420070400,"platforms":[39]}
 EOF
 printf '%s\n' '{"id":70,"name":"Fictional Soft"}' '{"id":72,"name":"Other Studio"}' > companies.jsonl
 echo '{"id":8,"name":"Puzzle"}' > genres.jsonl
@@ -155,7 +161,7 @@ D="$GAMEATLAS_DATA"
 NES="$D/releases/nes.jsonl" PSX="$D/releases/ps1.jsonl"
 check "every output line is JSON" bash -c "find '$D' -name '*.jsonl' -exec cat {} + | jq -e -c . > /dev/null"
 jqt "No-Intro releases" "$NES" 'length == 5'
-jqt "Redump releases" "$PSX" 'length == 3'
+jqt "Redump releases" "$PSX" 'length == 4'
 jqt "scene release records are left out" "$NES" 'map(tostring) | all(contains("scene") | not)'
 jqt "dumper names are left out" "$NES" 'map(tostring) | all(contains("Someone") | not)'
 jqt "clone joins its parent's game" "$NES" 'map(select(.number == "0001" or .number == "0002") | .game) | unique == ["nes:test-quest"]'
@@ -163,7 +169,7 @@ jqt "langchecked claim" "$NES" '.[] | select(.number == "0001") | .languages_fro
 jqt "refresh rate from the annotations" "$NES" '.[] | select(.number == "0001") | .refresh_rate == "60"'
 jqt "RetroAchievements by hash" "$NES" '.[] | select(.number == "0001") | .retroachievements == true'
 jqt "MIA by CRC, any case" "$PSX" '.[] | select(.number == "70002") | .mia == true'
-jqt "Redump discs group into one game" "$PSX" 'map(.game) | unique == ["ps1:disc-saga"]'
+jqt "Redump discs group into one game" "$PSX" 'map(select(.number != "70004") | .game) | unique == ["ps1:disc-saga"]'
 jqt "Redump local name" "$PSX" '.[] | select(.number == "70003") | .title_local == "Disc Saga EU"'
 jqt "decision outranks the sources" "$PSX" '.[] | select(.number == "70003") | .languages == ["En","Fr","De"] and .languages_from == "decision"'
 jqt "name vs No-Intro languages: conflict" "$D/conflicts/nes.jsonl" 'map(select(.id == "languages:ni:nintendo-nintendo-entertainment-system:0003")) | length == 1'
@@ -176,21 +182,30 @@ jqt "IGDB through Wikidata" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-
 jqt "year conflict (1985 here, 1989 elsewhere)" "$D/conflicts/nes.jsonl" 'any(.id == "year:nes:test-quest")'
 jqt "developer conflict" "$D/conflicts/nes.jsonl" 'any(.id == "developer:nes:test-quest")'
 jqt "undumped IGDB game on a tracked platform" "$D/games/nes.jsonl" 'any(.id == "nes:never-dumped" and .dumped == false and .releases == [])'
-jqt "new platform from IGDB" "$D/platforms.json" '.[0] | any(.id == "ios" and .source == "igdb" and .games == 2)'
-jqt "one work across platforms" "$D/works/n.jsonl" 'any(.id == "igdb:never-dumped" and .platforms == ["nes","ios"])'
+jqt "new platform from IGDB" "$D/platforms.json" '.[0] | any(.id == "ios" and .source == "igdb" and .games == 3)'
+jqt "an IGDB port joins its original" "$D/works/n.jsonl" 'map(select(.id == "igdb:never-dumped")) | length == 1 and (.[0].platforms | sort) == ["ios","nes","ps1"]'
+jqt "same title, no source says they differ: one work" "$D/works/t.jsonl" 'any(.id == "Q900001" and (.games | sort) == ["nes:test-quest","ps1:test-quest"])'
+jqt "the game names its joined work" "$D/games/ps1.jsonl" 'any(.id == "ps1:test-quest" and .work == "Q900001")'
+jqt "same title 16 years apart: two works" "$D/works/d.jsonl" 'map(select(.platforms == ["ps1"] or .platforms == ["ios"])) | length == 2'
+jqt "two games of one name on one platform stay apart" "$D/works/s.jsonl" 'length == 2'
 jqt "Wikidata work carries IGDB" "$D/works/t.jsonl" 'any(.id == "Q900001" and .igdb_game.developers == ["Other Studio"])'
-jqt "summary" "$D/summary.json" '.[0] | .releases == 8 and .games_undumped == 3 and .decisions == 1'
+jqt "summary" "$D/summary.json" '.[0] | .releases == 9 and .games_undumped == 5 and .decisions == 1'
 
 # ---------------------------------------------------------------- sqlite, site
 if command -v sqlite3 > /dev/null; then
     "$ROOT/gameatlas" sqlite "$T/atlas.sqlite" > /dev/null 2>&1 || bad "sqlite failed"
-    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 8 ] && ok || bad "sqlite releases"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 9 ] && ok || bad "sqlite releases"
     [ "$(sqlite3 "$T/atlas.sqlite" "SELECT game FROM releases JOIN files ON files.release = releases.id WHERE sha1 = '0000000000000000000000000000000000000002'")" = nes:test-quest ] && ok || bad "sqlite hash lookup"
-    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM games WHERE dumped = 0")" = 3 ] && ok || bad "sqlite undumped games"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM games WHERE dumped = 0")" = 5 ] && ok || bad "sqlite undumped games"
 fi
 "$ROOT/gameatlas" site "$T/site" > /dev/null 2>&1 || bad "site failed"
-jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 8 and (.open | length) > 0'
+jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 9 and (.open | length) > 0'
 check "site page carries its data" grep -q '"repo":' "$T/site/index.html"
+jqt "search lists a work once, with its platforms" "$T/site/s/te.json" '.[0] | map(select(.[1] == "Q900001")) | length == 1 and (.[0][5] | split(" ") | sort) == ["nes","ps1"]'
+if command -v node > /dev/null; then
+    h=$(node -e 'let h = 0; for (const b of new TextEncoder().encode(process.argv[1])) h = (h * 31 + b) % 2048; console.log(h.toString(16).padStart(3, "0"))' Q900001)
+    jqt "work file where the page looks for it" "$T/site/w/$h.json" '.[0] | any(.[0] == "Q900001" and (.[3] | sort) == ["nes:test-quest","ps1:test-quest"])'
+fi
 
 # ---------------------------------------------------------------- IGDB fetch
 # A fake curl: Twitch's token endpoint and two pages of games. It records

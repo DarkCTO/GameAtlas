@@ -46,8 +46,8 @@ T == "wd_items" {   # qid label label_ja aliases(\037) date redump devs(\037) ig
 }
 T == "wd_platform" { WP[$1] = WP[$1] " " $2; next }
 T == "igdb_platforms" { if ($4 == 1 && !($2 in NEWP)) NEWP[$2] = $3 "\t" $5; next }   # igdb id, pid, name, new, kind, slug
-T == "igdb_games" {   # id slug name alternative-names(\037) year pids devs(\037) porting(\037) media json
-    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGM[$1] = $9; IGJ[$1] = $10; IGBYSLUG[$2] = $1
+T == "igdb_games" {   # id slug name alternative-names(\037) year pids devs(\037) porting(\037) media json type status parent
+    IGS[$1] = $2; IGN[$1] = $3; IGA[$1] = $4; IGY[$1] = $5; IGDEV[$1] = $7; IGPORT[$1] = $8; IGM[$1] = $9; IGJ[$1] = $10; IGT[$1] = $11; IGST[$1] = $12; if ($13 != "") IGPAR[$1] = $13; IGBYSLUG[$2] = $1
     n = split($6, s, " "); for (i = 1; i <= n; i++) { IGP[s[i]] = IGP[s[i]] " " $1; IGPLAT[s[i]] = 1 }
     next
 }
@@ -363,7 +363,7 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
         nt = split(IGN[ig] "\037" IGA[ig], ts, "\037")
         for (k = 1; k <= nt; k++) if (ts[k] != "") { key = match_key(ts[k]); if (index(KEYI[key] " ", " " ig " ") == 0) KEYI[key] = KEYI[key] " " ig }
     }
-    NOUT = 0; delete OUT_ID; delete OUT_JS
+    NOUT = 0; delete OUT_ID; delete OUT_JS; delete DUMPKEY; delete ALSO
     for (i = 1; i <= NG; i++) {
         # Wikidata
         delete STRONG; ns = 0; claims = ""
@@ -419,33 +419,60 @@ function link_platform(pid,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key, ns, 
                     "{\"from\":\"no-intro\",\"value\":" jstr(G_DEV[i]) "}" (wd_dev != "" ? ",{\"from\":\"wikidata\",\"value\":" jarr(wd_dev, "\037") "}" : "") \
                     (ig_dev != "" ? ",{\"from\":\"igdb\",\"value\":" jarr(ig_dev, "\037") "}" : ""))
         }
+        # Title matches the linker couldn't choose between: hints for joining works.
+        HINT = ""; if (q == "") for (k in HITS) HINT = HINT " " k
+        if (ig == "") for (k in IHITS) HINT = HINT " R:" igroot(k)
         w = work_of(q, ig, G_ID[i])
-        work_add(w, G_ID[i], pid, ig, G_TITLE[i], G_DEV[i])
+        work_add(w, G_ID[i], pid, ig, G_TITLE[i], G_DEV[i], gy, ey)
         NOUT++; OUT_ID[NOUT] = G_ID[i]
-        OUT_JS[NOUT] = obj(G_JSON[i] mem("wikidata", jopt(q)) mem("link", jopt(link)) mem("igdb", ig) mem("igdb_link", jopt(igl)) mem("media", ig != "" ? IGM[ig] : "") mem("work", jstr(w)))
+        # Every title, and each side of "Main - Sub" (6+ letters) for names
+        # that IGDB shortens ("Chou Fuyuu Yousai - Exed Exes" is "Exed Exes").
+        nt = split(G_TITLES[i], ts, "\037")
+        for (k = 1; k <= nt; k++) if (ts[k] != "") {
+            dk_add(match_key(ts[k]), NOUT)
+            if ((c = index(ts[k], " - ")) > 0) { dk_add2(match_key(substr(ts[k], 1, c - 1)), NOUT); dk_add2(match_key(substr(ts[k], c + 3)), NOUT) }
+        }
+        OUT_JS[NOUT] = obj(G_JSON[i] mem("wikidata", jopt(q)) mem("link", jopt(link)) mem("igdb", ig) mem("igdb_link", jopt(igl)) mem("media", ig != "" ? IGM[ig] : "") mem("igdb_type", ig != "" ? jopt(IGT[ig]) : "") mem("work", jstr("@W@" w "@")))
     }
 
     # IGDB's games on this platform that no dump matched.
     n = split(IGP[pid], qs, " ")
     for (i = 1; i <= n; i++) {
         ig = qs[i]; if (ig in IGUSED) continue
+        # Named like a dumped game here: the same game under another IGDB
+        # entry (IGDB keeps ports and regional editions as games of their
+        # own), not an undumped one.
+        nt = split(IGN[ig] "\037" IGA[ig], ts, "\037"); k = 0
+        for (c = 1; c <= nt && !k; c++) if (ts[c] != "" && (match_key(ts[c]) in DUMPKEY)) k = DUMPKEY[match_key(ts[c])]
+        if (k) { IGUSED[ig] = 1; ALSO[k] = ALSO[k] (ALSO[k] != "" ? "," : "") ig; NALSO++; continue }
         IGUSED[ig] = 1
         gid = uniq_gid(pid, slug(IGN[ig]))
         q = (split(IGQ_[IGS[ig]], wa, " ") == 1) ? wa[1] : ""
+        HINT = ""
         w = work_of(q, ig, gid)
-        work_add(w, gid, pid, ig, IGN[ig], substr(IGDEV[ig], 1, index(IGDEV[ig] "\037", "\037") - 1))
-        NOUT++; OUT_ID[NOUT] = gid; NUNDUMPED++; UNDUMPED[pid]++
+        work_add(w, gid, pid, ig, IGN[ig], substr(IGDEV[ig], 1, index(IGDEV[ig] "\037", "\037") - 1), IGY[ig] + 0, 0)
+        # Counted as not yet dumped: real releases. Mods (hacks, fan games)
+        # and cancelled games are listed, labelled, but not counted.
+        NOUT++; OUT_ID[NOUT] = gid
+        if (IGT[ig] == "Mod") NMOD++
+        else if (IGST[ig] == "Cancelled") NCANC++
+        else { NUNDUMPED++; UNDUMPED[pid]++ }
         OUT_JS[NOUT] = obj(mem("id", jstr(gid)) mem("platform", jstr(pid)) mem("title", jstr(IGN[ig])) ",\"releases\":[]" \
             mem("year", IGY[ig] != "" ? jstr(IGY[ig]) : "") mem("developer", jopt(substr(IGDEV[ig], 1, index(IGDEV[ig] "\037", "\037") - 1))) \
             mem("wikidata", jopt(q)) mem("link", q != "" ? "\"igdb\"" : "") mem("igdb", ig) mem("igdb_link", "\"igdb\"") \
-            mem("titles", jarr(IGA[ig], "\037")) mem("media", IGM[ig]) mem("work", jstr(w)) ",\"dumped\":false")
+            mem("titles", jarr(IGA[ig], "\037")) mem("media", IGM[ig]) mem("igdb_type", jopt(IGT[ig])) mem("igdb_status", jopt(IGST[ig])) \
+            mem("work", jstr("@W@" w "@")) ",\"dumped\":false")
     }
+    for (i in ALSO) OUT_JS[i] = substr(OUT_JS[i], 1, length(OUT_JS[i]) - 1) ",\"igdb_also\":[" ALSO[i] "]}"
     for (i = 1; i <= NOUT; i++) {
         path = (NOUT <= SHARD_OVER) ? "games/" pid ".jsonl" : "games/" pid "/" shard(substr(OUT_ID[i], length(pid) + 2, 1)) ".jsonl"
         print path, nat(OUT_ID[i]), OUT_JS[i]
     }
     GAMES[pid] = NOUT
 }
+
+function dk_add(key, n) { if (key != "" && !(key in DUMPKEY)) DUMPKEY[key] = n }
+function dk_add2(key, n) { if (length(key) >= 6) dk_add(key, n) }
 
 function shard(c) { return c ~ /[a-z]/ ? c : c ~ /[0-9]/ ? "0" : "_" }
 
@@ -455,11 +482,92 @@ function work_of(q, ig, gid,    wa) {
     return gid
 }
 
-function work_add(w, gid, pid, ig, title, dev) {
+# Works join across platforms. Each game starts in a work of its own key
+# (its Wikidata item, else its IGDB game, else the game); then works are
+# joined when they share the original IGDB game (a port, edition or
+# expanded release counts as its original), and finally by title when
+# nothing says they differ: no two Wikidata items, no two original IGDB
+# games, and release years within three of each other.
+function work_add(w, gid, pid, ig, title, dev, y1, y2,    tk) {
+    if (!(w in WORK_G)) { NW++; WN[NW] = w; uf_node(w, w ~ /^Q[0-9]+$/ ? w : "", "") }
     WORK_G[w] = WORK_G[w] (WORK_G[w] != "" ? "," : "") jstr(gid)
     if (index(" " WORK_P[w] " ", " " pid " ") == 0) WORK_P[w] = WORK_P[w] (WORK_P[w] != "" ? " " : "") pid
     if (ig != "" && !(w in WORK_IG)) WORK_IG[w] = ig
     if (!(w in WORK_OWN)) WORK_OWN[w] = mem("title", jstr(title)) mem("developers", jarr(dev, "\037"))
+    uf_year(uf_find(w), y1 + 0); uf_year(uf_find(w), y2 + 0)
+    tk = uf_find(w); if (index(SP[tk], " " pid " ") == 0) SP[tk] = SP[tk] " " pid " "
+    if (ig != "") { tk = "R:" igroot(ig); uf_node(tk, "", igroot(ig)); if (uf_fits(w, tk, 0)) uf_join(w, tk) }
+    if (HINT != "") WHINT[w] = WHINT[w] HINT " "
+    tk = match_key(title)
+    if (tk != "" && index("\034" WTK[w] "\034", "\034" tk "\034") == 0) {
+        WTK[w] = WTK[w] (WTK[w] != "" ? "\034" : "") tk
+        TKG[tk] = TKG[tk] (TKG[tk] != "" ? "\034" : "") w
+    }
+}
+
+# The original of an IGDB game: up the version and port parents.
+function igroot(ig,    n) { n = 0; while ((ig in IGPAR) && (IGPAR[ig] in IGS) && n++ < 20) ig = IGPAR[ig]; return ig }
+
+function uf_node(x, q, r) { if (!(x in UF)) { UF[x] = x; SQ[x] = q; SR[x] = r; SY[x] = 0; SX[x] = 0 } }
+function uf_find(x,    r, n) { r = x; while (UF[r] != r) r = UF[r]; while (UF[x] != r) { n = UF[x]; UF[x] = r; x = n } return r }
+function uf_year(r, y) { if (!y) return; if (!SY[r] || y < SY[r]) SY[r] = y; if (y > SX[r]) SX[r] = y }
+function uf_linked(r) { return SQ[r] != "" || SR[r] != "" }
+# Whether two works may be one: no two Wikidata items, no two original
+# IGDB games, and for a title match years that overlap within three and
+# no platform in common (a set that keeps two games of one name apart
+# knows they differ).
+function uf_fits(a, b, years) {
+    a = uf_find(a); b = uf_find(b); if (a == b) return 1
+    if (SQ[a] != "" && SQ[b] != "" && SQ[a] != SQ[b]) return 0
+    if (SR[a] != "" && SR[b] != "" && SR[a] != SR[b]) return 0
+    if (years && SY[a] && SY[b] && (SY[b] > SX[a] + 3 || SY[a] > SX[b] + 3)) return 0
+    if (years && shares(SP[a], SP[b])) return 0
+    return 1
+}
+function uf_join(a, b) {
+    a = uf_find(a); b = uf_find(b); if (a == b) return
+    UF[b] = a
+    if (SQ[a] == "") SQ[a] = SQ[b]
+    if (SR[a] == "") SR[a] = SR[b]
+    uf_year(a, SY[b]); uf_year(a, SX[b])
+    SP[a] = SP[a] SP[b]
+    return 1
+}
+
+# Works named alike. Linked works (with a Wikidata item or an IGDB game)
+# join another only when it is the one that fits; a work no source knows
+# joins the one linked work that fits, else the first unlinked one.
+function title_join(list,    n, a, i, j, nr, R, ri, rj, c, cand, best, bd, d, tie, hint, hc) {
+    n = split(list, a, "\034"); nr = 0; delete SEEN
+    for (i = 1; i <= n; i++) { ri = uf_find(a[i]); if (!(ri in SEEN)) { SEEN[ri] = 1; R[++nr] = ri } }
+    if (nr < 2 || nr > 3000) return
+    for (i = 1; i <= nr; i++) {
+        ri = uf_find(R[i]); if (!uf_linked(ri)) continue
+        c = 0; delete CS
+        for (j = 1; j <= nr; j++) { rj = uf_find(R[j]); if (rj != ri && !(rj in CS) && uf_linked(rj) && uf_fits(ri, rj, 1)) { CS[rj] = 1; c++; cand = rj } }
+        if (c == 1) { uf_join(ri, cand); NTJ++ }
+    }
+    for (i = 1; i <= nr; i++) {
+        ri = uf_find(R[i]); if (uf_linked(ri)) continue
+        c = 0; delete CS; best = ""; bd = 9999; tie = 0
+        for (j = 1; j <= nr; j++) {
+            rj = uf_find(R[j]); if (rj == ri || (rj in CS) || !uf_linked(rj) || !uf_fits(ri, rj, 1)) continue
+            CS[rj] = 1; c++; cand = rj
+            d = (SY[ri] && SY[rj]) ? (SY[ri] > SY[rj] ? SY[ri] - SY[rj] : SY[rj] - SY[ri]) : 9998
+            if (d < bd) { bd = d; best = rj; tie = 0 } else if (d == bd) tie = 1
+        }
+        if (c == 1) { uf_join(cand, ri); NTJ++; continue }
+        if (c > 1) {
+            # Several fit: the one the linker's title matches named, else the
+            # closest in years.
+            hint = " "; for (j = 1; j <= n; j++) if (uf_find(a[j]) == ri) hint = hint WHINT[a[j]] " "
+            hc = 0; for (rj in CS) if ((SQ[rj] != "" && index(hint, " " SQ[rj] " ")) || (SR[rj] != "" && index(hint, " R:" SR[rj] " "))) { hc++; cand = rj }
+            if (hc == 1) { uf_join(cand, ri); NTJ++ }
+            else if (!tie && bd < 9998) { uf_join(best, ri); NTJ++ }
+            continue
+        }
+        for (j = 1; j <= nr; j++) { rj = uf_find(R[j]); if (rj != ri && !uf_linked(rj) && uf_fits(ri, rj, 1)) { uf_join(rj, ri); NTJ++; break } }
+    }
 }
 
 function first_key(arr,    k) { for (k in arr) return k }
@@ -467,18 +575,40 @@ function listed(s) { gsub(/\037/, ", ", s); return s }
 function ctoks(s,    n, w, i, out) { s = tolower(s); n = split(s, w, /[^a-z0-9]+/); out = " "; for (i = 1; i <= n; i++) if (length(w[i]) > 1 && !(w[i] in CSTOP)) out = out w[i] " "; return out == " " ? "" : out }
 function overlap(a, b,    n, w, i) { n = split(a, w, " "); for (i = 1; i <= n; i++) if (w[i] != "" && index(b, " " w[i] " ")) return 1; return 0 }
 
-# Works, one file per initial of the title.
-function write_works(    w, n, js, ig, t, nl, ni) {
-    for (w in WORK_G) {
-        n++; ig = WORK_IG[w]
-        if (w in WL) { js = mem("id", jstr(w)) mem("wikidata", jstr(w)) WJSON[w]; t = WL[w]; nl++ }
-        else if (w ~ /^igdb:/) { js = mem("id", jstr(w)) mem("title", jstr(IGN[ig])) mem("developers", jarr(IGDEV[ig], "\037")); t = IGN[ig] }
-        else { js = mem("id", jstr(w)) WORK_OWN[w]; t = w; sub(/^[^:]*:/, "", t) }
+# Works, one file per initial of the title; workmap.tsv maps each game's
+# first work key to the work it ended in.
+function write_works(    w, i, r, f, n, js, ig, t, nl, ni, nm, tk, k, p, np, FID, FG, FP, FIG, FOWN, FN) {
+    PROCINFO["sorted_in"] = "@ind_str_asc"
+    for (tk in TKG) title_join(TKG[tk])
+    delete PROCINFO["sorted_in"]
+    for (i = 1; i <= NW; i++) {
+        w = WN[i]; r = uf_find(w)
+        if (!(r in FID)) FID[r] = SQ[r] != "" ? SQ[r] : SR[r] != "" ? "igdb:" IGS[SR[r]] : w
+        f = FID[r]; FN[f]++
+        print w "\t" jstr(f) > wmap
+        FG[f] = FG[f] (FG[f] != "" ? "," : "") WORK_G[w]
+        np = split(WORK_P[w], p, " ")
+        for (k = 1; k <= np; k++) if (index(" " FP[f] " ", " " p[k] " ") == 0) FP[f] = FP[f] (FP[f] != "" ? " " : "") p[k]
+        if (!(f in FIG)) FIG[f] = SR[r] != "" ? SR[r] : WORK_IG[w]
+        if (FIG[f] == "" && WORK_IG[w] != "") FIG[f] = WORK_IG[w]
+        if (!(f in FOWN)) FOWN[f] = WORK_OWN[w]
+    }
+    close(wmap)
+    for (f in FG) {
+        n++; ig = FIG[f]
+        if (FN[f] > 1) nm++
+        if (f in WL) { js = mem("id", jstr(f)) mem("wikidata", jstr(f)) WJSON[f]; t = WL[f]; nl++ }
+        else if (f ~ /^igdb:/) { js = mem("id", jstr(f)) mem("title", jstr(IGN[ig])) mem("developers", jarr(IGDEV[ig], "\037")); t = IGN[ig] }
+        else { js = mem("id", jstr(f)) FOWN[f]; t = f; sub(/^[^:]*:/, "", t) }
         if (ig != "") { js = js mem("igdb_game", IGJ[ig]); ni++ }
-        if (t == "") t = w
-        print "works/" shard(substr(slug(t), 1, 1)) ".jsonl", nat(w), obj(js mem("platforms", jarr(WORK_P[w], " ")) mem("games", "[" sorted(WORK_G[w]) "]"))
+        if (t == "") t = f
+        print "works/" shard(substr(slug(t), 1, 1)) ".jsonl", nat(f), obj(js mem("platforms", jarr(FP[f], " ")) mem("games", "[" sorted(FG[f]) "]"))
     }
     printf "summary\treleases\t%d\nsummary\tworks\t%d\nsummary\tworks_wikidata\t%d\nsummary\tworks_igdb\t%d\nsummary\tgames_undumped\t%d\n", TOTAL_R, n, nl, ni, NUNDUMPED > stats
+    printf "summary\tigdb_same_as_dumped\t%d\nsummary\tgames_mods\t%d\nsummary\tgames_cancelled\t%d\n", NALSO, NMOD, NCANC > stats
+    printf "summary\tworks_joined\t%d\nsummary\tworks_joined_by_title\t%d\n", nm, NTJ > stats
     for (k in CK) { split(k, p, SUBSEP); printf "conflicts\t%s/%s\t%d\n", p[1], p[2], CK[k] > stats }
     for (np in NEWP) if (np in GAMES) printf "newplatform\t%s\t%s\n", np, NEWP[np] > stats
 }
+
+function shares(a, b,    n, p, i) { n = split(a, p, " "); for (i = 1; i <= n; i++) if (p[i] != "" && index(b, " " p[i] " ")) return 1; return 0 }
