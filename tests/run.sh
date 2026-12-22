@@ -303,6 +303,10 @@ jqt "No-Intro's unidentified DLC joins its game" "$P" 'any(.id == "psp:skate-fix
 jqt "an add-on joins the one game of its id with the same first title part" "$P" 'any(.id == "psp:hero-saga-first-chapter" and (.releases | sort) == ["ni:sony-playstation-portable-psn:0010","ni:sony-playstation-portable-psn:0011"])'
 jqt "join counts" "$D/summary.json" '.[0] | .addons_joined == 4 and .games_joined_by_link == 1'
 
+# A conflict decided twice stops the build: SQLite keys decisions by it.
+mkdir -p "$T/dup"; cp "$GAMEATLAS_DECISIONS"/*.jsonl "$T/dup/"; head -1 "$T/dup/test.jsonl" > "$T/dup/again.jsonl"
+if GAMEATLAS_DECISIONS="$T/dup" GAMEATLAS_DATA="$T/dupdata" "$ROOT/gameatlas" build > "$T/dup.log" 2>&1; then bad "a conflict decided twice must stop the build"; else check "the build names the twice-decided conflict" grep -q "decided twice: languages:rd:70003" "$T/dup.log"; fi
+
 # ---------------------------------------------------------------- sqlite, site
 if command -v sqlite3 > /dev/null; then
     "$ROOT/gameatlas" sqlite "$T/atlas.sqlite" > /dev/null 2>&1 || bad "sqlite failed"

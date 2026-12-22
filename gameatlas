@@ -185,6 +185,9 @@ igdb_tables() {
 
 decisions_tsv() {   # conflict id, value as JSON, evidence, the releases of the decided game
     local f
+    # One decision per conflict: the SQLite file keys decisions by it.
+    f=$(cat "$GA_DECISIONS"/*.jsonl 2> /dev/null | jq -r .conflict | sort | uniq -d | head -3)
+    [ -z "$f" ] || { printf 'decisions: decided twice: %s\n' $f >&2; return 1; }
     for f in "$GA_DECISIONS"/*.jsonl; do
         [ -f "$f" ] || continue
         jq -r 'select(.conflict and has("value") and .evidence and .checked) // error("\(input_filename): a decision needs conflict, value, evidence and checked")
