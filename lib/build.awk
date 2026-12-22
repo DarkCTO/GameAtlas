@@ -424,6 +424,7 @@ function link_platform(pid, dry,    wd_dev, ig_dev, w, n, qs, i, k, nt, ts, key,
         }
         if (ig != "") IGUSED[ig] = 1
         if (dry) { GQ[i] = q; GIG[i] = ig; continue }
+        gdec("year", i); gdec("developer", i)   # decided by id, else through the game's releases
 
         # Facts the others state, checked against the release data.
         gy = G_YEAR[i]; wy = (q != "" && q in WL) ? year_of(WDATE[q]) : 0; iy = (ig != "") ? IGY[ig] + 0 : 0
