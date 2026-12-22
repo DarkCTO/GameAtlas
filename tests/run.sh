@@ -249,6 +249,7 @@ cd "$ROOT" || exit 1
 cat > "$GAMEATLAS_DECISIONS/test.jsonl" << 'EOF'
 {"conflict": "languages:rd:70003", "value": ["En", "Fr", "De"], "evidence": "Test: the box lists German too.", "checked": "2026-01-01", "by": "test"}
 {"conflict": "link:psp:moved-game-old-id", "value": "Q900011", "evidence": "Test: made when the game had another id.", "checked": "2026-01-01", "by": "test", "releases": ["ni:sony-playstation-portable-psn:0007"]}
+{"conflict": "year:nes:old-test-quest-id", "value": "1985", "evidence": "Test: decided when the game had another id.", "checked": "2026-01-01", "by": "test", "releases": ["ni:nintendo-nintendo-entertainment-system:0001"]}
 EOF
 
 # ---------------------------------------------------------------- build
@@ -278,7 +279,7 @@ jqt "IGDB through Wikidata" "$D/games/nes.jsonl" '.[] | select(.id == "nes:test-
 jqt "Wikidata names the original, the platform has its port" "$D/games/ps1.jsonl" 'any(.id == "ps1:disc-saga" and .igdb == 5007 and .igdb_link == "wikidata-port")'
 jqt "no conflict for a port" "$D/conflicts/ps1.jsonl" 'all(.kind != "igdb")'
 jqt "Wikidata's IGDB game off the platform, IGDB has the title on it" "$D/games/ps1.jsonl" 'any(.id == "ps1:rally-fixture" and .igdb == 5009 and .igdb_link == "title-on-platform")'
-jqt "year conflict (1985 here, 1989 elsewhere)" "$D/conflicts/nes.jsonl" 'any(.id == "year:nes:test-quest")'
+jqt "year conflict (1985 here, 1989 elsewhere), decided through its releases" "$D/conflicts/nes.jsonl" 'any(.id == "year:nes:test-quest" and .status == "decided")'
 jqt "developer conflict" "$D/conflicts/nes.jsonl" 'any(.id == "developer:nes:test-quest")'
 jqt "undumped IGDB game on a tracked platform" "$D/games/nes.jsonl" 'any(.id == "nes:never-dumped" and .dumped == false and .releases == [])'
 jqt "new platform from IGDB" "$D/platforms.json" '.[0] | any(.id == "ios" and .source == "igdb" and .games == 4)'
@@ -288,7 +289,7 @@ jqt "the game names its joined work" "$D/games/ps1.jsonl" 'any(.id == "ps1:test-
 jqt "same title 16 years apart: two works" "$D/works/d.jsonl" 'map(select(.platforms == ["ps1"] or .platforms == ["ios"])) | length == 2'
 jqt "two games of one name on one platform stay apart" "$D/works/s.jsonl" 'map(select(.platforms == ["nes"])) | length == 2'
 jqt "Wikidata work carries IGDB" "$D/works/t.jsonl" 'any(.id == "Q900001" and .igdb_game.developers == ["Other Studio"])'
-jqt "summary" "$D/summary.json" '.[0] | .releases == 24 and .games_undumped == 6 and .decisions == 2'
+jqt "summary" "$D/summary.json" '.[0] | .releases == 24 and .games_undumped == 6 and .decisions == 3'
 P="$D/games/psp.jsonl"
 jqt "a patch joins its game by title id" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0002")))'
 jqt "an add-on naming a game joins it" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0003")))'

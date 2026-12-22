@@ -130,11 +130,15 @@ For `grouping` (`grouping:<release id>`), the value is `"no-intro"` (it
 stays in No-Intro's game), `"retool"` (it moves to the clone list's game), a
 release id whose game it joins, or `null` to stand alone. For `link` and
 `igdb` it is the Wikidata QID or IGDB game id, or `null` for none.
+For `year` it is the game's first release year on that platform (`"1991"`),
+for `developer` the developer of that platform's version (`"Aspect"`, when
+No-Intro names the porting studio and the others credit the original's).
 
 Game ids can shift when games join or split (`psp:final-fantasy-2` becomes
-part of `psp:final-fantasy-20th-anniversary-edition`), so a `link` or `igdb`
-decision also lists the game's `releases`. It applies to the game with its id
-while that game still holds one of them, else to whichever game holds them.
+part of `psp:final-fantasy-20th-anniversary-edition`), so a `link`, `igdb`,
+`year` or `developer` decision also lists the game's `releases`. It applies
+to the game with its id while that game still holds one of them, else to
+whichever game holds them.
 
 The open queue and every decision with its evidence are on the
 [web page](https://darkcto.github.io/GameAtlas/), rebuilt after each run.
