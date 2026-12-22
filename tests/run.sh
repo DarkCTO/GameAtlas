@@ -71,8 +71,10 @@ cat > "$T/ni/No-Intro/Nintendo - Nintendo Entertainment System (DB Export) (2026
 	</game>
 </datafile>
 EOF
-# PSP digital: a game, its DLC by title id, an add-on naming it, add-ons of
-# a game nobody dumped, and a game Wikidata ties to a disc of another name.
+# PSP digital: a game, its patch by title id, an add-on naming it, add-ons of
+# a game nobody dumped, a game Wikidata ties to a disc of another name, and
+# a game No-Intro gave the first game's id by mistake, an unidentified DLC
+# ("zzzUNK - ...") and an add-on sharing only its game's first title part.
 cat > "$T/ni/No-Intro/Sony - PlayStation Portable (PSN) (DB Export) (20260101-000000).xml" << 'EOF'
 <?xml version="1.0" encoding="utf-8"?>
 <datafile>
@@ -80,8 +82,8 @@ cat > "$T/ni/No-Intro/Sony - PlayStation Portable (PSN) (DB Export) (20260101-00
 		<archive number="0001" name="Skate Fixture" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXTURE0001" physical="0"/>
 		<source><details section="Trusted Dump"/><file id="11" extension="pkg" size="16" crc32="00000011" sha1="0000000000000000000000000000000000000011"/></source>
 	</game>
-	<game name="Grind Pack (Europe) (DLC)">
-		<archive number="0002" name="Grind Pack" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXDLC00001" physical="0"/>
+	<game name="Skate Fixture (Europe) (v1.01 Patch)">
+		<archive number="0002" name="Skate Fixture" region="Europe" languages="En" version1="v1.01 Patch" gameid1="EP0001-ULES09901_00-SKATEFIXTURE0001" physical="0"/>
 		<source><details section="Trusted Dump"/><file id="12" extension="pkg" size="16" crc32="00000012" sha1="0000000000000000000000000000000000000012"/></source>
 	</game>
 	<game name="Skate Fixture - Bonus Park (Europe) (DLC)">
@@ -103,6 +105,26 @@ cat > "$T/ni/No-Intro/Sony - PlayStation Portable (PSN) (DB Export) (20260101-00
 	<game name="Moved Game (Japan)">
 		<archive number="0007" name="Moved Game" region="Japan" languages="Ja" physical="0"/>
 		<source><details section="Trusted Dump"/><file id="17" extension="pkg" size="16" crc32="00000017" sha1="0000000000000000000000000000000000000017"/></source>
+	</game>
+	<game name="Wrong Racer (Europe)">
+		<archive number="0008" name="Wrong Racer" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXTURE0001" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="18" extension="pkg" size="16" crc32="00000018" sha1="0000000000000000000000000000000000000018"/></source>
+	</game>
+	<game name="zzzUNK - Skate Fixture - EP0001-ULES09901_00-SKATEFIXDLC00009 (Europe) (DLC)">
+		<archive number="0009" name="zzzUNK - Skate Fixture - EP0001-ULES09901_00-SKATEFIXDLC00009" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXDLC00009" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="19" extension="pkg" size="16" crc32="00000019" sha1="0000000000000000000000000000000000000019"/></source>
+	</game>
+	<game name="Skate Fixture II (Europe)">
+		<archive number="0012" name="Skate Fixture II" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXTURE0002" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="22" extension="pkg" size="16" crc32="00000022" sha1="0000000000000000000000000000000000000022"/></source>
+	</game>
+	<game name="Hero Saga - First Chapter (Japan)">
+		<archive number="0010" name="Hero Saga - First Chapter" region="Japan" languages="Ja" gameid1="JP0001-NPJH59910_00-HEROSAGA00000001" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="20" extension="pkg" size="16" crc32="00000020" sha1="0000000000000000000000000000000000000020"/></source>
+	</game>
+	<game name="Hero Saga - Bonus Armor (Japan) (DLC)">
+		<archive number="0011" name="Hero Saga - Bonus Armor" region="Japan" languages="Ja" gameid1="JP0001-NPJH59910_00-HEROSAGADLC00001" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="21" extension="pkg" size="16" crc32="00000021" sha1="0000000000000000000000000000000000000021"/></source>
 	</game>
 </datafile>
 EOF
@@ -266,27 +288,30 @@ jqt "the game names its joined work" "$D/games/ps1.jsonl" 'any(.id == "ps1:test-
 jqt "same title 16 years apart: two works" "$D/works/d.jsonl" 'map(select(.platforms == ["ps1"] or .platforms == ["ios"])) | length == 2'
 jqt "two games of one name on one platform stay apart" "$D/works/s.jsonl" 'map(select(.platforms == ["nes"])) | length == 2'
 jqt "Wikidata work carries IGDB" "$D/works/t.jsonl" 'any(.id == "Q900001" and .igdb_game.developers == ["Other Studio"])'
-jqt "summary" "$D/summary.json" '.[0] | .releases == 19 and .games_undumped == 6 and .decisions == 2'
+jqt "summary" "$D/summary.json" '.[0] | .releases == 24 and .games_undumped == 6 and .decisions == 2'
 P="$D/games/psp.jsonl"
-jqt "DLC joins its game by title id" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0002")))'
+jqt "a patch joins its game by title id" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0002")))'
 jqt "an add-on naming a game joins it" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0003")))'
 jqt "a disc joins the digital game of its serial" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("rd:71001")))'
 jqt "the game is named by its base release, not an add-on" "$P" 'any(.id == "psp:skate-fixture" and .lead == "ni:sony-playstation-portable-psn:0001" and .title == "Skate Fixture")'
-jqt "add-ons are marked" "$D/releases/psp.jsonl" 'map(select(.addon == true) | .number) | sort == ["0002","0003","0004","0005"]'
+jqt "add-ons are marked" "$D/releases/psp.jsonl" 'map(select(.addon == true) | .number) | sort == ["0003","0004","0005","0009","0011"]'
 jqt "add-ons alone: one game named by the title they share" "$P" 'map(select(.releases | index("ni:sony-playstation-portable-psn:0004"))) | length == 1 and .[0].id == "psp:lost-racer" and (.[0].releases | length) == 2'
 jqt "one Wikidata item, two names: one game" "$P" 'any(.id == "psp:pocket-hero" and .wikidata == "Q900010" and (.releases | sort) == ["ni:sony-playstation-portable-psn:0006","rd:71002"])'
 jqt "a decision follows its releases to the game's new id" "$P" 'any(.id == "psp:moved-game" and .wikidata == "Q900011" and .link == "decision")'
-jqt "join counts" "$D/summary.json" '.[0] | .addons_joined == 3 and .games_joined_by_link == 1'
+jqt "an id on a game of another title joins nothing" "$P" 'any(.id == "psp:wrong-racer" and .releases == ["ni:sony-playstation-portable-psn:0008"]) and any(.id == "psp:skate-fixture-ii" and (.releases | length) == 1)'
+jqt "No-Intro's unidentified DLC joins its game" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0009")))'
+jqt "an add-on joins the one game of its id with the same first title part" "$P" 'any(.id == "psp:hero-saga-first-chapter" and (.releases | sort) == ["ni:sony-playstation-portable-psn:0010","ni:sony-playstation-portable-psn:0011"])'
+jqt "join counts" "$D/summary.json" '.[0] | .addons_joined == 4 and .games_joined_by_link == 1'
 
 # ---------------------------------------------------------------- sqlite, site
 if command -v sqlite3 > /dev/null; then
     "$ROOT/gameatlas" sqlite "$T/atlas.sqlite" > /dev/null 2>&1 || bad "sqlite failed"
-    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 19 ] && ok || bad "sqlite releases"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 24 ] && ok || bad "sqlite releases"
     [ "$(sqlite3 "$T/atlas.sqlite" "SELECT game FROM releases JOIN files ON files.release = releases.id WHERE sha1 = '0000000000000000000000000000000000000002'")" = nes:test-quest ] && ok || bad "sqlite hash lookup"
     [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM games WHERE dumped = 0")" = 6 ] && ok || bad "sqlite undumped games"
 fi
 "$ROOT/gameatlas" site "$T/site" > /dev/null 2>&1 || bad "site failed"
-jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 19 and (.open | length) > 0'
+jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 24 and (.open | length) > 0'
 check "site page carries its data" grep -q '"repo":' "$T/site/index.html"
 jqt "search lists a work once, with its platforms" "$T/site/s/te.json" '.[0] | map(select(.[1] == "Q900001")) | length == 1 and (.[0][5] | split(" ") | sort) == ["nes","ps1"]'
 if command -v node > /dev/null; then

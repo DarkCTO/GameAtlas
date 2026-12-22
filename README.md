@@ -67,10 +67,16 @@ group name (the title before the first bracket, lowercase, versions removed).
 
 Add-ons (DLC, updates, themes, avatars, unlock keys; `"addon": true` on the
 release) belong to the game they extend. Releases sharing a title ID (Sony's
-`ULES00986` or `CUSA33388`, a 3DS title's unique ID) are one game: a digital
-game's versions, its DLC and updates, and the disc whose serial names it. An
-add-on with no title ID joins the game its title names ("Resident Evil 4 -
-Separate Ways"). A game is named by its base release; when only add-ons are
+`ULES00986` or `CUSA33388`, a 3DS title's unique ID) are one game when their
+titles agree, one being the other plus a subtitle ("Ghost of Tsushima -
+Director's Cut"): a digital game's versions, its DLC and updates, and the disc
+whose serial names it. No-Intro sometimes copies an ID onto the wrong entry
+(its Crash Team Racing carries Red Dead Redemption 2's), so the ID alone
+joins nothing; "Modern Warfare II" and "III" stay two games. An add-on with
+no title ID, or whose title only starts like its game's ("Kidou Senshi Gundam
+- Ma Kube"), joins the one game its title names ("Resident Evil 4 - Separate
+Ways"); No-Intro's unidentified DLC ("zzzUNK - Rock Band 4 - ...") counts
+under its game's title. A game is named by its base release; when only add-ons are
 dumped, by the title they share.
 
 Games of one platform that link to the same Wikidata item are one game (a
