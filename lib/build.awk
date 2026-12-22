@@ -676,27 +676,50 @@ function tid_add(list, t) { return index(list, " " t " ") ? list : list t " " }
 # Games of one platform that are the same game: releases sharing a title id
 # (a PSN game's versions, its DLC, its disc), and add-ons with no title id
 # that name a game: "Resident Evil 4 - Separate Ways" is Resident Evil 4's.
-function addons_join(    i, k, n, t, j, r, s, DTR) {
-    delete KU; delete KBASE; delete TOWN; delete BT
+function addons_join(    i, k, n, t, j, r, s, m, a, DTR) {
+    delete KU; delete KBASE; delete TN; delete TT; delete TK; delete TA; delete TH; delete BT
     for (i = 1; i <= NR_; i++) { k = KOF[i]; if (!(k in KU)) KU[k] = k; if (!RADD[i]) KBASE[k] = 1 }
-    # Only No-Intro's ids tie games together; a disc joins a digital game by
-    # its serial, never another disc (betas and unlicensed discs reuse them).
+    # Only No-Intro's ids tie games together, and only releases whose titles
+    # agree (one starts with the other): No-Intro copies an id onto the wrong
+    # entry at times (its Crash Team Racing carries Red Dead Redemption 2's).
+    # A disc joins a digital game by its serial, never another disc (betas
+    # and unlicensed discs reuse them).
     for (i = 1; i <= NR_; i++) if (RSRC[i] == "ni") {
         n = split(RTID[i], t, " ")
-        for (j = 1; j <= n; j++) if (t[j] in TOWN) ku_join(TOWN[t[j]], KOF[i]); else TOWN[t[j]] = KOF[i]
+        s = wkey(ntitle(RTITLE[i]))
+        for (j = 1; j <= n; j++) {
+            a = 0
+            for (m = 1; m <= TN[t[j]]; m++) {
+                if (TT[t[j], m] == s) a = 1
+                # two add-ons of one game: "Lost Racer - Extra Tracks", "Lost Racer - More Cars"
+                if (trel(TT[t[j], m], s) || (RADD[i] && TA[t[j], m] != "" && TA[t[j], m] == tkey(cut(ntitle(RTITLE[i]))))) ku_join(TK[t[j], m], KOF[i])
+            }
+            if (!a) { m = ++TN[t[j]]; TT[t[j], m] = s; TK[t[j], m] = KOF[i]; TA[t[j], m] = RADD[i] ? tkey(cut(ntitle(RTITLE[i]))) : ""; TH[t[j], m] = RADD[i] ? "" : tkey(head(ntitle(RTITLE[i]))) }
+        }
+    }
+    # An add-on still without its game joins the one game of its id whose title
+    # starts the same: "Kidou Senshi Gundam - Ma Kube" and "Kidou Senshi Gundam
+    # - Shin Gihren no Yabou".
+    for (i = 1; i <= NR_; i++) if (RSRC[i] == "ni" && RADD[i] && !KBASE[ku_find(KOF[i])]) {
+        n = split(RTID[i], t, " "); s = tkey(head(ntitle(RTITLE[i]))); a = 0; r = ""
+        for (j = 1; j <= n; j++) for (m = 1; m <= TN[t[j]]; m++) if (TH[t[j], m] != "" && TH[t[j], m] == s && ku_find(TK[t[j], m]) != r) { r = ku_find(TK[t[j], m]); a++ }
+        if (a == 1) ku_join(r, KOF[i])
     }
     delete DTO; delete DTN   # a disc group whose serials name one digital game
     for (i = 1; i <= NR_; i++) if (RSRC[i] != "ni") {
         n = split(RTID[i], t, " ")
-        for (j = 1; j <= n; j++) if (t[j] in TOWN) { r = ku_find(TOWN[t[j]]); if (!((KOF[i], r) in DTO)) { DTO[KOF[i], r] = 1; DTN[KOF[i]]++; DTR[KOF[i]] = r } }
+        s = wkey(ntitle(RTITLE[i]))
+        for (j = 1; j <= n; j++) for (m = 1; m <= TN[t[j]]; m++) if (trel(TT[t[j], m], s)) {
+            r = ku_find(TK[t[j], m]); if (!((KOF[i], r) in DTO)) { DTO[KOF[i], r] = 1; DTN[KOF[i]]++; DTR[KOF[i]] = r }
+        }
     }
     for (k in DTN) if (DTN[k] == 1) ku_join(DTR[k], k)
     for (i = 1; i <= NR_; i++) if (!RADD[i]) {
-        s = tkey(RTITLE[i]); r = ku_find(KOF[i])
+        s = tkey(ntitle(RTITLE[i])); r = ku_find(KOF[i])
         if (!(s in BT)) BT[s] = r; else if (BT[s] != r && ku_find(BT[s]) != r) BT[s] = "\001"
     }
     for (i = 1; i <= NR_; i++) if (RADD[i] && !KBASE[ku_find(KOF[i])]) {
-        s = RTITLE[i]
+        s = ntitle(RTITLE[i])
         for (; s != ""; s = cut(s)) if ((tkey(s) in BT) && BT[tkey(s)] != "\001") { ku_join(BT[tkey(s)], KOF[i]); break }
     }
     for (i = 1; i <= NR_; i++) { r = ku_find(KOF[i]); if (r != KOF[i]) { kdel(KOF[i], i); kadd(r, i); if (RADD[i]) NADDM++ } }
@@ -708,6 +731,12 @@ function ku_join(a, b) {
     KU[b] = a; if (KBASE[b]) KBASE[a] = 1
 }
 function tkey(s) { s = tolower(s); gsub(/[^a-z0-9]+/, "", s); return s }
+# One title is the other plus a subtitle: "Ghost of Tsushima - Director's Cut";
+# "Modern Warfare II" isn't "Modern Warfare" with one.
+function trel(a, b) { return a != "" && b != "" && (a == b || index(a, b " - ") == 1 || index(b, a " - ") == 1) }
+function wkey(s) { s = tolower(s); gsub(/: /, " - ", s); gsub(/ +/, " ", s); gsub(/^ | $/, "", s); return s }
+function ntitle(s) { sub(/^zzzUNK - /, "", s); return s }   # No-Intro's unidentified DLC
+function head(s,    p, q) { p = index(s, " - "); q = index(s, ": "); if (q && (!p || q < p)) p = q; return p ? substr(s, 1, p - 1) : s }
 # An add-on-only game: the title its add-ons share, cut at " - " or ": ".
 function addon_title(key,    n, m, i, t, c) {
     n = split(KMEM[key], m, " "); c = RTITLE[m[1]]
