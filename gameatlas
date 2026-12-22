@@ -183,12 +183,12 @@ igdb_tables() {
           ] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$d/games.jsonl" > "$out/igdb_games.tsv"
 }
 
-decisions_tsv() {   # conflict id, value as JSON, evidence
+decisions_tsv() {   # conflict id, value as JSON, evidence, the releases of the decided game
     local f
     for f in "$GA_DECISIONS"/*.jsonl; do
         [ -f "$f" ] || continue
         jq -r 'select(.conflict and has("value") and .evidence and .checked) // error("\(input_filename): a decision needs conflict, value, evidence and checked")
-            | [.conflict, (.value | tojson), .evidence] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
+            | [.conflict, (.value | tojson), .evidence, ((.releases // []) | join(" "))] | map(tostring | gsub("[\t\n\r]"; " ")) | join("\t")' "$f"
     done
 }
 

@@ -65,6 +65,20 @@ No-Intro releases group by No-Intro's own parent/clone relation. Redump has
 none, so Redump discs group by Retool's clone lists, else by Retool's default
 group name (the title before the first bracket, lowercase, versions removed).
 
+Add-ons (DLC, updates, themes, avatars, unlock keys; `"addon": true` on the
+release) belong to the game they extend. Releases sharing a title ID (Sony's
+`ULES00986` or `CUSA33388`, a 3DS title's unique ID) are one game: a digital
+game's versions, its DLC and updates, and the disc whose serial names it. An
+add-on with no title ID joins the game its title names ("Resident Evil 4 -
+Separate Ways"). A game is named by its base release; when only add-ons are
+dumped, by the title they share.
+
+Games of one platform that link to the same Wikidata item are one game (a
+game's demo, PSN copy and disc under different names), and so are games that
+link to the same IGDB game and no Wikidata item. Two Wikidata items stay two
+games (a game and its remake), and so do coverdiscs, magazines and video
+discs.
+
 ### Works
 
 A game links to a Wikidata item by, strongest first: a Wikidata ID in
@@ -110,6 +124,11 @@ For `grouping` (`grouping:<release id>`), the value is `"no-intro"` (it
 stays in No-Intro's game), `"retool"` (it moves to the clone list's game), a
 release id whose game it joins, or `null` to stand alone. For `link` and
 `igdb` it is the Wikidata QID or IGDB game id, or `null` for none.
+
+Game ids can shift when games join or split (`psp:final-fantasy-2` becomes
+part of `psp:final-fantasy-20th-anniversary-edition`), so a `link` or `igdb`
+decision also lists the game's `releases`. It applies to the game with its id
+while that game still holds one of them, else to whichever game holds them.
 
 The open queue and every decision with its evidence are on the
 [web page](https://darkcto.github.io/GameAtlas/), rebuilt after each run.
