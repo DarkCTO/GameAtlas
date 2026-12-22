@@ -71,6 +71,41 @@ cat > "$T/ni/No-Intro/Nintendo - Nintendo Entertainment System (DB Export) (2026
 	</game>
 </datafile>
 EOF
+# PSP digital: a game, its DLC by title id, an add-on naming it, add-ons of
+# a game nobody dumped, and a game Wikidata ties to a disc of another name.
+cat > "$T/ni/No-Intro/Sony - PlayStation Portable (PSN) (DB Export) (20260101-000000).xml" << 'EOF'
+<?xml version="1.0" encoding="utf-8"?>
+<datafile>
+	<game name="Skate Fixture (Europe)">
+		<archive number="0001" name="Skate Fixture" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXTURE0001" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="11" extension="pkg" size="16" crc32="00000011" sha1="0000000000000000000000000000000000000011"/></source>
+	</game>
+	<game name="Grind Pack (Europe) (DLC)">
+		<archive number="0002" name="Grind Pack" region="Europe" languages="En" gameid1="EP0001-ULES09901_00-SKATEFIXDLC00001" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="12" extension="pkg" size="16" crc32="00000012" sha1="0000000000000000000000000000000000000012"/></source>
+	</game>
+	<game name="Skate Fixture - Bonus Park (Europe) (DLC)">
+		<archive number="0003" name="Skate Fixture - Bonus Park" region="Europe" languages="En" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="13" extension="pkg" size="16" crc32="00000013" sha1="0000000000000000000000000000000000000013"/></source>
+	</game>
+	<game name="Lost Racer - Extra Tracks (Europe) (DLC)">
+		<archive number="0004" name="Lost Racer - Extra Tracks" region="Europe" languages="En" gameid1="EP0001-ULES09903_00-LOSTRACERDLC0001" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="14" extension="pkg" size="16" crc32="00000014" sha1="0000000000000000000000000000000000000014"/></source>
+	</game>
+	<game name="Lost Racer - More Cars (Europe) (DLC)">
+		<archive number="0005" name="Lost Racer - More Cars" region="Europe" languages="En" gameid1="EP0001-ULES09903_00-LOSTRACERDLC0002" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="15" extension="pkg" size="16" crc32="00000015" sha1="0000000000000000000000000000000000000015"/></source>
+	</game>
+	<game name="Pocket Hero (Japan)">
+		<archive number="0006" name="Pocket Hero" region="Japan" languages="Ja" gameid1="JP0001-NPJH59901_00-0000000000000000" physical="0" details="{&quot;Wikidata ID&quot;:&quot;Q900010&quot;}"/>
+		<source><details section="Trusted Dump"/><file id="16" extension="pkg" size="16" crc32="00000016" sha1="0000000000000000000000000000000000000016"/></source>
+	</game>
+	<game name="Moved Game (Japan)">
+		<archive number="0007" name="Moved Game" region="Japan" languages="Ja" physical="0"/>
+		<source><details section="Trusted Dump"/><file id="17" extension="pkg" size="16" crc32="00000017" sha1="0000000000000000000000000000000000000017"/></source>
+	</game>
+</datafile>
+EOF
 mkzip "$C/nointro/daily-db.zip" "$T/ni"
 echo "No-Intro test pack" > "$C/nointro/daily-db.name"
 
@@ -105,6 +140,24 @@ cat > "$T/rd/Sony - PlayStation - Datfile (2) (2026-01-01).dat" << 'EOF'
 </datafile>
 EOF
 mkzip "$C/redump/PSX.zip" "$T/rd"
+mkdir -p "$T/rdp"
+cat > "$T/rdp/Sony - PlayStation Portable - Datfile (2) (2026-01-01).dat" << 'EOF'
+<?xml version="1.0"?>
+<datafile>
+	<header><name>Sony - PlayStation Portable</name><version>2026-01-01 00-00-00</version></header>
+	<game name="Skate Fixture (Europe) (En,Fr)" id="71001">
+		<category>Games</category>
+		<serial>ULES-09901</serial>
+		<rom name="Skate Fixture (Europe) (En,Fr).iso" size="100" crc="00000021" md5="00000000000000000000000000000021" sha1="0000000000000000000000000000000000000021"/>
+	</game>
+	<game name="Pocket Hero Portable (USA)" id="71002">
+		<category>Games</category>
+		<serial>ULUS-19902</serial>
+		<rom name="Pocket Hero Portable (USA).iso" size="100" crc="00000022" md5="00000000000000000000000000000022" sha1="0000000000000000000000000000000000000022"/>
+	</game>
+</datafile>
+EOF
+mkzip "$C/redump/PSP.zip" "$T/rdp"
 
 # Retool's clone list puts both Sequel Quests in one group: No-Intro keeps
 # them apart, so that's a grouping conflict.
@@ -133,6 +186,15 @@ cat > "$C/wikidata/Q10677.json" << 'EOF'
   "developers": [], "publishers": [], "genres": [], "series": []},
  {"id": "Q900003", "label": "Rally Fixture", "label_ja": null, "aliases": [], "platforms": ["Q10677"], "date": "1998",
   "redump": ["70005"], "igdb": "rally-fixture-pc", "mobygames": null, "retroachievements": null, "screenscraper": null,
+  "developers": [], "publishers": [], "genres": [], "series": []}]}
+EOF
+cat > "$C/wikidata/Q170325.json" << 'EOF'
+{"qid": "Q170325", "fetched": "2026-01-01", "items": [
+ {"id": "Q900010", "label": "Pocket Hero Portable", "label_ja": null, "aliases": [], "platforms": ["Q170325"], "date": "2006",
+  "redump": ["71002"], "igdb": null, "mobygames": null, "retroachievements": null, "screenscraper": null,
+  "developers": [], "publishers": [], "genres": [], "series": []},
+ {"id": "Q900011", "label": "Moved Game Deluxe", "label_ja": null, "aliases": [], "platforms": ["Q170325"], "date": "2007",
+  "redump": [], "igdb": null, "mobygames": null, "retroachievements": null, "screenscraper": null,
   "developers": [], "publishers": [], "genres": [], "series": []}]}
 EOF
 echo '{"Q900100": "Other Studio"}' > "$C/wikidata/labels.json"
@@ -164,6 +226,7 @@ cd "$ROOT" || exit 1
 
 cat > "$GAMEATLAS_DECISIONS/test.jsonl" << 'EOF'
 {"conflict": "languages:rd:70003", "value": ["En", "Fr", "De"], "evidence": "Test: the box lists German too.", "checked": "2026-01-01", "by": "test"}
+{"conflict": "link:psp:moved-game-old-id", "value": "Q900011", "evidence": "Test: made when the game had another id.", "checked": "2026-01-01", "by": "test", "releases": ["ni:sony-playstation-portable-psn:0007"]}
 EOF
 
 # ---------------------------------------------------------------- build
@@ -201,19 +264,29 @@ jqt "an IGDB port joins its original" "$D/works/n.jsonl" 'map(select(.id == "igd
 jqt "same title, no source says they differ: one work" "$D/works/t.jsonl" 'any(.id == "Q900001" and (.games | sort) == ["nes:test-quest","ps1:test-quest"])'
 jqt "the game names its joined work" "$D/games/ps1.jsonl" 'any(.id == "ps1:test-quest" and .work == "Q900001")'
 jqt "same title 16 years apart: two works" "$D/works/d.jsonl" 'map(select(.platforms == ["ps1"] or .platforms == ["ios"])) | length == 2'
-jqt "two games of one name on one platform stay apart" "$D/works/s.jsonl" 'length == 2'
+jqt "two games of one name on one platform stay apart" "$D/works/s.jsonl" 'map(select(.platforms == ["nes"])) | length == 2'
 jqt "Wikidata work carries IGDB" "$D/works/t.jsonl" 'any(.id == "Q900001" and .igdb_game.developers == ["Other Studio"])'
-jqt "summary" "$D/summary.json" '.[0] | .releases == 10 and .games_undumped == 6 and .decisions == 1'
+jqt "summary" "$D/summary.json" '.[0] | .releases == 19 and .games_undumped == 6 and .decisions == 2'
+P="$D/games/psp.jsonl"
+jqt "DLC joins its game by title id" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0002")))'
+jqt "an add-on naming a game joins it" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("ni:sony-playstation-portable-psn:0003")))'
+jqt "a disc joins the digital game of its serial" "$P" 'any(.id == "psp:skate-fixture" and (.releases | index("rd:71001")))'
+jqt "the game is named by its base release, not an add-on" "$P" 'any(.id == "psp:skate-fixture" and .lead == "ni:sony-playstation-portable-psn:0001" and .title == "Skate Fixture")'
+jqt "add-ons are marked" "$D/releases/psp.jsonl" 'map(select(.addon == true) | .number) | sort == ["0002","0003","0004","0005"]'
+jqt "add-ons alone: one game named by the title they share" "$P" 'map(select(.releases | index("ni:sony-playstation-portable-psn:0004"))) | length == 1 and .[0].id == "psp:lost-racer" and (.[0].releases | length) == 2'
+jqt "one Wikidata item, two names: one game" "$P" 'any(.id == "psp:pocket-hero" and .wikidata == "Q900010" and (.releases | sort) == ["ni:sony-playstation-portable-psn:0006","rd:71002"])'
+jqt "a decision follows its releases to the game's new id" "$P" 'any(.id == "psp:moved-game" and .wikidata == "Q900011" and .link == "decision")'
+jqt "join counts" "$D/summary.json" '.[0] | .addons_joined == 3 and .games_joined_by_link == 1'
 
 # ---------------------------------------------------------------- sqlite, site
 if command -v sqlite3 > /dev/null; then
     "$ROOT/gameatlas" sqlite "$T/atlas.sqlite" > /dev/null 2>&1 || bad "sqlite failed"
-    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 10 ] && ok || bad "sqlite releases"
+    [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM releases")" = 19 ] && ok || bad "sqlite releases"
     [ "$(sqlite3 "$T/atlas.sqlite" "SELECT game FROM releases JOIN files ON files.release = releases.id WHERE sha1 = '0000000000000000000000000000000000000002'")" = nes:test-quest ] && ok || bad "sqlite hash lookup"
     [ "$(sqlite3 "$T/atlas.sqlite" "SELECT count(*) FROM games WHERE dumped = 0")" = 6 ] && ok || bad "sqlite undumped games"
 fi
 "$ROOT/gameatlas" site "$T/site" > /dev/null 2>&1 || bad "site failed"
-jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 10 and (.open | length) > 0'
+jqt "site data" "$T/site/site.json" '.[0] | .summary.releases == 19 and (.open | length) > 0'
 check "site page carries its data" grep -q '"repo":' "$T/site/index.html"
 jqt "search lists a work once, with its platforms" "$T/site/s/te.json" '.[0] | map(select(.[1] == "Q900001")) | length == 1 and (.[0][5] | split(" ") | sort) == ["nes","ps1"]'
 if command -v node > /dev/null; then
