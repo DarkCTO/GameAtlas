@@ -277,9 +277,9 @@
     "name": "Android",
     "source": "igdb",
     "releases": 0,
-    "games": 21547,
+    "games": 21563,
     "conflicts_open": 0,
-    "games_undumped": 21385
+    "games_undumped": 21400
   },
   {
     "id": "apcw",
@@ -1191,9 +1191,9 @@
     "name": "Web browser",
     "source": "igdb",
     "releases": 0,
-    "games": 17314,
+    "games": 17352,
     "conflicts_open": 0,
-    "games_undumped": 17193
+    "games_undumped": 17231
   },
   {
     "id": "c-plus4",
@@ -1235,7 +1235,7 @@
     ],
     "releases": 3702,
     "games": 4509,
-    "conflicts_open": 6,
+    "conflicts_open": 7,
     "games_undumped": 1645
   },
   {
@@ -1303,8 +1303,8 @@
     "source_names": [
       "CD-ROM"
     ],
-    "releases": 613,
-    "games": 612,
+    "releases": 614,
+    "games": 613,
     "conflicts_open": 0,
     "games_undumped": 0
   },
@@ -1523,8 +1523,8 @@
     "source_names": [
       "DVD-Video"
     ],
-    "releases": 3799,
-    "games": 3301,
+    "releases": 3800,
+    "games": 3302,
     "conflicts_open": 0,
     "games_undumped": 0
   },
@@ -1897,7 +1897,7 @@
       "Nintendo - Game Boy Advance"
     ],
     "releases": 7331,
-    "games": 6137,
+    "games": 6138,
     "conflicts_open": 5,
     "games_undumped": 339
   },
@@ -2131,9 +2131,9 @@
     "name": "iOS",
     "source": "igdb",
     "releases": 0,
-    "games": 21547,
+    "games": 21558,
     "conflicts_open": 0,
-    "games_undumped": 21445
+    "games_undumped": 21456
   },
   {
     "id": "ique",
@@ -2243,7 +2243,7 @@
     "source_names": [
       "LeapFrog - Leapster"
     ],
-    "releases": 174,
+    "releases": 179,
     "games": 110,
     "conflicts_open": 0,
     "games_undumped": 24
@@ -2274,9 +2274,9 @@
     "name": "Linux",
     "source": "igdb",
     "releases": 0,
-    "games": 24604,
+    "games": 24626,
     "conflicts_open": 0,
-    "games_undumped": 24098
+    "games_undumped": 24117
   },
   {
     "id": "little-jammer",
@@ -2306,9 +2306,9 @@
       "Apple - Macintosh"
     ],
     "releases": 2459,
-    "games": 37544,
+    "games": 37568,
     "conflicts_open": 1,
-    "games_undumped": 35175
+    "games_undumped": 35199
   },
   {
     "id": "master-system",
@@ -2447,7 +2447,7 @@
     "name": "Legacy Mobile Device",
     "source": "igdb",
     "releases": 0,
-    "games": 1804,
+    "games": 1805,
     "conflicts_open": 0,
     "games_undumped": 1799
   },
@@ -2601,7 +2601,7 @@
       "Nintendo - Nintendo DS"
     ],
     "releases": 700,
-    "games": 3830,
+    "games": 3831,
     "conflicts_open": 0,
     "games_undumped": 3040
   },
@@ -2991,10 +2991,10 @@
       "IBM - PC Compatible",
       "IBM - PC compatible"
     ],
-    "releases": 71923,
-    "games": 226242,
-    "conflicts_open": 1,
-    "games_undumped": 180942
+    "releases": 71963,
+    "games": 226430,
+    "conflicts_open": 2,
+    "games_undumped": 181105
   },
   {
     "id": "pc-50x-family",
@@ -3371,9 +3371,9 @@
       "Sony - PlayStation Vita"
     ],
     "releases": 51,
-    "games": 2158,
+    "games": 2159,
     "conflicts_open": 0,
-    "games_undumped": 2096
+    "games_undumped": 2097
   },
   {
     "id": "ps1",
@@ -3403,9 +3403,9 @@
       "Sony - PlayStation 2"
     ],
     "releases": 12249,
-    "games": 6162,
+    "games": 6161,
     "conflicts_open": 0,
-    "games_undumped": 554
+    "games_undumped": 553
   },
   {
     "id": "ps3",
@@ -3419,9 +3419,9 @@
       "Sony - PlayStation 3"
     ],
     "releases": 5556,
-    "games": 5585,
-    "conflicts_open": 0,
-    "games_undumped": 2656
+    "games": 5584,
+    "conflicts_open": 1,
+    "games_undumped": 2655
   },
   {
     "id": "ps4",
@@ -3434,10 +3434,10 @@
     "source_names": [
       "Sony - PlayStation 4"
     ],
-    "releases": 11062,
-    "games": 17493,
+    "releases": 11065,
+    "games": 17494,
     "conflicts_open": 0,
-    "games_undumped": 14439
+    "games_undumped": 14440
   },
   {
     "id": "ps5",
@@ -3451,9 +3451,9 @@
       "Sony - PlayStation 5"
     ],
     "releases": 610,
-    "games": 12104,
+    "games": 12107,
     "conflicts_open": 0,
-    "games_undumped": 11578
+    "games_undumped": 11581
   },
   {
     "id": "psion",
@@ -3481,8 +3481,8 @@
     "source_names": [
       "Sony - PlayStation Portable"
     ],
-    "releases": 15813,
-    "games": 6904,
+    "releases": 15814,
+    "games": 6905,
     "conflicts_open": 2,
     "games_undumped": 1101
   },
@@ -3646,7 +3646,7 @@
       "Nintendo - Super Nintendo Entertainment System"
     ],
     "releases": 4408,
-    "games": 3248,
+    "games": 3250,
     "conflicts_open": 103,
     "games_undumped": 247
   },
@@ -3705,9 +3705,9 @@
     "name": "SteamVR",
     "source": "igdb",
     "releases": 0,
-    "games": 3156,
+    "games": 3157,
     "conflicts_open": 0,
-    "games_undumped": 3135
+    "games_undumped": 3136
   },
   {
     "id": "studio-2",
@@ -3855,9 +3855,9 @@
     "name": "Nintendo Switch",
     "source": "igdb",
     "releases": 0,
-    "games": 25696,
+    "games": 25697,
     "conflicts_open": 0,
-    "games_undumped": 25507
+    "games_undumped": 25508
   },
   {
     "id": "switch-2",
@@ -4266,9 +4266,9 @@
       "Nintendo - Wii"
     ],
     "releases": 4031,
-    "games": 3377,
+    "games": 3378,
     "conflicts_open": 0,
-    "games_undumped": 1383
+    "games_undumped": 1384
   },
   {
     "id": "wii-u",
@@ -4400,7 +4400,7 @@
     "releases": 22811,
     "games": 17586,
     "conflicts_open": 0,
-    "games_undumped": 589
+    "games_undumped": 588
   },
   {
     "id": "xbox-one",
@@ -4414,9 +4414,9 @@
       "Microsoft - Xbox One"
     ],
     "releases": 8767,
-    "games": 20449,
+    "games": 20450,
     "conflicts_open": 0,
-    "games_undumped": 11875
+    "games_undumped": 11876
   },
   {
     "id": "xbox-series",
@@ -4430,9 +4430,9 @@
       "Microsoft - Xbox Series X"
     ],
     "releases": 167,
-    "games": 9205,
+    "games": 9207,
     "conflicts_open": 0,
-    "games_undumped": 9030
+    "games_undumped": 9032
   },
   {
     "id": "zaurus",
