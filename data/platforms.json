@@ -54,7 +54,7 @@
       "Nintendo - Nintendo 3DS"
     ],
     "releases": 5994,
-    "games": 3066,
+    "games": 3067,
     "conflicts_open": 0,
     "games_undumped": 770
   },
@@ -194,8 +194,8 @@
     "source_names": [
       "Commodore - Amiga CD"
     ],
-    "releases": 613,
-    "games": 559,
+    "releases": 614,
+    "games": 560,
     "conflicts_open": 0,
     "games_undumped": 0
   },
@@ -257,9 +257,9 @@
       "Amstrad - CPC"
     ],
     "releases": 11,
-    "games": 1863,
+    "games": 1864,
     "conflicts_open": 0,
-    "games_undumped": 1849
+    "games_undumped": 1850
   },
   {
     "id": "analogueelectronics",
@@ -277,9 +277,9 @@
     "name": "Android",
     "source": "igdb",
     "releases": 0,
-    "games": 21632,
+    "games": 21659,
     "conflicts_open": 0,
-    "games_undumped": 21465
+    "games_undumped": 21489
   },
   {
     "id": "apcw",
@@ -1191,9 +1191,9 @@
     "name": "Web browser",
     "source": "igdb",
     "releases": 0,
-    "games": 17478,
+    "games": 17587,
     "conflicts_open": 0,
-    "games_undumped": 17357
+    "games_undumped": 17466
   },
   {
     "id": "c-plus4",
@@ -1234,9 +1234,9 @@
       "Commodore - Commodore 64"
     ],
     "releases": 3702,
-    "games": 4509,
+    "games": 4510,
     "conflicts_open": 7,
-    "games_undumped": 1645
+    "games_undumped": 1646
   },
   {
     "id": "call-a-computer",
@@ -1468,8 +1468,8 @@
       "Sega - Dreamcast",
       "Sega - DreamCast"
     ],
-    "releases": 1653,
-    "games": 1049,
+    "releases": 1651,
+    "games": 1048,
     "conflicts_open": 0,
     "games_undumped": 130
   },
@@ -1496,9 +1496,9 @@
     "name": "DVD Player",
     "source": "igdb",
     "releases": 0,
-    "games": 152,
+    "games": 153,
     "conflicts_open": 0,
-    "games_undumped": 151
+    "games_undumped": 152
   },
   {
     "id": "dvd-rom",
@@ -1700,7 +1700,7 @@
       "Fujitsu - FM-7"
     ],
     "releases": 335,
-    "games": 482,
+    "games": 476,
     "conflicts_open": 0,
     "games_undumped": 209
   },
@@ -1898,7 +1898,7 @@
     ],
     "releases": 7331,
     "games": 6138,
-    "conflicts_open": 5,
+    "conflicts_open": 6,
     "games_undumped": 338
   },
   {
@@ -2131,9 +2131,9 @@
     "name": "iOS",
     "source": "igdb",
     "releases": 0,
-    "games": 21598,
+    "games": 21616,
     "conflicts_open": 0,
-    "games_undumped": 21496
+    "games_undumped": 21514
   },
   {
     "id": "ique",
@@ -2274,9 +2274,9 @@
     "name": "Linux",
     "source": "igdb",
     "releases": 0,
-    "games": 24750,
+    "games": 24818,
     "conflicts_open": 0,
-    "games_undumped": 24224
+    "games_undumped": 24283
   },
   {
     "id": "little-jammer",
@@ -2306,9 +2306,9 @@
       "Apple - Macintosh"
     ],
     "releases": 2459,
-    "games": 37705,
+    "games": 37796,
     "conflicts_open": 1,
-    "games_undumped": 35331
+    "games_undumped": 35421
   },
   {
     "id": "master-system",
@@ -2393,9 +2393,9 @@
     "name": "Meta Quest 2",
     "source": "igdb",
     "releases": 0,
-    "games": 1192,
+    "games": 1194,
     "conflicts_open": 0,
-    "games_undumped": 1188
+    "games_undumped": 1190
   },
   {
     "id": "meta-quest-3",
@@ -2494,9 +2494,9 @@
       "Microsoft - MSX2"
     ],
     "releases": 202,
-    "games": 360,
+    "games": 359,
     "conflicts_open": 0,
-    "games_undumped": 203
+    "games_undumped": 202
   },
   {
     "id": "my-vision",
@@ -2601,9 +2601,9 @@
       "Nintendo - Nintendo DS"
     ],
     "releases": 700,
-    "games": 3831,
+    "games": 3833,
     "conflicts_open": 0,
-    "games_undumped": 3040
+    "games_undumped": 3042
   },
   {
     "id": "nec-pc-6000-series",
@@ -2991,10 +2991,10 @@
       "IBM - PC Compatible",
       "IBM - PC compatible"
     ],
-    "releases": 71986,
-    "games": 226921,
+    "releases": 72003,
+    "games": 227190,
     "conflicts_open": 2,
-    "games_undumped": 181560
+    "games_undumped": 181812
   },
   {
     "id": "pc-50x-family",
@@ -3019,9 +3019,9 @@
       "NEC - PC-88 series"
     ],
     "releases": 8,
-    "games": 573,
+    "games": 572,
     "conflicts_open": 0,
-    "games_undumped": 565
+    "games_undumped": 564
   },
   {
     "id": "pc-98",
@@ -3037,9 +3037,9 @@
       "NEC - PC-98 series"
     ],
     "releases": 198,
-    "games": 1118,
+    "games": 1117,
     "conflicts_open": 0,
-    "games_undumped": 940
+    "games_undumped": 939
   },
   {
     "id": "pc-engine",
@@ -3387,9 +3387,9 @@
       "Sony - PlayStation"
     ],
     "releases": 12787,
-    "games": 6257,
+    "games": 6255,
     "conflicts_open": 1,
-    "games_undumped": 539
+    "games_undumped": 538
   },
   {
     "id": "ps2",
@@ -3402,8 +3402,8 @@
     "source_names": [
       "Sony - PlayStation 2"
     ],
-    "releases": 12256,
-    "games": 6165,
+    "releases": 12257,
+    "games": 6164,
     "conflicts_open": 0,
     "games_undumped": 554
   },
@@ -3419,9 +3419,9 @@
       "Sony - PlayStation 3"
     ],
     "releases": 5557,
-    "games": 5592,
+    "games": 5593,
     "conflicts_open": 0,
-    "games_undumped": 2662
+    "games_undumped": 2663
   },
   {
     "id": "ps4",
@@ -3435,9 +3435,9 @@
       "Sony - PlayStation 4"
     ],
     "releases": 11069,
-    "games": 17508,
+    "games": 17509,
     "conflicts_open": 0,
-    "games_undumped": 14451
+    "games_undumped": 14452
   },
   {
     "id": "ps5",
@@ -3450,10 +3450,10 @@
     "source_names": [
       "Sony - PlayStation 5"
     ],
-    "releases": 610,
-    "games": 12130,
+    "releases": 611,
+    "games": 12135,
     "conflicts_open": 0,
-    "games_undumped": 11604
+    "games_undumped": 11608
   },
   {
     "id": "psion",
@@ -3482,9 +3482,9 @@
       "Sony - PlayStation Portable"
     ],
     "releases": 15814,
-    "games": 6910,
+    "games": 6911,
     "conflicts_open": 2,
-    "games_undumped": 1106
+    "games_undumped": 1107
   },
   {
     "id": "psvr",
@@ -3705,9 +3705,9 @@
     "name": "SteamVR",
     "source": "igdb",
     "releases": 0,
-    "games": 3161,
+    "games": 3162,
     "conflicts_open": 0,
-    "games_undumped": 3140
+    "games_undumped": 3141
   },
   {
     "id": "studio-2",
@@ -3855,9 +3855,9 @@
     "name": "Nintendo Switch",
     "source": "igdb",
     "releases": 0,
-    "games": 25709,
+    "games": 25710,
     "conflicts_open": 0,
-    "games_undumped": 25520
+    "games_undumped": 25521
   },
   {
     "id": "switch-2",
@@ -3865,9 +3865,9 @@
     "name": "Nintendo Switch 2",
     "source": "igdb",
     "releases": 0,
-    "games": 1314,
+    "games": 1316,
     "conflicts_open": 0,
-    "games_undumped": 1313
+    "games_undumped": 1315
   },
   {
     "id": "symbian",
@@ -4225,9 +4225,9 @@
     "name": "visionOS",
     "source": "igdb",
     "releases": 0,
-    "games": 67,
+    "games": 68,
     "conflicts_open": 0,
-    "games_undumped": 67
+    "games_undumped": 68
   },
   {
     "id": "visual-memory-unit-slash-visual-memory-system",
@@ -4266,9 +4266,9 @@
       "Nintendo - Wii"
     ],
     "releases": 4032,
-    "games": 3379,
+    "games": 3378,
     "conflicts_open": 0,
-    "games_undumped": 1383
+    "games_undumped": 1382
   },
   {
     "id": "wii-u",
@@ -4350,9 +4350,9 @@
       "Sharp - X1"
     ],
     "releases": 8,
-    "games": 256,
+    "games": 255,
     "conflicts_open": 0,
-    "games_undumped": 247
+    "games_undumped": 246
   },
   {
     "id": "x68000",
@@ -4397,10 +4397,10 @@
     "source_names": [
       "Microsoft - Xbox 360"
     ],
-    "releases": 22811,
+    "releases": 22812,
     "games": 17587,
     "conflicts_open": 0,
-    "games_undumped": 589
+    "games_undumped": 590
   },
   {
     "id": "xbox-one",
@@ -4414,9 +4414,9 @@
       "Microsoft - Xbox One"
     ],
     "releases": 8767,
-    "games": 20453,
+    "games": 20455,
     "conflicts_open": 0,
-    "games_undumped": 11879
+    "games_undumped": 11881
   },
   {
     "id": "xbox-series",
@@ -4430,9 +4430,9 @@
       "Microsoft - Xbox Series X"
     ],
     "releases": 167,
-    "games": 9211,
+    "games": 9215,
     "conflicts_open": 0,
-    "games_undumped": 9036
+    "games_undumped": 9040
   },
   {
     "id": "zaurus",
