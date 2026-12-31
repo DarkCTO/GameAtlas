@@ -56,7 +56,7 @@
     "releases": 5994,
     "games": 3067,
     "conflicts_open": 0,
-    "games_undumped": 770
+    "games_undumped": 771
   },
   {
     "id": "64dd",
@@ -181,9 +181,9 @@
       "Commodore - Amiga"
     ],
     "releases": 3229,
-    "games": 3286,
+    "games": 3287,
     "conflicts_open": 1,
-    "games_undumped": 749
+    "games_undumped": 750
   },
   {
     "id": "amiga-cd",
@@ -277,9 +277,9 @@
     "name": "Android",
     "source": "igdb",
     "releases": 0,
-    "games": 21659,
+    "games": 21684,
     "conflicts_open": 0,
-    "games_undumped": 21489
+    "games_undumped": 21513
   },
   {
     "id": "apcw",
@@ -1191,9 +1191,9 @@
     "name": "Web browser",
     "source": "igdb",
     "releases": 0,
-    "games": 17587,
+    "games": 17635,
     "conflicts_open": 0,
-    "games_undumped": 17466
+    "games_undumped": 17514
   },
   {
     "id": "c-plus4",
@@ -1468,8 +1468,8 @@
       "Sega - Dreamcast",
       "Sega - DreamCast"
     ],
-    "releases": 1651,
-    "games": 1048,
+    "releases": 1653,
+    "games": 1049,
     "conflicts_open": 0,
     "games_undumped": 130
   },
@@ -1896,9 +1896,9 @@
     "source_names": [
       "Nintendo - Game Boy Advance"
     ],
-    "releases": 7331,
-    "games": 6138,
-    "conflicts_open": 6,
+    "releases": 7332,
+    "games": 6139,
+    "conflicts_open": 5,
     "games_undumped": 338
   },
   {
@@ -1913,9 +1913,9 @@
       "Nintendo - Game Boy Color"
     ],
     "releases": 2708,
-    "games": 2071,
+    "games": 2073,
     "conflicts_open": 4,
-    "games_undumped": 339
+    "games_undumped": 341
   },
   {
     "id": "gear-vr",
@@ -2131,9 +2131,9 @@
     "name": "iOS",
     "source": "igdb",
     "releases": 0,
-    "games": 21616,
+    "games": 21639,
     "conflicts_open": 0,
-    "games_undumped": 21514
+    "games_undumped": 21536
   },
   {
     "id": "ique",
@@ -2274,9 +2274,9 @@
     "name": "Linux",
     "source": "igdb",
     "releases": 0,
-    "games": 24818,
+    "games": 24860,
     "conflicts_open": 0,
-    "games_undumped": 24283
+    "games_undumped": 24319
   },
   {
     "id": "little-jammer",
@@ -2306,9 +2306,9 @@
       "Apple - Macintosh"
     ],
     "releases": 2459,
-    "games": 37796,
+    "games": 37844,
     "conflicts_open": 1,
-    "games_undumped": 35421
+    "games_undumped": 35465
   },
   {
     "id": "master-system",
@@ -2368,7 +2368,7 @@
     "source_names": [
       "Sega - Mega Drive - Genesis"
     ],
-    "releases": 3946,
+    "releases": 3947,
     "games": 2217,
     "conflicts_open": 83,
     "games_undumped": 271
@@ -2393,9 +2393,9 @@
     "name": "Meta Quest 2",
     "source": "igdb",
     "releases": 0,
-    "games": 1194,
+    "games": 1195,
     "conflicts_open": 0,
-    "games_undumped": 1190
+    "games_undumped": 1191
   },
   {
     "id": "meta-quest-3",
@@ -2403,9 +2403,9 @@
     "name": "Meta Quest 3",
     "source": "igdb",
     "releases": 0,
-    "games": 511,
+    "games": 512,
     "conflicts_open": 0,
-    "games_undumped": 504
+    "games_undumped": 505
   },
   {
     "id": "microcomputer--1",
@@ -2991,10 +2991,10 @@
       "IBM - PC Compatible",
       "IBM - PC compatible"
     ],
-    "releases": 72003,
-    "games": 227190,
+    "releases": 72010,
+    "games": 227387,
     "conflicts_open": 2,
-    "games_undumped": 181812
+    "games_undumped": 181989
   },
   {
     "id": "pc-50x-family",
@@ -3387,7 +3387,7 @@
       "Sony - PlayStation"
     ],
     "releases": 12787,
-    "games": 6255,
+    "games": 6256,
     "conflicts_open": 1,
     "games_undumped": 538
   },
@@ -3419,9 +3419,9 @@
       "Sony - PlayStation 3"
     ],
     "releases": 5557,
-    "games": 5593,
+    "games": 5596,
     "conflicts_open": 0,
-    "games_undumped": 2663
+    "games_undumped": 2666
   },
   {
     "id": "ps4",
@@ -3435,9 +3435,9 @@
       "Sony - PlayStation 4"
     ],
     "releases": 11069,
-    "games": 17509,
+    "games": 17529,
     "conflicts_open": 0,
-    "games_undumped": 14452
+    "games_undumped": 14472
   },
   {
     "id": "ps5",
@@ -3451,9 +3451,9 @@
       "Sony - PlayStation 5"
     ],
     "releases": 611,
-    "games": 12135,
+    "games": 12157,
     "conflicts_open": 0,
-    "games_undumped": 11608
+    "games_undumped": 11630
   },
   {
     "id": "psion",
@@ -3647,7 +3647,7 @@
     ],
     "releases": 4420,
     "games": 3253,
-    "conflicts_open": 103,
+    "conflicts_open": 104,
     "games_undumped": 247
   },
   {
@@ -3855,9 +3855,9 @@
     "name": "Nintendo Switch",
     "source": "igdb",
     "releases": 0,
-    "games": 25710,
+    "games": 25711,
     "conflicts_open": 0,
-    "games_undumped": 25521
+    "games_undumped": 25522
   },
   {
     "id": "switch-2",
@@ -3865,9 +3865,9 @@
     "name": "Nintendo Switch 2",
     "source": "igdb",
     "releases": 0,
-    "games": 1316,
+    "games": 1318,
     "conflicts_open": 0,
-    "games_undumped": 1315
+    "games_undumped": 1317
   },
   {
     "id": "symbian",
@@ -4398,9 +4398,9 @@
       "Microsoft - Xbox 360"
     ],
     "releases": 22812,
-    "games": 17587,
+    "games": 17588,
     "conflicts_open": 0,
-    "games_undumped": 590
+    "games_undumped": 591
   },
   {
     "id": "xbox-one",
@@ -4414,9 +4414,9 @@
       "Microsoft - Xbox One"
     ],
     "releases": 8767,
-    "games": 20455,
+    "games": 20464,
     "conflicts_open": 0,
-    "games_undumped": 11881
+    "games_undumped": 11890
   },
   {
     "id": "xbox-series",
@@ -4429,10 +4429,10 @@
     "source_names": [
       "Microsoft - Xbox Series X"
     ],
-    "releases": 167,
-    "games": 9215,
+    "releases": 168,
+    "games": 9223,
     "conflicts_open": 0,
-    "games_undumped": 9040
+    "games_undumped": 9047
   },
   {
     "id": "zaurus",
